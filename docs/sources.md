@@ -14,4 +14,4 @@ The history reader uses the Microsoft Planetary Computer Sentinel-1 RTC collecti
 - [Third-place classifier source](https://github.com/DIUx-xView/xView3_third_place/tree/606ec58288e8ec051240c25fa11412bffcf933b0) by Tumenn. See the [MIT notice](CLASSIFIER_LICENSE.txt). The [fetcher](../tools/fetch_classifiers.py) retrieves the original ten model files from [sanxia04/heatmap](https://hub.docker.com/r/sanxia04/heatmap) by immutable layer digest. The repository contains no copy of that layer or those checkpoints.
 - The Windows installer retrieves [CPython from python-build-standalone](https://github.com/astral-sh/python-build-standalone/releases/tag/20251031) and packages from their distribution hosts. It checks digests before installation.
 
-The upstream notices apply to their respective components. No additional project-wide license is assigned in this staging snapshot.
+The upstream notices apply to their respective components. This release does not assign an additional project-wide license.

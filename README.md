@@ -1,14 +1,12 @@
 # Sentinel-1 SAR vessel detection
 
-This Windows application turns a Sentinel-1 VV/VH scene into **vessel candidates for review**. Open the interactive radar map, load the point layer in GIS, or trace each candidate back to the detectors and filters that selected it.
+Find vessel candidates in dual-polarization Sentinel-1 imagery on a Windows PC with an NVIDIA GPU. The pipeline combines two radar detectors with geographic filtering, radar history and ten classifiers. It exports an interactive map, a GIS point layer and a table showing why each candidate was kept or rejected.
 
-**Requirements** · NVIDIA GPU · Dual-polarization Sentinel-1A/B IW GRDH · Same-orbit radar history
-
-The program operates without AIS or reference annotations.
-
-> **Release candidate.** The Windows installation check is pending. While v0.1.0 is a private draft, repository maintainers can [install the verified model manually](docs/models.md). Automatic model download requires a published release.
+[Download v0.1.0](https://github.com/OmerAkil/Sentinel-1-SAR-Vessel-Detection/archive/refs/tags/v0.1.0.zip) · [Input guide](docs/inputs.md) · [Evaluation](benchmark/README.md) · [Model files](docs/models.md)
 
 ![Northern Adriatic radar example with candidates grouped by detector support](docs/adriatic.png)
+
+The map shows 1,591 candidate locations from a single acquisition. Each point needs review. Multiple points may belong to one vessel. The application uses no AIS or reference annotations and makes no identity or dark-vessel determination.
 
 ## Run on Windows
 
@@ -16,7 +14,7 @@ Use a 64-bit Windows PC with an NVIDIA driver that supports the pinned PyTorch 1
 
 ### 1. Install once
 
-Open Command Prompt in a short, writable repository path, for example `D:\sar`. The installer uses Windows curl, PowerShell and tar. It creates its own Python environment, checks the CircleNet release file, installs pinned dependencies and retrieves ten classifiers from the original public model source. Allow approximately 6.4 GB of installation downloads. You can rerun setup after an interrupted transfer.
+Extract the source ZIP or clone the repository. Open Command Prompt in the folder containing `setup_windows.cmd`. Use a short, writable path such as `D:\sar`. The installer uses Windows curl, PowerShell and tar. It creates its own Python environment, downloads and verifies the CircleNet release file, installs pinned dependencies and retrieves ten classifiers from the original public model source. Allow approximately 6.4 GB of installation downloads. You can rerun setup after an interrupted transfer.
 
 ~~~bat
 setup_windows.cmd
@@ -27,7 +25,7 @@ The diagnostic runs all twelve networks on the GPU. The pinned Python 3.9 and Py
 
 ### 2. Process a scene
 
-For a downloaded xView3 public archive, keep the original scene ID in the filename. This is the reference scene from 1 April 2020.
+Supply an original [xView3](https://iuu.xview.us/) public archive or a calibrated Sentinel-1A/B IW GRDH pair. The reference example uses a northern Adriatic archive from 1 April 2020. Keep the scene ID in the archive filename.
 
 ~~~bat
 sar.cmd run --archive D:\scenes\028df92a2e68b7bap.tar.gz --online --output runs\adriatic
@@ -63,15 +61,17 @@ The original research pipeline was evaluated on **137 of 150 xView3 public scene
 | Classifier votes | 186,747 | 19,793 | 81.06% | 10.97% | 19.33% |
 | Local contrast | 148,504 | 19,379 | 79.36% | 13.60% | 23.22% |
 
-The final stage matched 19,379 of 24,419 eligible vessel annotations. Precision uses 142,496 scored reports after setting aside 6,008 low-confidence matches. Of the scored reports, 6,039 matched explicit non-vessels and 117,078 were unmatched. Both count as false positives in this evaluation. Unmatched candidates can include clutter, duplicate responses or unannotated vessels. Review workload is high. The system makes no identity or dark-vessel determination.
+The final stage matched 19,379 of 24,419 eligible vessel annotations. Precision uses 142,496 scored reports after setting aside 6,008 low-confidence matches. Of the scored reports, 6,039 matched explicit non-vessels and 117,078 were unmatched. Both count as false positives in this evaluation. Unmatched candidates can include clutter, duplicate responses or unannotated vessels. Review workload is high.
 
-## Reproduce a check
+## Reproduce the reference run
 
-A GPU run with the original model files and an existing lab environment reproduced all 1,591 reference locations in order on the Adriatic scene in 19 min 19 s. The [single-scene check](benchmark/README.md#reference-run) compares 18 fields. This checks software consistency on one known scene. The 137-scene evaluation above belongs to the research pipeline.
+On an RTX 3060, a [fresh Windows installation](benchmark/clean_install.json) took **11 min 20 s**. Processing the reference scene took **19 min 16 s** including data retrieval. All 18 checks passed, including the order and pixel coordinates of all 1,591 candidates. The test used the verified CircleNet file already on disk.
+
+Run the first command after processing the reference archive. The second command recomputes the published metrics from the bundled counts without downloading scenes.
 
 ~~~bat
 .venv\Scripts\python.exe -I benchmark\verify_reference.py runs\adriatic
 .venv\Scripts\python.exe -I benchmark\summary.py
 ~~~
 
-See the [model guide](docs/models.md), [input and output guide](docs/inputs.md) and [source acknowledgements](docs/sources.md).
+The [reference check](benchmark/README.md#reference-run) tests reproducibility on one known scene. The 137-scene scores come from the frozen research pipeline. See [sources and acknowledgements](docs/sources.md).

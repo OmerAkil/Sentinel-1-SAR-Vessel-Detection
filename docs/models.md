@@ -8,11 +8,11 @@ The application requires two detectors and ten classifiers. There is no reduced 
 | CircleNet-B4 | sar/assets/circlenet-b4.npz | Names, types, shapes and SHA-256 across all parameters and buffers |
 | Ten ResNet-101 IBN classifiers | models/P89_tumen | Expected byte count and SHA-256 before loading each checkpoint |
 
-### Installing CircleNet
+## Installing CircleNet
 
 V2 ships with the source. The [model installer](../tools/fetch_detector.py) checks for the CircleNet-B4 archive under sar/assets. If the file is missing, it requests the v0.1.0 GitHub release asset over HTTPS. It verifies the file size and SHA-256 digest before installation. The inference code independently checks all 868 tensors against the trained state.
 
-During private testing, download circlenet-b4.npz from the v0.1.0 draft under [Releases](https://github.com/OmerAkil/Sentinel-1-SAR-Vessel-Detection/releases). Place it under sar/assets and run setup_windows.cmd. This also works if access to the automatic download is limited. A failed checksum stops setup without replacing an existing file.
+If automatic download is unavailable, get [circlenet-b4.npz](https://github.com/OmerAkil/Sentinel-1-SAR-Vessel-Detection/releases/download/v0.1.0/circlenet-b4.npz) from the [v0.1.0 release](https://github.com/OmerAkil/Sentinel-1-SAR-Vessel-Detection/releases/tag/v0.1.0). Save the file in `sar/assets/` and run `setup_windows.cmd` again. A failed checksum stops setup without replacing an existing file.
 
 | CircleNet-B4 export | Expected value |
 |---|---|
@@ -22,9 +22,9 @@ During private testing, download circlenet-b4.npz from the v0.1.0 draft under [R
 
 The export contains parameters and buffers from epoch 10. The original training checkpoint stays private.
 
-The project trained V2 and CircleNet on five xView3 development scenes. See the [V2 metadata](../sar/assets/model_metadata.json) for the training scene IDs. CircleNet uses the first-place architecture with an EfficientNet-B4 encoder. The target model contains 19,557,918 model parameters. Its stored tensor digest is independent of compression and Python serialization.
+The project trained V2 and CircleNet on five xView3 development scenes. See the [V2 metadata](../sar/assets/model_metadata.json) for the training scene IDs. CircleNet uses the first-place architecture with an EfficientNet-B4 encoder. The model contains 19,557,918 parameters. Its stored tensor digest is independent of compression and Python serialization.
 
-### Installing the classifiers
+## Installing the classifiers
 
 Setup retrieves the [original classifier source](sources.md) using the pinned Docker registry layer digest. The 3.46 GB compressed data layer is downloaded in resumable chunks and verified. Only ten named regular files are extracted. The program verifies all ten files and removes the temporary chunks. The ten models occupy about 1.71 GB. This procedure needs no Docker installation and never runs the image. It requires access to the public registry. A retry checks existing files first. A conflicting file stops setup.
 

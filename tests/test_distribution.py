@@ -44,6 +44,24 @@ class Distribution(unittest.TestCase):
         self.assertEqual(data["hardware"]["models_exercised"], 12)
         self.assertEqual(len(download.FILES), 10)
 
+    def test_clean_install_evidence(self):
+        from tools import fetch_detector
+
+        run = json.loads((ROOT / "benchmark/clean_install.json").read_bytes())
+        expected = json.loads((ROOT / "benchmark/control.json").read_bytes())
+        result = run["comparison"]
+        self.assertTrue(result["passed"])
+        self.assertEqual(result["differences"], [])
+        self.assertEqual(result["checks"], len(expected))
+        self.assertEqual(result["observed"], expected)
+        self.assertEqual(run["model_sha256"], fetch_detector.SHA256)
+        self.assertEqual(run["model_bytes"], fetch_detector.SIZE)
+        self.assertEqual(run["hardware"]["circle_state_sha256"], weights.CONTROL["state"])
+        self.assertEqual(run["hardware"]["models_exercised"], 12)
+        self.assertEqual(run["test_installation"]["installation"], "fresh")
+        self.assertTrue(run["test_installation"]["environment_verified"])
+        self.assertTrue(all(run["probe_match"].values()))
+
     def test_weight_integrity(self):
         p = self.directory / "test.npz"
         values = {"test": np.array([0.0, 1.0], np.float32), "counter": np.array(2, np.int64)}

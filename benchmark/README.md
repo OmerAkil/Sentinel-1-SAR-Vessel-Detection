@@ -34,7 +34,16 @@ This check is separate from inference and needs no labels. Run it after processi
 
 The verifier checks six output files against the run's own hashes. It then compares 18 fields to [control.json](control.json), including the source archive, grid eligibility, ordered candidate positions, detector ranks, classifier chips, votes above 0.5 and final decisions. A mismatch returns a nonzero status. The test allows differences in raw probabilities that leave the compared decisions unchanged.
 
-The [reference GPU receipt](reference_gpu.json) records a run with the original checkpoint and geographic cache on an RTX 3060. It took 1,158.55 seconds from scene processing through export, including online retrieval. Installation and the separate GPU diagnostic are outside this time. The example scene is included in the original 137 and contributes no extra independent evaluation data.
+Two Windows runs on a GeForce RTX 3060 reproduced the same reference output.
+
+| Run | Setup | Scene processing | Fields matched |
+|---|---|---:|---:|
+| [Original GPU environment](reference_gpu.json) | Existing Python packages, checkpoint and map cache | 19 min 19 s | 18/18 |
+| [Fresh installation](clean_install.json) | New Python environment, exported CircleNet weights and fresh downloads | 19 min 16 s | 18/18 |
+
+The fresh installation took 11 min 20 s. The entire check took 30 min 56 s including setup, diagnostics and comparison. The program downloaded the classifiers, scene, maps and radar history. The CircleNet tensor file was already present and verified against the trained model. The published installer adds a download step for machines that lack that file. Scene processing and inference code are unchanged.
+
+The example produced 4,645 proposals. Selection retained 1,882, classifier voting retained 1,841 and the final contrast check retained 1,591. This scene is already in the 137-scene evaluation and contributes no additional independent test data.
 
 ### Audit the metrics
 

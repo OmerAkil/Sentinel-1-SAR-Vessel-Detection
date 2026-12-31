@@ -1,0 +1,96 @@
+{
+  "scope": "One known xView3 scene on Windows x64. Fresh local installation using the verified CircleNet file already on disk. Public release asset download is a separate check.",
+  "platform": "Windows x64",
+  "scene_id": "028df92a2e68b7bap",
+  "model_source": "local tensor export",
+  "model_bytes": 73289798,
+  "model_sha256": "b8b085b77fa062f2c0f6b12621983eda30a469c07884f20065faa939788b94ad",
+  "downloads": [
+    "Python runtime and packages",
+    "ten classifiers",
+    "native xView3 archive",
+    "geographic inputs",
+    "three passes of radar data"
+  ],
+  "test_installation": {
+    "installation": "fresh",
+    "environment_verified": true,
+    "dependency_installer_sha256": "51b28e319ceb4792cd2ceda3d4a0f58e321dbd248d10d0975e06bec7a6ab7ab9",
+    "tested_bootstrap_sha256": "2cd877a911edb6d1ec885f3f2a68332581a4bbbde36456be0ea1d8be04152f84"
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "gpu_bytes": 12884377600,
+    "capability": [
+      8,
+      6
+    ],
+    "cuda": "11.3",
+    "cudnn": 8200,
+    "torch": "1.10.0+cu113",
+    "numpy": "1.24.4",
+    "python": "3.9.25",
+    "torchvision": "0.11.1+cu113",
+    "timm": "0.4.12",
+    "scipy": "1.10.1",
+    "rasterio": "1.4.3",
+    "pyogrio": "0.10.0",
+    "pyproj": "3.6.1",
+    "shapely": "2.0.7",
+    "weights_checked": 12,
+    "circle_state_sha256": "8bc07b3c92512926f0466387b38f0973a98f23713413daae7e2b5acc969aff9f",
+    "model_list_sha256": "c2af365732ecdc13376594b3454f125a42d1c94e66a87adb21815893af7931d5",
+    "batch_sizes": {
+      "v2": 1,
+      "circle": 2,
+      "classifiers": 8
+    },
+    "tf32": {
+      "v2": false,
+      "circle": true,
+      "classifiers": false
+    },
+    "v2_max_error": 1.430511474609375e-06,
+    "circle_probe_sha256": "05efbb4a9111761e46263e502fe96915f2252647c4bd1b5060ddaf1047b27834",
+    "classifier_probe_sha256": "2cbe9284766d34fe3b7f769359eccf08f54f1b22d8d44d9bb9c3bf90e7d9986d",
+    "models_exercised": 12,
+    "peak_gpu_bytes": 500152320
+  },
+  "probe_match": {
+    "circle_probe_sha256": true,
+    "classifier_probe_sha256": true
+  },
+  "comparison": {
+    "passed": true,
+    "checks": 18,
+    "differences": [],
+    "observed": {
+      "reports": 1591,
+      "proposals": 4645,
+      "classified": 1208,
+      "broad": 1882,
+      "after_type": 1841,
+      "ordered_sites": "8c93dcf50e18e8dae265f95ad1332580ab904cf2ef6eaacc0ab6283f2115e3b1",
+      "ordered_pixels": "e3efa532f6101a7ce5fe2c8cd3cc362e41d60e063ee77fe74db553f9c693154f",
+      "detector_ranks": "694cb0e1d1c15946120169cfc8fe084f1ea43b461c1d63ed5b732f15c84fee52",
+      "selection": "e1bce5cf6262468eed8bdeb22a5d87fe1e8866c77403502a91fada01306e626f",
+      "classifier_inputs": "bc20f18e8ae699d84674010872ea2306b5ddc7fd006efedde012689b508c1f9d",
+      "classifier_votes": "25dc3f116c1f57844cdc15e4dff7ca4127591ca4e84534c629e3e4685b7ba10f",
+      "decisions": "e968e2061cee956616176ab9fcef2128c5147ea94bb25ead6b04207b5a6d3be8",
+      "scene_id": "028df92a2e68b7bap",
+      "archive_sha256": "69022663aff3319b38f12e6184e91977c9744b97481855169c825edf5290a202",
+      "domain_sha256": "23e56e207a92ad9adfc3a56666086830b7214885444a500f7fd09a11af01d429",
+      "eligible_centres": 421561769,
+      "v2_positions_sha256": "cc227d9e102a7194c9a063b8db6d689c99a7f7e83aa4cbefc0da362ed7ae69b6",
+      "circle_positions_sha256": "0c44b0b28dbd9b2a6877292ffe21d8df6cf27e10d1f72da44f0d2215f6aa0238"
+    }
+  },
+  "timing": {
+    "install_seconds": 679.7382916,
+    "total_seconds": 1855.7385746,
+    "v2_seconds": 40.00193869999998,
+    "circle_seconds": 313.7301674,
+    "classifier_seconds": 118.91666650000002,
+    "elapsed_seconds": 1155.8130589999998
+  }
+}
