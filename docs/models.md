@@ -8,6 +8,17 @@ The application requires two detectors and ten classifiers. There is no reduced 
 | CircleNet-B4 | sar/assets/circlenet-b4.npz | Names, types, shapes and SHA-256 across all parameters and buffers |
 | Ten ResNet-101 IBN classifiers | models/P89_tumen | Expected byte count and SHA-256 before loading each checkpoint |
 
+## Detector licenses
+
+The [MIT License](../LICENSE) covers OmerAkil’s rights in both of the following v0.1.0 detector files. For this grant, the term “Software” includes these weights to the extent of those rights.
+
+| File | SHA-256 of the distributed file |
+|---|---|
+| [V2 U-Net](../sar/assets/model_weights.npz) | `58af3755e5d375de9d1a701cfc011904b4018cfba771bb2396b1b82023b79609` |
+| [CircleNet-B4](https://github.com/OmerAkil/Sentinel-1-SAR-Vessel-Detection/releases/download/v0.1.0/circlenet-b4.npz) | `b8b085b77fa062f2c0f6b12621983eda30a469c07884f20065faa939788b94ad` |
+
+CircleNet-B4 uses an EfficientNet encoder fine-tuned for vessel detection. Its pretrained initialization retains the [upstream Apache 2.0 terms](TIMM_APACHE_2.0.txt). Keep the applicable [notices and modification history](sources.md#software-and-models) with redistributed files. The ten classifier checkpoints come from a separate provider and fall outside this grant.
+
 ## Installing CircleNet
 
 V2 ships with the source. The [model installer](../tools/fetch_detector.py) checks for the CircleNet-B4 archive under sar/assets. If the file is missing, it requests the v0.1.0 GitHub release asset over HTTPS. It verifies the file size and SHA-256 digest before installation. The inference code independently checks all 868 tensors against the trained state.

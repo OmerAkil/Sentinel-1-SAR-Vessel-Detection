@@ -2,7 +2,7 @@
 
 Find vessel candidates in dual-polarization Sentinel-1 imagery on a Windows PC with an NVIDIA GPU. The pipeline combines two radar detectors with geographic filtering, radar history and ten classifiers. It exports an interactive map, a GIS point layer and a table showing why each candidate was kept or rejected.
 
-[Download v0.1.0](https://github.com/OmerAkil/Sentinel-1-SAR-Vessel-Detection/archive/refs/tags/v0.1.0.zip) · [Input guide](docs/inputs.md) · [Evaluation](benchmark/README.md) · [Model files](docs/models.md)
+[Download v0.1.0](https://github.com/OmerAkil/Sentinel-1-SAR-Vessel-Detection/archive/refs/tags/v0.1.0.zip) · [Input guide](docs/inputs.md) · [Evaluation](benchmark/README.md) · [Model files](docs/models.md) · [MIT license](#license)
 
 ![Northern Adriatic radar example with candidates grouped by detector support](docs/adriatic.png)
 
@@ -75,3 +75,9 @@ Run the first command after processing the reference archive. The second command
 ~~~
 
 The [reference check](benchmark/README.md#reference-run) tests reproducibility on one known scene. The 137-scene scores come from the frozen research pipeline. See [sources and acknowledgements](docs/sources.md).
+
+## License
+
+OmerAkil licenses the original code and documentation under the [MIT License](LICENSE). The same grant covers OmerAkil’s rights in the trained [V2 U-Net and CircleNet-B4 weights](docs/models.md#detector-licenses). It applies to [v0.1.0](https://github.com/OmerAkil/Sentinel-1-SAR-Vessel-Detection/releases/tag/v0.1.0), including the separately distributed CircleNet file.
+
+Third-party code, pretrained components, the ten downloaded classifiers, imagery and map data retain their [respective terms](docs/sources.md). The original v0.1.0 archive predates this notice. [Download the source with the license and notices](https://github.com/OmerAkil/Sentinel-1-SAR-Vessel-Detection/archive/refs/heads/main.zip) or keep a copy of the linked terms with that archive.
