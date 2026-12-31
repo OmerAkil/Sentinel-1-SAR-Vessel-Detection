@@ -6,7 +6,7 @@ This Windows application turns a Sentinel-1 VV/VH scene into **vessel candidates
 
 The program operates without AIS or reference annotations.
 
-> **Release candidate.** This source snapshot awaits the verified CircleNet tensor file and a clean Windows installation test. Setup checks for that file before making any downloads. See [model availability](docs/models.md).
+> **Release candidate.** The Windows installation check is pending. While v0.1.0 is a private draft, repository maintainers can [install the verified model manually](docs/models.md). Automatic model download requires a published release.
 
 ![Northern Adriatic radar example with candidates grouped by detector support](docs/adriatic.png)
 
@@ -16,7 +16,7 @@ Use a 64-bit Windows PC with an NVIDIA driver that supports the pinned PyTorch 1
 
 ### 1. Install once
 
-Open Command Prompt in a short, writable repository path, for example `D:\sar`. The installer uses Windows curl, PowerShell and tar. It creates its own Python environment, downloads hash-checked dependencies and retrieves ten classifiers from the original public model source. Allow approximately 6.3 GB of installation downloads. You can rerun setup after an interrupted transfer.
+Open Command Prompt in a short, writable repository path, for example `D:\sar`. The installer uses Windows curl, PowerShell and tar. It creates its own Python environment, checks the CircleNet release file, installs pinned dependencies and retrieves ten classifiers from the original public model source. Allow approximately 6.4 GB of installation downloads. You can rerun setup after an interrupted transfer.
 
 ~~~bat
 setup_windows.cmd

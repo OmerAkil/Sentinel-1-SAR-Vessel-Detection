@@ -13,10 +13,6 @@ set "CONDA_PREFIX="
 set "BASE=_runtime\python\python.exe"
 set "URL=https://releases.astral.sh/github/python-build-standalone/releases/download/20251031/cpython-3.9.25%%2B20251031-x86_64-pc-windows-msvc-install_only_stripped.tar.gz"
 set "HASH=6898722ab4242e304daf1490e2545bee7e7befacef82a9362f9496c0ee616ece"
-if not exist "sar\assets\circlenet-b4.npz" (
- echo Missing CircleNet model. See docs\models.md for the release status.
- goto failed
-)
 if not exist "_runtime" mkdir "_runtime"
 if exist "_runtime\ready-%HASH%" if exist "%BASE%" goto runtime
 echo Retrieving the local Python 3.9.25 runtime for Windows x64.
@@ -30,6 +26,8 @@ if not exist "%BASE%" goto failed
 echo verified>"_runtime\ready-%HASH%"
 del "_runtime\python.tar.gz"
 :runtime
+"%BASE%" -I -B -u -X utf8 tools\fetch_detector.py
+if errorlevel 1 goto failed
 "%BASE%" -I -B -u -X utf8 tools\install.py
 if errorlevel 1 goto failed
 echo Ready. Run sar.cmd doctor to exercise all twelve networks on your GPU.

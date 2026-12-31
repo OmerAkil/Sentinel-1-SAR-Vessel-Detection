@@ -31,3 +31,4 @@ local-models/
 *.csv.gz
 *.log
 *.tar
+/sar/assets/circlenet-b4.npz
