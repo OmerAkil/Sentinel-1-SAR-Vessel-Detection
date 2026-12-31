@@ -1,0 +1,6435 @@
+{
+ "028df92a2e68b7bap": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1846563214,
+    "etag": "\"0x8D9C4D79953CF41\"",
+    "header_sha256": "8713cdfbef05056cd27ab72b23e8d79e9371b1c726aefc6030afaa3abe94f799",
+    "lag_days": 0,
+    "product": "S1B_IW_GRDH_1SDV_20200401T051836_20200401T051901_020946_027BB4_B4B9"
+   },
+   {
+    "band": "vh",
+    "bytes": 1832575608,
+    "etag": "\"0x8D9C4D9FDAE6298\"",
+    "header_sha256": "17e1228fa9aa4284b51e833892dd61f13b0bbc00855b42c566816200b8922ae5",
+    "lag_days": 0,
+    "product": "S1B_IW_GRDH_1SDV_20200401T051836_20200401T051901_020946_027BB4_B4B9"
+   },
+   {
+    "band": "vh",
+    "bytes": 1856223883,
+    "etag": "\"0x8D9FDBBD330F382\"",
+    "header_sha256": "199b5b5ab8936c47c55ab731125a3118b88d18b5ddedb98313a0886b0aa1281f",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200320T051811_20200320T051836_020771_02762C_6BF3"
+   },
+   {
+    "band": "vh",
+    "bytes": 1835379638,
+    "etag": "\"0x8D9C5C4D57D9B87\"",
+    "header_sha256": "ab2311e88a537988f5bcb498e8a2f7d91b9110b26ab253e4a9163c9cce8e1ad4",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200320T051836_20200320T051901_020771_02762C_F958"
+   },
+   {
+    "band": "vh",
+    "bytes": 1840796239,
+    "etag": "\"0x8D9C4EE4BB55B1F\"",
+    "header_sha256": "4e2c0a5353d6a57fad5f70c33a6ce149bedf7b1951927f72989b8e12333a80da",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200320T051901_20200320T051926_020771_02762C_55BB"
+   },
+   {
+    "band": "vh",
+    "bytes": 1857887818,
+    "etag": "\"0x8D9FD5C8394C563\"",
+    "header_sha256": "b329225c85c0e00abcf6c5d31b7fb4b7a1e9aebf01458dda175cecaefd02f493",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200308T051811_20200308T051836_020596_0270A3_56EF"
+   },
+   {
+    "band": "vh",
+    "bytes": 1831565915,
+    "etag": "\"0x8D9C4DCF7F6559A\"",
+    "header_sha256": "b7a33937bd94e1487fd2c5e1c4a6936e98b6289a806ad57e53b6c10bf1a4d40e",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200308T051836_20200308T051901_020596_0270A3_5923"
+   },
+   {
+    "band": "vh",
+    "bytes": 1842353629,
+    "etag": "\"0x8D9C5C1568AD31B\"",
+    "header_sha256": "8033924ae4fb60e9deeac628cb8ca26fa530429fc67cb31f54140d195d0e32fe",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200308T051901_20200308T051926_020596_0270A3_FC52"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "cdse_product_id": "e05f45db-2417-54d0-b695-eacf98025c8a",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          13.604913,
+          43.667919
+         ],
+         [
+          14.020319,
+          45.166462
+         ],
+         [
+          10.739429,
+          45.569313
+         ],
+         [
+          10.407399,
+          44.070854
+         ],
+         [
+          13.604913,
+          43.667919
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1B_IW_GRDH_1SDV_20200401T051836_20200401T051901_020946_027BB4_B4B9",
+     "props": {
+      "end_datetime": "2020-04-01T05:19:01.785000Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21920,
+       29081
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       131670.0,
+       0.0,
+       -10.0,
+       5055080.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20946,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 95,
+      "start_datetime": "2020-04-01T05:18:36.787000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/4/1/IW/DV/S1B_IW_GRDH_1SDV_20200401T051836_20200401T051901_020946_027BB4_B4B9/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/4/1/IW/DV/S1B_IW_GRDH_1SDV_20200401T051836_20200401T051901_020946_027BB4_B4B9/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         14.0292734,
+         45.4699833
+        ],
+        [
+         14.3684407,
+         46.6749753
+        ],
+        [
+         11.0928162,
+         47.0657318
+        ],
+        [
+         10.7880028,
+         45.5642147
+        ],
+        [
+         13.9503454,
+         45.1761086
+        ],
+        [
+         14.0292734,
+         45.4699833
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200320T051811_20200320T051836_020771_02762C_6BF3",
+     "props": {
+      "end_datetime": "2020-03-20T05:18:36.555116Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21866,
+       29001
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       167040.0,
+       0.0,
+       -10.0,
+       5220690.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20771,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 95,
+      "start_datetime": "2020-03-20T05:18:11.556836Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1B_IW_GRDH_1SDV_20200320T051811_20200320T051836_020771_02762C_6BF3/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1B_IW_GRDH_1SDV_20200320T051811_20200320T051836_020771_02762C_6BF3/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         13.6346956,
+         43.9795721
+        ],
+        [
+         13.5517409,
+         43.6752173
+        ],
+        [
+         10.4635458,
+         44.06526
+        ],
+        [
+         10.790525,
+         45.5639028
+        ],
+        [
+         13.9508544,
+         45.1761133
+        ],
+        [
+         13.6346956,
+         43.9795721
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200320T051836_20200320T051901_020771_02762C_F958",
+     "props": {
+      "end_datetime": "2020-03-20T05:19:01.556388Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21921,
+       29081
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       131610.0,
+       0.0,
+       -10.0,
+       5055090.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20771,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 95,
+      "start_datetime": "2020-03-20T05:18:36.556612Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1B_IW_GRDH_1SDV_20200320T051836_20200320T051901_020771_02762C_F958/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1B_IW_GRDH_1SDV_20200320T051836_20200320T051901_020771_02762C_F958/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         13.2230308,
+         42.4908776
+        ],
+        [
+         13.1361227,
+         42.1774496
+        ],
+        [
+         10.1459703,
+         42.5641251
+        ],
+        [
+         10.4630372,
+         44.0645646
+        ],
+        [
+         13.5518649,
+         43.6752189
+        ],
+        [
+         13.3605525,
+         42.976913
+        ],
+        [
+         13.3150454,
+         42.8423485
+        ],
+        [
+         13.2776389,
+         42.8233314
+        ],
+        [
+         13.3015505,
+         42.7720895
+        ],
+        [
+         13.2230308,
+         42.4908776
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200320T051901_20200320T051926_020771_02762C_55BB",
+     "props": {
+      "end_datetime": "2020-03-20T05:19:26.556155Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21971,
+       29134
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       96320.0,
+       0.0,
+       -10.0,
+       4890110.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20771,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 95,
+      "start_datetime": "2020-03-20T05:19:01.557876Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1B_IW_GRDH_1SDV_20200320T051901_20200320T051926_020771_02762C_55BB/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1B_IW_GRDH_1SDV_20200320T051901_20200320T051926_020771_02762C_55BB/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         14.0279943,
+         45.4699724
+        ],
+        [
+         14.367787,
+         46.6749717
+        ],
+        [
+         11.0920278,
+         47.0657048
+        ],
+        [
+         10.7873705,
+         45.5641014
+        ],
+        [
+         13.9497091,
+         45.1761027
+        ],
+        [
+         14.0279943,
+         45.4699724
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200308T051811_20200308T051836_020596_0270A3_56EF",
+     "props": {
+      "end_datetime": "2020-03-08T05:18:36.381544Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21866,
+       29003
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       166990.0,
+       0.0,
+       -10.0,
+       5220690.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20596,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 95,
+      "start_datetime": "2020-03-08T05:18:11.383152Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1B_IW_GRDH_1SDV_20200308T051811_20200308T051836_020596_0270A3_56EF/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1B_IW_GRDH_1SDV_20200308T051811_20200308T051836_020596_0270A3_56EF/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         13.6343258,
+         43.9793876
+        ],
+        [
+         13.5512427,
+         43.675301
+        ],
+        [
+         10.4629509,
+         44.0648762
+        ],
+        [
+         10.7897582,
+         45.5638745
+        ],
+        [
+         13.9504743,
+         45.1760197
+        ],
+        [
+         13.6343258,
+         43.9793876
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200308T051836_20200308T051901_020596_0270A3_5923",
+     "props": {
+      "end_datetime": "2020-03-08T05:19:01.381432Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21920,
+       29085
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       131540.0,
+       0.0,
+       -10.0,
+       5055090.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20596,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 95,
+      "start_datetime": "2020-03-08T05:18:36.383040Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1B_IW_GRDH_1SDV_20200308T051836_20200308T051901_020596_0270A3_5923/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1B_IW_GRDH_1SDV_20200308T051836_20200308T051901_020596_0270A3_5923/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         13.2227748,
+         42.4913239
+        ],
+        [
+         13.1361227,
+         42.1774496
+        ],
+        [
+         10.1455852,
+         42.5643788
+        ],
+        [
+         10.4624079,
+         44.0646296
+        ],
+        [
+         13.5514907,
+         43.6753042
+        ],
+        [
+         13.3603002,
+         42.9771795
+        ],
+        [
+         13.3145586,
+         42.8422512
+        ],
+        [
+         13.2766482,
+         42.8237667
+        ],
+        [
+         13.3010618,
+         42.7720822
+        ],
+        [
+         13.2227748,
+         42.4913239
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200308T051901_20200308T051926_020596_0270A3_FC52",
+     "props": {
+      "end_datetime": "2020-03-08T05:19:26.381320Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21971,
+       29135
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       96290.0,
+       0.0,
+       -10.0,
+       4890120.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20596,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 95,
+      "start_datetime": "2020-03-08T05:19:01.382928Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1B_IW_GRDH_1SDV_20200308T051901_20200308T051926_020596_0270A3_FC52/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1B_IW_GRDH_1SDV_20200308T051901_20200308T051926_020596_0270A3_FC52/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "208a9d1f469a80e1p": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1824520815,
+    "etag": "\"0x8D9C569DE17E7FE\"",
+    "header_sha256": "3064f70ac25ae96eeca015653d8515ef067489222a15f64b9db419a3789cecd7",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20201024T054845_20201024T054910_034934_0412E3_1B1C"
+   },
+   {
+    "band": "vh",
+    "bytes": 1812681622,
+    "etag": "\"0x8D9C56B98CF178B\"",
+    "header_sha256": "a5a987b906aa2539b35f0a38022f6df746f1b9d823e45175adc43dd501c2ab48",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20201024T054845_20201024T054910_034934_0412E3_1B1C"
+   },
+   {
+    "band": "vh",
+    "bytes": 1841912508,
+    "etag": "\"0x8D9C576F44C148D\"",
+    "header_sha256": "e7a89c3750d14dc4867c289d7f3406b1e3cd172e5c0b0d7c6d52c786bb02fbeb",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20201012T054820_20201012T054845_034759_040CCC_5DF8"
+   },
+   {
+    "band": "vh",
+    "bytes": 1812350777,
+    "etag": "\"0x8D9C5DB070EED09\"",
+    "header_sha256": "dbc58f578026e5f30351dc896a61050788147915c64a16c134577a28a011e69f",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20201012T054845_20201012T054910_034759_040CCC_805A"
+   },
+   {
+    "band": "vh",
+    "bytes": 1818863738,
+    "etag": "\"0x8D9C574B6B64A82\"",
+    "header_sha256": "3345f3773fb4ad956d20e2723e940a780ee0bf2f4b7eca33700bbc59eb33b260",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20201012T054910_20201012T054935_034759_040CCC_60D2"
+   },
+   {
+    "band": "vh",
+    "bytes": 1838709379,
+    "etag": "\"0x8D9C411EFED6CB8\"",
+    "header_sha256": "7d074bef4cd9392e3d930366cacf3f5830eaae66ce23a25062634299a3e9c61f",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200930T054820_20200930T054845_034584_0406B4_FE1F"
+   },
+   {
+    "band": "vh",
+    "bytes": 1812325410,
+    "etag": "\"0x8D9C411CC61AE2C\"",
+    "header_sha256": "53682983c42920db0d4d0b32b5c36f147fcdcbbffa6e366a3546390ae370cf18",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200930T054845_20200930T054910_034584_0406B4_7FC0"
+   },
+   {
+    "band": "vh",
+    "bytes": 1819148466,
+    "etag": "\"0x8D9C41192EC0D8A\"",
+    "header_sha256": "1f76c0d5d1bbfe81b79d285e242c7c206794fe26df4dcc87db6e0de137f6a30b",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200930T054910_20200930T054935_034584_0406B4_17E7"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.5659193,
+         56.9871685
+        ],
+        [
+         9.4442225,
+         56.682299
+        ],
+        [
+         5.3816071,
+         57.0864596
+        ],
+        [
+         5.8063495,
+         58.5787069
+        ],
+        [
+         10.0387019,
+         58.1694823
+        ],
+        [
+         9.5659193,
+         56.9871685
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20201024T054845_20201024T054910_034934_0412E3_1B1C",
+     "props": {
+      "end_datetime": "2020-10-24T05:49:10.393102Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21803,
+       29380
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       274120.0,
+       0.0,
+       -10.0,
+       6498820.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34934,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-10-24T05:48:45.393771Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/24/IW/DV/S1A_IW_GRDH_1SDV_20201024T054845_20201024T054910_034934_0412E3_1B1C/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/24/IW/DV/S1A_IW_GRDH_1SDV_20201024T054845_20201024T054910_034934_0412E3_1B1C/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         10.159809,
+         58.4609969
+        ],
+        [
+         10.0373397,
+         58.1694035
+        ],
+        [
+         5.8052294,
+         58.578724
+        ],
+        [
+         6.2338708,
+         60.0715441
+        ],
+        [
+         10.6651147,
+         59.6550254
+        ],
+        [
+         10.159809,
+         58.4609969
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20201012T054820_20201012T054845_034759_040CCC_5DF8",
+     "props": {
+      "end_datetime": "2020-10-12T05:48:45.495656Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21702,
+       29321
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       307920.0,
+       0.0,
+       -10.0,
+       6663690.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34759,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-10-12T05:48:20.496373Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T054820_20201012T054845_034759_040CCC_5DF8/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T054820_20201012T054845_034759_040CCC_5DF8/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.5647661,
+         56.9870839
+        ],
+        [
+         9.4435696,
+         56.6823014
+        ],
+        [
+         5.3804631,
+         57.0863367
+        ],
+        [
+         5.8058426,
+         58.5786044
+        ],
+        [
+         10.0375096,
+         58.1694021
+        ],
+        [
+         9.5647661,
+         56.9870839
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20201012T054845_20201012T054910_034759_040CCC_805A",
+     "props": {
+      "end_datetime": "2020-10-12T05:49:10.494939Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21802,
+       29378
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       274060.0,
+       0.0,
+       -10.0,
+       6498820.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34759,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-10-12T05:48:45.497156Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T054845_20201012T054910_034759_040CCC_805A/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T054845_20201012T054910_034759_040CCC_805A/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.0017418,
+         55.5109336
+        ],
+        [
+         8.8835234,
+         55.1931366
+        ],
+        [
+         4.9738698,
+         55.5926761
+        ],
+        [
+         5.3810613,
+         57.0861292
+        ],
+        [
+         9.4437328,
+         56.6823008
+        ],
+        [
+         9.0017418,
+         55.5109336
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20201012T054910_20201012T054935_034759_040CCC_60D2",
+     "props": {
+      "end_datetime": "2020-10-12T05:49:35.495722Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21911,
+       29419
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       239370.0,
+       0.0,
+       -10.0,
+       6334140.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34759,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-10-12T05:49:10.496439Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T054910_20201012T054935_034759_040CCC_60D2/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T054910_20201012T054935_034759_040CCC_60D2/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "cdse_product_id": "7dddf9b4-f245-55e0-bed3-7670a193a6c3",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          10.152491,
+          58.15625
+         ],
+         [
+          10.784353,
+          59.641403
+         ],
+         [
+          6.133073,
+          60.078934
+         ],
+         [
+          5.696109,
+          58.58717
+         ],
+         [
+          10.152491,
+          58.15625
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200930T054820_20200930T054845_034584_0406B4_FE1F",
+     "props": {
+      "end_datetime": "2020-09-30T05:48:45.141000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21700,
+       29317
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       307860.0,
+       0.0,
+       -10.0,
+       6663680.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34584,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-30T05:48:20.144000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054820_20200930T054845_034584_0406B4_FE1F/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054820_20200930T054845_034584_0406B4_FE1F/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "cdse_product_id": "5afbc3f5-d582-5eba-b5f5-54ef0276d2e8",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          9.548164,
+          56.670021
+         ],
+         [
+          10.152453,
+          58.156158
+         ],
+         [
+          5.697613,
+          58.58696
+         ],
+         [
+          5.270071,
+          57.095016
+         ],
+         [
+          9.548164,
+          56.670021
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200930T054845_20200930T054910_034584_0406B4_7FC0",
+     "props": {
+      "end_datetime": "2020-09-30T05:49:10.142000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21802,
+       29377
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       274010.0,
+       0.0,
+       -10.0,
+       6498820.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34584,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-30T05:48:45.143000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054845_20200930T054910_034584_0406B4_7FC0/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054845_20200930T054910_034584_0406B4_7FC0/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "cdse_product_id": "d5fcd9ed-1574-56a9-9e30-25309a7f46ba",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          8.977928,
+          55.181911
+         ],
+         [
+          9.548129,
+          56.669933
+         ],
+         [
+          5.271677,
+          57.094795
+         ],
+         [
+          4.862315,
+          55.602039
+         ],
+         [
+          8.977928,
+          55.181911
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200930T054910_20200930T054935_034584_0406B4_17E7",
+     "props": {
+      "end_datetime": "2020-09-30T05:49:35.141000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21909,
+       29417
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       239320.0,
+       0.0,
+       -10.0,
+       6334130.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34584,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-30T05:49:10.144000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054910_20200930T054935_034584_0406B4_17E7/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054910_20200930T054935_034584_0406B4_17E7/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "2afbfbcc8499a514p": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1840288520,
+    "etag": "\"0x8D9C4EC2DACF3B2\"",
+    "header_sha256": "50ecac654b28733a118d1e569b44baeccdf0ff3917340a8e508d994efc7afdf5",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200320T185905_20200320T185930_031763_03A9E6_9F1D"
+   },
+   {
+    "band": "vh",
+    "bytes": 1824394927,
+    "etag": "\"0x8D9C4EDAD9F36B4\"",
+    "header_sha256": "f67cff106703106e735438d9d50b851d89987d357d2bdcad3b19215063c7a1b8",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200320T185905_20200320T185930_031763_03A9E6_9F1D"
+   },
+   {
+    "band": "vh",
+    "bytes": 1805043701,
+    "etag": "\"0x8D9C4DBFB271711\"",
+    "header_sha256": "47256eb6bdb85209256a9bff40be345fca0c1032e54705746b47fc7f1b9b0753",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200308T185840_20200308T185905_031588_03A3C5_4A83"
+   },
+   {
+    "band": "vh",
+    "bytes": 1834499979,
+    "etag": "\"0x8D9C5C2F51A5B79\"",
+    "header_sha256": "78f84044f12cd0c021235ef31a4772fc77b4889b37fe09a7181f638dc4887f38",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200308T185905_20200308T185930_031588_03A3C5_360C"
+   },
+   {
+    "band": "vh",
+    "bytes": 2324824202,
+    "etag": "\"0x8D9C4E0B1AF69BD\"",
+    "header_sha256": "bd5960023cd0d9341acdbf4b0d0eb49572f3760011871aac75e713a105caaa2c",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200308T185930_20200308T190003_031588_03A3C5_5E10"
+   },
+   {
+    "band": "vh",
+    "bytes": 1803487147,
+    "etag": "\"0x8D9C506EE7D116C\"",
+    "header_sha256": "5ab460901821a11ee0f77a1ee6e9fc037a5ff1da841e616f1c8f0a3fe36bc61f",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200225T185840_20200225T185905_031413_039DBB_6592"
+   },
+   {
+    "band": "vh",
+    "bytes": 1836879323,
+    "etag": "\"0x8D9C50920B11387\"",
+    "header_sha256": "383a71053e7c6f7b4ad3a248f8ce15bcdeee755176694d8aa1324166db30aed2",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200225T185905_20200225T185930_031413_039DBB_2DBB"
+   },
+   {
+    "band": "vh",
+    "bytes": 2351186383,
+    "etag": "\"0x8D9C509EE1C2D8F\"",
+    "header_sha256": "b1aa85e0a3f4ec334cbbc359e991548b06f12a4c53d43c9336a14a8f2a2cfb62",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200225T185930_20200225T190003_031413_039DBB_0AC2"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "cdse_product_id": "a37fdba6-4dbf-5b45-b748-c2917e6cf6ac",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          -23.687334,
+          63.734631
+         ],
+         [
+          -18.591293,
+          64.180267
+         ],
+         [
+          -19.160511,
+          65.666801
+         ],
+         [
+          -24.536335,
+          65.208031
+         ],
+         [
+          -23.687334,
+          63.734631
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200320T185905_20200320T185930_031763_03A9E6_9F1D",
+     "props": {
+      "end_datetime": "2020-03-20T18:59:30.578000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32627,
+      "proj:shape": [
+       21392,
+       28308
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       334690.0,
+       0.0,
+       -10.0,
+       7284160.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31763,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 16,
+      "start_datetime": "2020-03-20T18:59:05.581000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1A_IW_GRDH_1SDV_20200320T185905_20200320T185930_031763_03A9E6_9F1D/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1A_IW_GRDH_1SDV_20200320T185905_20200320T185930_031763_03A9E6_9F1D/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         -20.4885623,
+         62.4971548
+        ],
+        [
+         -22.8866592,
+         62.2599759
+        ],
+        [
+         -23.6568581,
+         63.7378951
+        ],
+        [
+         -18.6082543,
+         64.1791367
+        ],
+        [
+         -18.1002653,
+         62.689521
+        ],
+        [
+         -20.4885623,
+         62.4971548
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200308T185840_20200308T185905_031588_03A3C5_4A83",
+     "props": {
+      "end_datetime": "2020-03-08T18:59:05.407016Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32627,
+      "proj:shape": [
+       21512,
+       28285
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       367390.0,
+       0.0,
+       -10.0,
+       7119450.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31588,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 16,
+      "start_datetime": "2020-03-08T18:58:40.408163Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1A_IW_GRDH_1SDV_20200308T185840_20200308T185905_031588_03A3C5_4A83/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1A_IW_GRDH_1SDV_20200308T185840_20200308T185905_031588_03A3C5_4A83/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         -21.1842654,
+         63.9776798
+        ],
+        [
+         -23.6567696,
+         63.7380314
+        ],
+        [
+         -24.4948647,
+         65.212503
+        ],
+        [
+         -19.1666513,
+         65.6665285
+        ],
+        [
+         -18.6073175,
+         64.179256
+        ],
+        [
+         -21.1842654,
+         63.9776798
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200308T185905_20200308T185930_031588_03A3C5_360C",
+     "props": {
+      "end_datetime": "2020-03-08T18:59:30.405869Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32627,
+      "proj:shape": [
+       21392,
+       28308
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       334720.0,
+       0.0,
+       -10.0,
+       7284160.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31588,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 16,
+      "start_datetime": "2020-03-08T18:59:05.408518Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1A_IW_GRDH_1SDV_20200308T185905_20200308T185930_031588_03A3C5_360C/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1A_IW_GRDH_1SDV_20200308T185905_20200308T185930_031588_03A3C5_360C/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         -19.1638021,
+         65.6714305
+        ],
+        [
+         -24.4949773,
+         65.2125453
+        ],
+        [
+         -25.6472217,
+         67.0451429
+        ],
+        [
+         -23.7685222,
+         67.2250272
+        ],
+        [
+         -23.8019798,
+         67.2815437
+        ],
+        [
+         -21.7989354,
+         67.4463542
+        ],
+        [
+         -21.8308133,
+         67.5095256
+        ],
+        [
+         -19.9988915,
+         67.636665
+        ],
+        [
+         -19.1638021,
+         65.6714305
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200308T185930_20200308T190003_031588_03A3C5_5E10",
+     "props": {
+      "end_datetime": "2020-03-08T19:00:03.617044Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32627,
+      "proj:shape": [
+       26681,
+       29266
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       292800.0,
+       0.0,
+       -10.0,
+       7503120.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31588,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 16,
+      "start_datetime": "2020-03-08T18:59:30.407371Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1A_IW_GRDH_1SDV_20200308T185930_20200308T190003_031588_03A3C5_5E10/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1A_IW_GRDH_1SDV_20200308T185930_20200308T190003_031588_03A3C5_5E10/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         -20.4899239,
+         62.4969802
+        ],
+        [
+         -22.8872254,
+         62.2597886
+        ],
+        [
+         -23.6574483,
+         63.7377046
+        ],
+        [
+         -18.6088865,
+         64.1789675
+        ],
+        [
+         -18.1006643,
+         62.6894394
+        ],
+        [
+         -20.4899239,
+         62.4969802
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200225T185840_20200225T185905_031413_039DBB_6592",
+     "props": {
+      "end_datetime": "2020-02-25T18:59:05.173830Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32627,
+      "proj:shape": [
+       21512,
+       28286
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       367350.0,
+       0.0,
+       -10.0,
+       7119430.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31413,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 16,
+      "start_datetime": "2020-02-25T18:58:40.176404Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/25/IW/DV/S1A_IW_GRDH_1SDV_20200225T185840_20200225T185905_031413_039DBB_6592/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/25/IW/DV/S1A_IW_GRDH_1SDV_20200225T185840_20200225T185905_031413_039DBB_6592/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         -21.183652,
+         63.9775908
+        ],
+        [
+         -23.6573513,
+         63.7377513
+        ],
+        [
+         -24.4957063,
+         65.2123935
+        ],
+        [
+         -19.1675271,
+         65.6664493
+        ],
+        [
+         -18.6079498,
+         64.1790868
+        ],
+        [
+         -21.183652,
+         63.9775908
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200225T185905_20200225T185930_031413_039DBB_2DBB",
+     "props": {
+      "end_datetime": "2020-02-25T18:59:30.174258Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32627,
+      "proj:shape": [
+       21394,
+       28310
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       334680.0,
+       0.0,
+       -10.0,
+       7284150.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31413,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 16,
+      "start_datetime": "2020-02-25T18:59:05.175331Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/25/IW/DV/S1A_IW_GRDH_1SDV_20200225T185905_20200225T185930_031413_039DBB_2DBB/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/25/IW/DV/S1A_IW_GRDH_1SDV_20200225T185905_20200225T185930_031413_039DBB_2DBB/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         -19.1646908,
+         65.6711719
+        ],
+        [
+         -24.495807,
+         65.2123463
+        ],
+        [
+         -25.6481206,
+         67.0450268
+        ],
+        [
+         -23.7701304,
+         67.2249097
+        ],
+        [
+         -23.8024433,
+         67.2815356
+        ],
+        [
+         -21.7998698,
+         67.4463495
+        ],
+        [
+         -21.8322156,
+         67.5094287
+        ],
+        [
+         -19.9998334,
+         67.6366708
+        ],
+        [
+         -19.1646908,
+         65.6711719
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200225T185930_20200225T190003_031413_039DBB_0AC2",
+     "props": {
+      "end_datetime": "2020-02-25T19:00:03.385531Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32627,
+      "proj:shape": [
+       26682,
+       29268
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       292750.0,
+       0.0,
+       -10.0,
+       7503110.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31413,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 16,
+      "start_datetime": "2020-02-25T18:59:30.175760Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/25/IW/DV/S1A_IW_GRDH_1SDV_20200225T185930_20200225T190003_031413_039DBB_0AC2/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/25/IW/DV/S1A_IW_GRDH_1SDV_20200225T185930_20200225T190003_031413_039DBB_0AC2/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "4b44c68f7c8568d1p": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 2074127783,
+    "etag": "\"0x8D9C4F4EF745CED\"",
+    "header_sha256": "53aa716b4af0cf5c1ddfa3d7420c5e2cf026d66a66f106f1f7f51983d6c8fa59",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200316T051342_20200316T051411_031696_03A79A_EE27"
+   },
+   {
+    "band": "vh",
+    "bytes": 2067238345,
+    "etag": "\"0x8D9C4F7212A4DF6\"",
+    "header_sha256": "60de13178acae310a7238b69b803815901b32e0acac8afb0ec81c49e1dfde5fe",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200316T051342_20200316T051411_031696_03A79A_EE27"
+   },
+   {
+    "band": "vh",
+    "bytes": 2055718466,
+    "etag": "\"0x8D9C4E245E4FA50\"",
+    "header_sha256": "cd7a3050c426596391af7805a8960b5ee7238338756ed91a0c0d11aeecaf5956",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200304T051342_20200304T051411_031521_03A18B_47FC"
+   },
+   {
+    "band": "vh",
+    "bytes": 1823861920,
+    "etag": "\"0x8D9C4E22360A4DC\"",
+    "header_sha256": "5f85fa660fa56fefc2d32aee2cda787676e7fe2603160e269366b5a0b1c66e18",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200304T051411_20200304T051436_031521_03A18B_1B67"
+   },
+   {
+    "band": "vh",
+    "bytes": 2069245003,
+    "etag": "\"0x8D9C50E49BB3DE7\"",
+    "header_sha256": "59f488f2ddb7c900d8f99b6cf051e3729acc6252aab1bd482a625a4b0123c485",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200221T051342_20200221T051411_031346_039B7B_B7F8"
+   },
+   {
+    "band": "vh",
+    "bytes": 1825836450,
+    "etag": "\"0x8D9C50C554CE731\"",
+    "header_sha256": "aeddaa1871b9c9a15e2b8c41fcf4af6821a40ab312d9c212f32a381b4ffd1e36",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200221T051411_20200221T051436_031346_039B7B_162D"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.0635632,
+         4.6365534
+        ],
+        [
+         8.9552664,
+         4.1114797
+        ],
+        [
+         6.7366687,
+         4.5747603
+        ],
+        [
+         7.0682558,
+         6.2016062
+        ],
+        [
+         7.7558467,
+         6.0610406
+        ],
+        [
+         7.768544,
+         6.1190432
+        ],
+        [
+         8.5472035,
+         5.9587024
+        ],
+        [
+         8.5621517,
+         6.0214037
+        ],
+        [
+         9.3165852,
+         5.8649882
+        ],
+        [
+         9.0635632,
+         4.6365534
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200316T051342_20200316T051411_031696_03A79A_EE27",
+     "props": {
+      "end_datetime": "2020-03-16T05:14:11.663362Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       24515,
+       28699
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       248120.0,
+       0.0,
+       -10.0,
+       699570.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31696,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-03-16T05:13:42.654631Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/16/IW/DV/S1A_IW_GRDH_1SDV_20200316T051342_20200316T051411_031696_03A79A_EE27/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/16/IW/DV/S1A_IW_GRDH_1SDV_20200316T051342_20200316T051411_031696_03A79A_EE27/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "cdse_product_id": "98e65579-7d88-56a5-823f-c17033ecea96",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          8.956841,
+          4.111349
+         ],
+         [
+          9.318038,
+          5.86622
+         ],
+         [
+          7.085399,
+          6.325591
+         ],
+         [
+          6.731361,
+          4.575599
+         ],
+         [
+          8.956841,
+          4.111349
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200304T051342_20200304T051411_031521_03A18B_47FC",
+     "props": {
+      "end_datetime": "2020-03-04T05:14:11.505000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       24512,
+       28699
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       248180.0,
+       0.0,
+       -10.0,
+       699550.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31521,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-03-04T05:13:42.501000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/4/IW/DV/S1A_IW_GRDH_1SDV_20200304T051342_20200304T051411_031521_03A18B_47FC/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/4/IW/DV/S1A_IW_GRDH_1SDV_20200304T051342_20200304T051411_031521_03A18B_47FC/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "cdse_product_id": "e062b351-0442-5fc4-8462-1bc63ac53cd0",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          8.643222,
+          2.599025
+         ],
+         [
+          8.956822,
+          4.111259
+         ],
+         [
+          6.731167,
+          4.575545
+         ],
+         [
+          6.422107,
+          3.067604
+         ],
+         [
+          8.643222,
+          2.599025
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200304T051411_20200304T051436_031521_03A18B_1B67",
+     "props": {
+      "end_datetime": "2020-03-04T05:14:36.505000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21888,
+       28174
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       213450.0,
+       0.0,
+       -10.0,
+       506150.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31521,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-03-04T05:14:11.507000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/4/IW/DV/S1A_IW_GRDH_1SDV_20200304T051411_20200304T051436_031521_03A18B_1B67/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/4/IW/DV/S1A_IW_GRDH_1SDV_20200304T051411_20200304T051436_031521_03A18B_1B67/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.064014,
+         4.6369153
+        ],
+        [
+         8.9556268,
+         4.1114797
+        ],
+        [
+         6.736939,
+         4.5747611
+        ],
+        [
+         7.0686169,
+         6.201698
+        ],
+        [
+         7.7560272,
+         6.0611315
+        ],
+        [
+         7.7688149,
+         6.1191342
+        ],
+        [
+         8.5475649,
+         5.9587931
+        ],
+        [
+         8.5624225,
+         6.0216753
+        ],
+        [
+         9.317037,
+         5.8652593
+        ],
+        [
+         9.064014,
+         4.6369153
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200221T051342_20200221T051411_031346_039B7B_B7F8",
+     "props": {
+      "end_datetime": "2020-02-21T05:14:11.509605Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       24515,
+       28700
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       248150.0,
+       0.0,
+       -10.0,
+       699580.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31346,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-02-21T05:13:42.499316Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/21/IW/DV/S1A_IW_GRDH_1SDV_20200221T051342_20200221T051411_031346_039B7B_B7F8/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/21/IW/DV/S1A_IW_GRDH_1SDV_20200221T051342_20200221T051411_031346_039B7B_B7F8/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         8.6940748,
+         2.8552676
+        ],
+        [
+         8.6405695,
+         2.5994048
+        ],
+        [
+         6.427085,
+         3.0666598
+        ],
+        [
+         6.7386079,
+         4.573998
+        ],
+        [
+         8.9558971,
+         4.1113892
+        ],
+        [
+         8.8257637,
+         3.6079589
+        ],
+        [
+         8.8202986,
+         3.4642927
+        ],
+        [
+         8.6940748,
+         2.8552676
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200221T051411_20200221T051436_031346_039B7B_162D",
+     "props": {
+      "end_datetime": "2020-02-21T05:14:36.509653Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21888,
+       28175
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       213410.0,
+       0.0,
+       -10.0,
+       506140.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31346,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-02-21T05:14:11.511093Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/21/IW/DV/S1A_IW_GRDH_1SDV_20200221T051411_20200221T051436_031346_039B7B_162D/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/21/IW/DV/S1A_IW_GRDH_1SDV_20200221T051411_20200221T051436_031346_039B7B_162D/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "6ee297d992606341p": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1825486302,
+    "etag": "\"0x8D9C4C108B39F04\"",
+    "header_sha256": "648a599c1965001b0641bbb6fc17071a4eb01bcb65c53a1da52164ae4252f665",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200403T165818_20200403T165843_031966_03B109_8B22"
+   },
+   {
+    "band": "vh",
+    "bytes": 1817264525,
+    "etag": "\"0x8D9C4C29457B23F\"",
+    "header_sha256": "ad4f6aeab0ef494d9eae139743821925cd5b67f5c38f1f4c0b958d1a1efae429",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200403T165818_20200403T165843_031966_03B109_8B22"
+   },
+   {
+    "band": "vh",
+    "bytes": 1820104193,
+    "etag": "\"0x8D9C4EEDCEA02D5\"",
+    "header_sha256": "85c08cd4284f06cf7295c0c5d48ae8b3e03454e252e07f98279390fe17104cde",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200322T165753_20200322T165818_031791_03AAE1_3918"
+   },
+   {
+    "band": "vh",
+    "bytes": 1822384991,
+    "etag": "\"0x8D9C5C94D088D58\"",
+    "header_sha256": "f68a6798acd2a8c9f4d0e496e028bac76dda3078b64ca52bded644434e7068ed",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200322T165818_20200322T165843_031791_03AAE1_28DC"
+   },
+   {
+    "band": "vh",
+    "bytes": 1840216176,
+    "etag": "\"0x8D9C5C4E30AFE74\"",
+    "header_sha256": "61feabf96b139334c1b83477dc12fda5d00efe38517a1b8b9422b057465397a0",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200322T165843_20200322T165908_031791_03AAE1_1DAE"
+   },
+   {
+    "band": "vh",
+    "bytes": 1823282744,
+    "etag": "\"0x8D9C4FB8128D452\"",
+    "header_sha256": "18fde4d5c04ab50754ef8b0b773944d15ba6a9e1cf59b1699e296362d3dc8b04",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200310T165752_20200310T165817_031616_03A4BC_9EC4"
+   },
+   {
+    "band": "vh",
+    "bytes": 1818627129,
+    "etag": "\"0x8D9C4FC2A434407\"",
+    "header_sha256": "287f1de447c75c06caefef02035efe0f0b25425d1a25fc2e14d551589413d203",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200310T165817_20200310T165842_031616_03A4BC_3909"
+   },
+   {
+    "band": "vh",
+    "bytes": 1838270254,
+    "etag": "\"0x8D9C5C7BDEA14CB\"",
+    "header_sha256": "785a0439cdb7ceb2ac57a92f4f35e53d8e2902391f21ebb45081fb518a0cda39",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200310T165842_20200310T165907_031616_03A4BC_E579"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "cdse_product_id": "a276273a-54ba-55b0-8d31-4769e81a068d",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          12.420241,
+          43.724007
+         ],
+         [
+          15.664145,
+          44.131355
+         ],
+         [
+          15.331435,
+          45.629627
+         ],
+         [
+          12.002726,
+          45.22234
+         ],
+         [
+          12.420241,
+          43.724007
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200403T165818_20200403T165843_031966_03B109_8B22",
+     "props": {
+      "end_datetime": "2020-04-03T16:58:43.324000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20850,
+       28869
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       264740.0,
+       0.0,
+       -10.0,
+       5053000.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31966,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-04-03T16:58:18.325000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/4/3/IW/DV/S1A_IW_GRDH_1SDV_20200403T165818_20200403T165843_031966_03B109_8B22/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/4/3/IW/DV/S1A_IW_GRDH_1SDV_20200403T165818_20200403T165843_031966_03B109_8B22/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         14.5632382,
+         42.4598744
+        ],
+        [
+         12.8633801,
+         42.2300589
+        ],
+        [
+         12.4634514,
+         43.729575
+        ],
+        [
+         15.5485886,
+         44.1184928
+        ],
+        [
+         15.8679289,
+         42.6183077
+        ],
+        [
+         14.5632382,
+         42.4598744
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200322T165753_20200322T165818_031791_03AAE1_3918",
+     "props": {
+      "end_datetime": "2020-03-22T16:58:18.080244Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20971,
+       28890
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       292480.0,
+       0.0,
+       -10.0,
+       4886720.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31791,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-03-22T16:57:53.081260Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/22/IW/DV/S1A_IW_GRDH_1SDV_20200322T165753_20200322T165818_031791_03AAE1_3918/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/22/IW/DV/S1A_IW_GRDH_1SDV_20200322T165753_20200322T165818_031791_03AAE1_3918/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         13.9113996,
+         43.9233906
+        ],
+        [
+         12.4640412,
+         43.7303083
+        ],
+        [
+         12.0489455,
+         45.2288008
+        ],
+        [
+         15.2195886,
+         45.6175991
+        ],
+        [
+         15.5487773,
+         44.1186269
+        ],
+        [
+         13.9113996,
+         43.9233906
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200322T165818_20200322T165843_031791_03AAE1_28DC",
+     "props": {
+      "end_datetime": "2020-03-22T16:58:43.080227Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20794,
+       28477
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       264750.0,
+       0.0,
+       -10.0,
+       5052440.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31791,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-03-22T16:58:18.081742Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/22/IW/DV/S1A_IW_GRDH_1SDV_20200322T165818_20200322T165843_031791_03AAE1_28DC/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/22/IW/DV/S1A_IW_GRDH_1SDV_20200322T165818_20200322T165843_031791_03AAE1_28DC/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         13.6000212,
+         45.4306034
+        ],
+        [
+         12.0495769,
+         45.2289072
+        ],
+        [
+         11.8404071,
+         46.0159553
+        ],
+        [
+         11.8554748,
+         46.1009783
+        ],
+        [
+         11.808066,
+         46.1511468
+        ],
+        [
+         11.7821903,
+         46.4032455
+        ],
+        [
+         11.6415082,
+         46.7291466
+        ],
+        [
+         14.8995498,
+         47.1176666
+        ],
+        [
+         15.2213853,
+         45.6178656
+        ],
+        [
+         13.6000212,
+         45.4306034
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200322T165843_20200322T165908_031791_03AAE1_1DAE",
+     "props": {
+      "end_datetime": "2020-03-22T16:59:08.079726Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20762,
+       28563
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       240650.0,
+       0.0,
+       -10.0,
+       5219660.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31791,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-03-22T16:58:43.080740Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/22/IW/DV/S1A_IW_GRDH_1SDV_20200322T165843_20200322T165908_031791_03AAE1_1DAE/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/22/IW/DV/S1A_IW_GRDH_1SDV_20200322T165843_20200322T165908_031791_03AAE1_1DAE/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         14.5620225,
+         42.4597797
+        ],
+        [
+         12.863259,
+         42.2300566
+        ],
+        [
+         12.4633273,
+         43.7295722
+        ],
+        [
+         15.5484637,
+         44.1184934
+        ],
+        [
+         15.8679289,
+         42.6183077
+        ],
+        [
+         14.5620225,
+         42.4597797
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200310T165752_20200310T165817_031616_03A4BC_9EC4",
+     "props": {
+      "end_datetime": "2020-03-10T16:58:17.902316Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20970,
+       28891
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       292470.0,
+       0.0,
+       -10.0,
+       4886710.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31616,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-03-10T16:57:52.903807Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/10/IW/DV/S1A_IW_GRDH_1SDV_20200310T165752_20200310T165817_031616_03A4BC_9EC4/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/10/IW/DV/S1A_IW_GRDH_1SDV_20200310T165752_20200310T165817_031616_03A4BC_9EC4/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         13.9110276,
+         43.9232971
+        ],
+        [
+         12.4637969,
+         43.7302129
+        ],
+        [
+         12.0488183,
+         45.2287976
+        ],
+        [
+         15.2194603,
+         45.6175993
+        ],
+        [
+         15.5486515,
+         44.1185375
+        ],
+        [
+         13.9110276,
+         43.9232971
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200310T165817_20200310T165842_031616_03A4BC_3909",
+     "props": {
+      "end_datetime": "2020-03-10T16:58:42.902322Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20794,
+       28477
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       264730.0,
+       0.0,
+       -10.0,
+       5052430.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31616,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-03-10T16:58:17.903813Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/10/IW/DV/S1A_IW_GRDH_1SDV_20200310T165817_20200310T165842_031616_03A4BC_3909/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/10/IW/DV/S1A_IW_GRDH_1SDV_20200310T165817_20200310T165842_031616_03A4BC_3909/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         13.59951,
+         45.4305971
+        ],
+        [
+         12.0493178,
+         45.2289905
+        ],
+        [
+         11.8435681,
+         46.0012814
+        ],
+        [
+         11.8553405,
+         46.1010646
+        ],
+        [
+         11.8079523,
+         46.1508736
+        ],
+        [
+         11.7820604,
+         46.4032418
+        ],
+        [
+         11.6413775,
+         46.7291428
+        ],
+        [
+         14.8995497,
+         47.1177566
+        ],
+        [
+         15.221257,
+         45.6178659
+        ],
+        [
+         13.59951,
+         45.4305971
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200310T165842_20200310T165907_031616_03A4BC_E579",
+     "props": {
+      "end_datetime": "2020-03-10T16:59:07.903466Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20762,
+       28563
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       240640.0,
+       0.0,
+       -10.0,
+       5219660.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31616,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-03-10T16:58:42.904447Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/10/IW/DV/S1A_IW_GRDH_1SDV_20200310T165842_20200310T165907_031616_03A4BC_E579/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/10/IW/DV/S1A_IW_GRDH_1SDV_20200310T165842_20200310T165907_031616_03A4BC_E579/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "97e4833c46771a67p": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1836362592,
+    "etag": "\"0x8D9C58571326D2F\"",
+    "header_sha256": "31fdb3eb178487abd5b206b7968b6a90a7d855d2ea28597a3ce7a150a6de5198",
+    "lag_days": 0,
+    "product": "S1B_IW_GRDH_1SDV_20200126T171746_20200126T171811_019991_025D16_859D"
+   },
+   {
+    "band": "vh",
+    "bytes": 1816661401,
+    "etag": "\"0x8D9C5873EFA6240\"",
+    "header_sha256": "31119c3c5717c2381b7c5c9c8bbc397175301b36874fbdda8cd22f8a3c06b459",
+    "lag_days": 0,
+    "product": "S1B_IW_GRDH_1SDV_20200126T171746_20200126T171811_019991_025D16_859D"
+   },
+   {
+    "band": "vh",
+    "bytes": 1814946590,
+    "etag": "\"0x8D9C596D42F1821\"",
+    "header_sha256": "a4ceb1ef1b711647294207d50702190ea4977c74e34907020d7ec205917179e5",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200114T171747_20200114T171812_019816_025780_7970"
+   },
+   {
+    "band": "vh",
+    "bytes": 1826200720,
+    "etag": "\"0x8D9C59538A871A3\"",
+    "header_sha256": "1ba991762e995c3952152ddea1627cd15cc16c49ad27ef9b0f86f35c694a3150",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200114T171812_20200114T171837_019816_025780_CF9E"
+   },
+   {
+    "band": "vh",
+    "bytes": 1814487581,
+    "etag": "\"0x8D9C58ED63A8AC6\"",
+    "header_sha256": "66ea8c230c0a7809198dd55f6f26eac1dae8a8eeadbcf3fd301ac9287a9a8d2c",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200102T171747_20200102T171812_019641_0251EB_E603"
+   },
+   {
+    "band": "vh",
+    "bytes": 1827194009,
+    "etag": "\"0x8D9C5DF35CA6B78\"",
+    "header_sha256": "4730abe8794656ddd502ceffb08fbe2d83bb45fc214a1931ba0fc89f41bb0dce",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200102T171812_20200102T171837_019641_0251EB_8358"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "cdse_product_id": "5bfe70a0-27dd-5832-91f1-39cd4038eb3a",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          3.951836,
+          57.037056
+         ],
+         [
+          8.291902,
+          57.466301
+         ],
+         [
+          7.85867,
+          58.957939
+         ],
+         [
+          3.336819,
+          58.522514
+         ],
+         [
+          3.951836,
+          57.037056
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1B_IW_GRDH_1SDV_20200126T171746_20200126T171811_019991_025D16_859D",
+     "props": {
+      "end_datetime": "2020-01-26T17:18:11.925000Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32631,
+      "proj:shape": [
+       22380,
+       29761
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       519680.0,
+       0.0,
+       -10.0,
+       6545730.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 19991,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 15,
+      "start_datetime": "2020-01-26T17:17:46.928000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/26/IW/DV/S1B_IW_GRDH_1SDV_20200126T171746_20200126T171811_019991_025D16_859D/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/26/IW/DV/S1B_IW_GRDH_1SDV_20200126T171746_20200126T171811_019991_025D16_859D/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         7.0998309,
+         57.364192
+        ],
+        [
+         4.0905937,
+         57.0532332
+        ],
+        [
+         3.4954041,
+         58.5407728
+        ],
+        [
+         7.778757,
+         58.9517893
+        ],
+        [
+         8.193074,
+         57.4583181
+        ],
+        [
+         7.0998309,
+         57.364192
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200114T171747_20200114T171812_019816_025780_7970",
+     "props": {
+      "end_datetime": "2020-01-14T17:18:12.205631Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32631,
+      "proj:shape": [
+       22380,
+       29761
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       519640.0,
+       0.0,
+       -10.0,
+       6545710.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 19816,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 15,
+      "start_datetime": "2020-01-14T17:17:47.206767Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/14/IW/DV/S1B_IW_GRDH_1SDV_20200114T171747_20200114T171812_019816_025780_7970/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/14/IW/DV/S1B_IW_GRDH_1SDV_20200114T171747_20200114T171812_019816_025780_7970/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         6.6208146,
+         58.8555684
+        ],
+        [
+         3.4953188,
+         58.5408181
+        ],
+        [
+         2.854131,
+         60.025365
+        ],
+        [
+         7.3370323,
+         60.443827
+        ],
+        [
+         7.7788498,
+         58.9518309
+        ],
+        [
+         6.6208146,
+         58.8555684
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200114T171812_20200114T171837_019816_025780_CF9E",
+     "props": {
+      "end_datetime": "2020-01-14T17:18:37.204936Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32631,
+      "proj:shape": [
+       22283,
+       29797
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       482250.0,
+       0.0,
+       -10.0,
+       6709770.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 19816,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 15,
+      "start_datetime": "2020-01-14T17:18:12.206054Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/14/IW/DV/S1B_IW_GRDH_1SDV_20200114T171812_20200114T171837_019816_025780_CF9E/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/14/IW/DV/S1B_IW_GRDH_1SDV_20200114T171812_20200114T171837_019816_025780_CF9E/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         7.1003384,
+         57.3642654
+        ],
+        [
+         4.0902641,
+         57.0532361
+        ],
+        [
+         3.4948888,
+         58.5407748
+        ],
+        [
+         7.7784229,
+         58.9518916
+        ],
+        [
+         8.1929589,
+         57.4586828
+        ],
+        [
+         7.1003384,
+         57.3642654
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200102T171747_20200102T171812_019641_0251EB_E603",
+     "props": {
+      "end_datetime": "2020-01-02T17:18:12.735555Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32631,
+      "proj:shape": [
+       22382,
+       29762
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       519620.0,
+       0.0,
+       -10.0,
+       6545720.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 19641,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 15,
+      "start_datetime": "2020-01-02T17:17:47.736679Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/2/IW/DV/S1B_IW_GRDH_1SDV_20200102T171747_20200102T171812_019641_0251EB_E603/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/2/IW/DV/S1B_IW_GRDH_1SDV_20200102T171747_20200102T171812_019641_0251EB_E603/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         6.6202957,
+         58.855583
+        ],
+        [
+         3.4949753,
+         58.5408194
+        ],
+        [
+         2.8535928,
+         60.0253644
+        ],
+        [
+         7.3366699,
+         60.4438388
+        ],
+        [
+         7.7785158,
+         58.9519332
+        ],
+        [
+         6.6202957,
+         58.855583
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200102T171812_20200102T171837_019641_0251EB_8358",
+     "props": {
+      "end_datetime": "2020-01-02T17:18:37.734430Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32631,
+      "proj:shape": [
+       22283,
+       29797
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       482230.0,
+       0.0,
+       -10.0,
+       6709770.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 19641,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 15,
+      "start_datetime": "2020-01-02T17:18:12.737053Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/2/IW/DV/S1B_IW_GRDH_1SDV_20200102T171812_20200102T171837_019641_0251EB_8358/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/2/IW/DV/S1B_IW_GRDH_1SDV_20200102T171812_20200102T171837_019641_0251EB_8358/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "9afdf1b6ba2e069ep": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1832591812,
+    "etag": "\"0x8D9C4110B5C740F\"",
+    "header_sha256": "3308d30c6f36a6f7f47a97a4e7e6974ba265af0112aa30d65a551f017c8fc0b7",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200930T054845_20200930T054910_034584_0406B4_7FC0"
+   },
+   {
+    "band": "vh",
+    "bytes": 1812325410,
+    "etag": "\"0x8D9C411CC61AE2C\"",
+    "header_sha256": "53682983c42920db0d4d0b32b5c36f147fcdcbbffa6e366a3546390ae370cf18",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200930T054845_20200930T054910_034584_0406B4_7FC0"
+   },
+   {
+    "band": "vh",
+    "bytes": 1843757505,
+    "etag": "\"0x8D9C4210A1B4141\"",
+    "header_sha256": "534d0cb5fa0e2cca029cf054828a5838b2340856779f88ab14f1e7ed120601ac",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200918T054819_20200918T054844_034409_04007D_8238"
+   },
+   {
+    "band": "vh",
+    "bytes": 1817658706,
+    "etag": "\"0x8D9C4217A592FE4\"",
+    "header_sha256": "5787a652767d492bb11a89f69282b30822c82be432ad52d93f40d98ccbfc9fb9",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200918T054844_20200918T054909_034409_04007D_3A62"
+   },
+   {
+    "band": "vh",
+    "bytes": 1819116058,
+    "etag": "\"0x8D9C5A2AEB078CA\"",
+    "header_sha256": "87063b48db4ae03503f5290288a0174b707f6dc5f161b667e58560506ed1b25c",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200918T054909_20200918T054934_034409_04007D_E664"
+   },
+   {
+    "band": "vh",
+    "bytes": 1844296341,
+    "etag": "\"0x8D9C4114ECA6408\"",
+    "header_sha256": "7a912f8a16f58f6fe74f1ddffe87e899223bea391fa111b2196e137e35c1477a",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200906T054819_20200906T054844_034234_03FA57_7649"
+   },
+   {
+    "band": "vh",
+    "bytes": 1809967629,
+    "etag": "\"0x8D9C410CBB7ACD4\"",
+    "header_sha256": "ed98326badc1d054b2d11354015c9866f0bf3636d7f2fc43699127812cd9579c",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200906T054844_20200906T054909_034234_03FA57_4B3B"
+   },
+   {
+    "band": "vh",
+    "bytes": 1815849018,
+    "etag": "\"0x8D9C4111CBB8FB6\"",
+    "header_sha256": "14b926f93c5bda4ac35e800c3db3766d0f4b3f8b7ac247c8023f264552a35211",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200906T054909_20200906T054934_034234_03FA57_85DC"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "cdse_product_id": "5afbc3f5-d582-5eba-b5f5-54ef0276d2e8",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          9.548164,
+          56.670021
+         ],
+         [
+          10.152453,
+          58.156158
+         ],
+         [
+          5.697613,
+          58.58696
+         ],
+         [
+          5.270071,
+          57.095016
+         ],
+         [
+          9.548164,
+          56.670021
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200930T054845_20200930T054910_034584_0406B4_7FC0",
+     "props": {
+      "end_datetime": "2020-09-30T05:49:10.142000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21802,
+       29377
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       274010.0,
+       0.0,
+       -10.0,
+       6498820.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34584,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-30T05:48:45.143000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054845_20200930T054910_034584_0406B4_7FC0/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054845_20200930T054910_034584_0406B4_7FC0/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         10.157218,
+         58.4603915
+        ],
+        [
+         10.0351329,
+         58.1695113
+        ],
+        [
+         5.8034879,
+         58.5789503
+        ],
+        [
+         6.2328015,
+         60.0714319
+        ],
+        [
+         10.662636,
+         59.6551467
+        ],
+        [
+         10.157218,
+         58.4603915
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200918T054819_20200918T054844_034409_04007D_8238",
+     "props": {
+      "end_datetime": "2020-09-18T05:48:44.837124Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21700,
+       29314
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       307810.0,
+       0.0,
+       -10.0,
+       6663680.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34409,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-18T05:48:19.837979Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054819_20200918T054844_034409_04007D_8238/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054819_20200918T054844_034409_04007D_8238/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.5621292,
+         56.9868262
+        ],
+        [
+         9.441612,
+         56.6823982
+        ],
+        [
+         5.3786605,
+         57.0861946
+        ],
+        [
+         5.803954,
+         58.5785574
+        ],
+        [
+         10.0353028,
+         58.1695099
+        ],
+        [
+         9.5621292,
+         56.9868262
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200918T054844_20200918T054909_034409_04007D_3A62",
+     "props": {
+      "end_datetime": "2020-09-18T05:49:09.836268Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21801,
+       29376
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       273950.0,
+       0.0,
+       -10.0,
+       6498810.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34409,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-18T05:48:44.838624Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054844_20200918T054909_034409_04007D_3A62/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054844_20200918T054909_034409_04007D_3A62/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         8.9998417,
+         55.5108438
+        ],
+        [
+         8.8814811,
+         55.1932245
+        ],
+        [
+         4.972287,
+         55.5926241
+        ],
+        [
+         5.3790853,
+         57.0860721
+        ],
+        [
+         9.4414498,
+         56.6824886
+        ],
+        [
+         8.9998417,
+         55.5108438
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200918T054909_20200918T054934_034409_04007D_E664",
+     "props": {
+      "end_datetime": "2020-09-18T05:49:34.836912Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21909,
+       29416
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       239270.0,
+       0.0,
+       -10.0,
+       6334140.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34409,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-18T05:49:09.837768Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054909_20200918T054934_034409_04007D_E664/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054909_20200918T054934_034409_04007D_E664/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         10.1575548,
+         58.4602088
+        ],
+        [
+         10.0353028,
+         58.1695099
+        ],
+        [
+         5.8038313,
+         58.5789588
+        ],
+        [
+         6.2331679,
+         60.0713497
+        ],
+        [
+         10.6628089,
+         59.6550547
+        ],
+        [
+         10.1575548,
+         58.4602088
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200906T054819_20200906T054844_034234_03FA57_7649",
+     "props": {
+      "end_datetime": "2020-09-06T05:48:44.426529Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21700,
+       29313
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       307840.0,
+       0.0,
+       -10.0,
+       6663670.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34234,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-06T05:48:19.428957Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054819_20200906T054844_034234_03FA57_7649/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054819_20200906T054844_034234_03FA57_7649/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.5626229,
+         56.986824
+        ],
+        [
+         9.441611,
+         56.6823083
+        ],
+        [
+         5.379172,
+         57.0860296
+        ],
+        [
+         5.8042974,
+         58.578566
+        ],
+        [
+         10.0356427,
+         58.1695071
+        ],
+        [
+         9.5626229,
+         56.986824
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200906T054844_20200906T054909_034234_03FA57_4B3B",
+     "props": {
+      "end_datetime": "2020-09-06T05:49:09.427102Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21802,
+       29375
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       273980.0,
+       0.0,
+       -10.0,
+       6498810.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34234,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-06T05:48:44.428029Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054844_20200906T054909_034234_03FA57_4B3B/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054844_20200906T054909_034234_03FA57_4B3B/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9,
+         55.5102148
+        ],
+        [
+         8.8816385,
+         55.1931348
+        ],
+        [
+         4.9726127,
+         55.5925448
+        ],
+        [
+         5.3794234,
+         57.0859919
+        ],
+        [
+         9.4419374,
+         56.6823072
+        ],
+        [
+         9,
+         55.5102148
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200906T054909_20200906T054934_034234_03FA57_85DC",
+     "props": {
+      "end_datetime": "2020-09-06T05:49:34.427674Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21909,
+       29415
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       239300.0,
+       0.0,
+       -10.0,
+       6334120.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34234,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-06T05:49:09.428602Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054909_20200906T054934_034234_03FA57_85DC/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054909_20200906T054934_034234_03FA57_85DC/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "cd2f9c68441ec247p": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1830659670,
+    "etag": "\"0x8D9C4E251A69CE0\"",
+    "header_sha256": "25fb06cd42ae055974144e7d363d366eb6faae91d4a0a0940f424c6f2b881e21",
+    "lag_days": 0,
+    "product": "S1B_IW_GRDH_1SDV_20200303T051024_20200303T051049_020523_026E38_0FD2"
+   },
+   {
+    "band": "vh",
+    "bytes": 1823722459,
+    "etag": "\"0x8D9C4E3DF0A0E36\"",
+    "header_sha256": "7548e6d397c14f1920a806af36beac095568d039aae26e684bcd20f87d3e7913",
+    "lag_days": 0,
+    "product": "S1B_IW_GRDH_1SDV_20200303T051024_20200303T051049_020523_026E38_0FD2"
+   },
+   {
+    "band": "vh",
+    "bytes": 1855017221,
+    "etag": "\"0x8D9C50CDA906500\"",
+    "header_sha256": "8cbe20abf7356f3c8070235c6dd22d841122d51772817a905e3b512d160d698c",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200220T050959_20200220T051024_020348_026899_14E9"
+   },
+   {
+    "band": "vh",
+    "bytes": 1821200732,
+    "etag": "\"0x8D9C50CD5A938FA\"",
+    "header_sha256": "a370945c8ed8bf8b4653bcd68ec84bedd74695d965c75f30a1e6c1927c792e56",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200220T051024_20200220T051049_020348_026899_9F75"
+   },
+   {
+    "band": "vh",
+    "bytes": 1830446364,
+    "etag": "\"0x8D9C50D40C20893\"",
+    "header_sha256": "808dad3e6296c98d88bc4e7ca8415f8f9267aa21f054735b566d270f6960cc69",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200220T051049_20200220T051114_020348_026899_E13E"
+   },
+   {
+    "band": "vh",
+    "bytes": 1855367889,
+    "etag": "\"0x8D9C4FE1B895792\"",
+    "header_sha256": "85388010960439bc8c8f5e21895e6e04e3823577c7cca3987b6ddfbf104eb1dd",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200208T051000_20200208T051025_020173_0262FD_B81E"
+   },
+   {
+    "band": "vh",
+    "bytes": 1825357705,
+    "etag": "\"0x8D9C5CA0E6E6DB8\"",
+    "header_sha256": "e9fa45e0012323a23a06b1401818bad2601db3c43189febf2c91bc3ee70d536c",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200208T051025_20200208T051050_020173_0262FD_8A49"
+   },
+   {
+    "band": "vh",
+    "bytes": 1836349078,
+    "etag": "\"0x8D9C4FE05F8E96E\"",
+    "header_sha256": "f5a876e038519dcc4532b01961f2c87ee4405e4a89d78cd5fd08a027da45a494",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200208T051050_20200208T051115_020173_0262FD_5D44"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "cdse_product_id": "f035efba-79e8-5b98-b2c7-5e0bda6cdc28",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          15.635669,
+          43.545731
+         ],
+         [
+          16.037813,
+          45.046074
+         ],
+         [
+          12.762025,
+          45.448933
+         ],
+         [
+          12.442661,
+          43.949085
+         ],
+         [
+          15.635669,
+          43.545731
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1B_IW_GRDH_1SDV_20200303T051024_20200303T051049_020523_026E38_0FD2",
+     "props": {
+      "end_datetime": "2020-03-03T05:10:49.598000Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21354,
+       28776
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       294330.0,
+       0.0,
+       -10.0,
+       5035160.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20523,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 22,
+      "start_datetime": "2020-03-03T05:10:24.599000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/3/IW/DV/S1B_IW_GRDH_1SDV_20200303T051024_20200303T051049_020523_026E38_0FD2/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/3/IW/DV/S1B_IW_GRDH_1SDV_20200303T051024_20200303T051049_020523_026E38_0FD2/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         16.0414038,
+         45.278442
+        ],
+        [
+         15.9768129,
+         45.0543311
+        ],
+        [
+         12.8229363,
+         45.4423302
+        ],
+        [
+         13.1435897,
+         46.9422566
+        ],
+        [
+         16.3986249,
+         46.5526157
+        ],
+        [
+         16.0414038,
+         45.278442
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200220T050959_20200220T051024_020348_026899_14E9",
+     "props": {
+      "end_datetime": "2020-02-20T05:10:24.783611Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21260,
+       28750
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       325180.0,
+       0.0,
+       -10.0,
+       5201130.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20348,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 22,
+      "start_datetime": "2020-02-20T05:09:59.784904Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/20/IW/DV/S1B_IW_GRDH_1SDV_20200220T050959_20200220T051024_020348_026899_14E9/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/20/IW/DV/S1B_IW_GRDH_1SDV_20200220T050959_20200220T051024_020348_026899_14E9/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         15.6402023,
+         43.7881256
+        ],
+        [
+         15.5757534,
+         43.553914
+        ],
+        [
+         12.494126,
+         43.9432726
+        ],
+        [
+         12.8258267,
+         45.4419803
+        ],
+        [
+         15.9778272,
+         45.0542324
+        ],
+        [
+         15.8512681,
+         44.701868
+        ],
+        [
+         15.6402023,
+         43.7881256
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200220T051024_20200220T051049_020348_026899_9F75",
+     "props": {
+      "end_datetime": "2020-02-20T05:10:49.783815Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21355,
+       28777
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       294230.0,
+       0.0,
+       -10.0,
+       5035170.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20348,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 22,
+      "start_datetime": "2020-02-20T05:10:24.785108Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/20/IW/DV/S1B_IW_GRDH_1SDV_20200220T051024_20200220T051049_020348_026899_9F75/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/20/IW/DV/S1B_IW_GRDH_1SDV_20200220T051024_20200220T051049_020348_026899_9F75/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         15.247867,
+         42.3032828
+        ],
+        [
+         15.1815741,
+         42.0532096
+        ],
+        [
+         12.1733781,
+         42.4435363
+        ],
+        [
+         12.4956954,
+         43.9429919
+        ],
+        [
+         15.5766191,
+         43.5538196
+        ],
+        [
+         15.247867,
+         42.3032828
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200220T051049_20200220T051114_020348_026899_E13E",
+     "props": {
+      "end_datetime": "2020-02-20T05:11:14.782540Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21456,
+       28867
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       262510.0,
+       0.0,
+       -10.0,
+       4869450.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20348,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 22,
+      "start_datetime": "2020-02-20T05:10:49.785327Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/20/IW/DV/S1B_IW_GRDH_1SDV_20200220T051049_20200220T051114_020348_026899_E13E/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/20/IW/DV/S1B_IW_GRDH_1SDV_20200220T051049_20200220T051114_020348_026899_E13E/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         16.0403067,
+         45.2742213
+        ],
+        [
+         15.9756716,
+         45.0544309
+        ],
+        [
+         12.8219141,
+         45.4423107
+        ],
+        [
+         13.1430675,
+         46.9421582
+        ],
+        [
+         16.3974512,
+         46.55263
+        ],
+        [
+         16.0403067,
+         45.2742213
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200208T051000_20200208T051025_020173_0262FD_B81E",
+     "props": {
+      "end_datetime": "2020-02-08T05:10:25.053773Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21260,
+       28751
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       325090.0,
+       0.0,
+       -10.0,
+       5201130.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20173,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 22,
+      "start_datetime": "2020-02-08T05:10:00.056488Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/8/IW/DV/S1B_IW_GRDH_1SDV_20200208T051000_20200208T051025_020173_0262FD_B81E/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/8/IW/DV/S1B_IW_GRDH_1SDV_20200208T051000_20200208T051025_020173_0262FD_B81E/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         15.6392081,
+         43.7881312
+        ],
+        [
+         15.575382,
+         43.5539159
+        ],
+        [
+         12.4931263,
+         43.9433407
+        ],
+        [
+         12.8246733,
+         45.4420483
+        ],
+        [
+         15.9768129,
+         45.0543311
+        ],
+        [
+         15.8506436,
+         44.7023228
+        ],
+        [
+         15.6392081,
+         43.7881312
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200208T051025_20200208T051050_020173_0262FD_8A49",
+     "props": {
+      "end_datetime": "2020-02-08T05:10:50.054052Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21355,
+       28780
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       294150.0,
+       0.0,
+       -10.0,
+       5035170.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20173,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 22,
+      "start_datetime": "2020-02-08T05:10:25.055270Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/8/IW/DV/S1B_IW_GRDH_1SDV_20200208T051025_20200208T051050_020173_0262FD_8A49/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/8/IW/DV/S1B_IW_GRDH_1SDV_20200208T051025_20200208T051050_020173_0262FD_8A49/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         15.2468968,
+         42.3033749
+        ],
+        [
+         15.1804864,
+         42.0532113
+        ],
+        [
+         12.1724065,
+         42.4435123
+        ],
+        [
+         12.4945712,
+         43.9430573
+        ],
+        [
+         15.5757534,
+         43.553914
+        ],
+        [
+         15.2468968,
+         42.3033749
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200208T051050_20200208T051115_020173_0262FD_5D44",
+     "props": {
+      "end_datetime": "2020-02-08T05:11:15.054350Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       21457,
+       28868
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       262420.0,
+       0.0,
+       -10.0,
+       4869460.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 20173,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 22,
+      "start_datetime": "2020-02-08T05:10:50.055566Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/8/IW/DV/S1B_IW_GRDH_1SDV_20200208T051050_20200208T051115_020173_0262FD_5D44/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/2/8/IW/DV/S1B_IW_GRDH_1SDV_20200208T051050_20200208T051115_020173_0262FD_5D44/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "dfa80e10f1e1e51cp": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1851314627,
+    "etag": "\"0x8D9C4647858D125\"",
+    "header_sha256": "35a41d4b49157c99f07bf2c3575b51e97a8d9fe2b7bd09544c11ecbe52ff7fe0",
+    "lag_days": 0,
+    "product": "S1B_IW_GRDH_1SDV_20200728T164039_20200728T164104_022674_02B099_A8ED"
+   },
+   {
+    "band": "vh",
+    "bytes": 1838599083,
+    "etag": "\"0x8D9C465545E5DE5\"",
+    "header_sha256": "b20cb864ea861d475ac66fe9d8a399b40dd7810b6639d5fd6bc9fc89bc244087",
+    "lag_days": 0,
+    "product": "S1B_IW_GRDH_1SDV_20200728T164039_20200728T164104_022674_02B099_A8ED"
+   },
+   {
+    "band": "vh",
+    "bytes": 1840726692,
+    "etag": "\"0x8D9C477D57EC0EB\"",
+    "header_sha256": "0c25f8cec6d39fa8c741dbbd2c20f4eb867df4926305329ade6dd09c25911aa8",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200716T164013_20200716T164038_022499_02AB41_DFFF"
+   },
+   {
+    "band": "vh",
+    "bytes": 1839297002,
+    "etag": "\"0x8D9C476BDD76174\"",
+    "header_sha256": "ef2d91cf1c76cd420891514a2aed9809b162d7d8e905fa1f58c3d07cd84c7bc4",
+    "lag_days": 12,
+    "product": "S1B_IW_GRDH_1SDV_20200716T164038_20200716T164103_022499_02AB41_26AE"
+   },
+   {
+    "band": "vh",
+    "bytes": 1827082464,
+    "etag": "\"0x8D9C45D6BC04BB4\"",
+    "header_sha256": "0266393741cb9cd51ea4a121858126e052a0f526851beffef6ffde94d0af12d0",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200704T164012_20200704T164037_022324_02A5F5_1B1A"
+   },
+   {
+    "band": "vh",
+    "bytes": 1833829386,
+    "etag": "\"0x8D9C45D85CB0205\"",
+    "header_sha256": "4ec15bc56c9f21d98c0d1be44d18a9cebfd97275085e835696d8dad8f50f33bf",
+    "lag_days": 24,
+    "product": "S1B_IW_GRDH_1SDV_20200704T164037_20200704T164102_022324_02A5F5_7136"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         18.5858203,
+         41.7705666
+        ],
+        [
+         17.1391846,
+         41.5713226
+        ],
+        [
+         16.7479764,
+         43.0723934
+        ],
+        [
+         19.8151194,
+         43.4628284
+        ],
+        [
+         20.1336664,
+         41.9625849
+        ],
+        [
+         18.5858203,
+         41.7705666
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200728T164039_20200728T164104_022674_02B099_A8ED",
+     "props": {
+      "end_datetime": "2020-07-28T16:41:04.384373Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32634,
+      "proj:shape": [
+       20523,
+       28694
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       150630.0,
+       0.0,
+       -10.0,
+       4814200.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 22674,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 73,
+      "start_datetime": "2020-07-28T16:40:39.385527Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/28/IW/DV/S1B_IW_GRDH_1SDV_20200728T164039_20200728T164104_022674_02B099_A8ED/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/28/IW/DV/S1B_IW_GRDH_1SDV_20200728T164039_20200728T164104_022674_02B099_A8ED/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         19.0416295,
+         40.2826562
+        ],
+        [
+         17.5218541,
+         40.0692249
+        ],
+        [
+         17.1405117,
+         41.5711871
+        ],
+        [
+         20.1343318,
+         41.9624548
+        ],
+        [
+         20.4469394,
+         40.4612918
+        ],
+        [
+         19.0416295,
+         40.2826562
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200716T164013_20200716T164038_022499_02AB41_DFFF",
+     "props": {
+      "end_datetime": "2020-07-16T16:40:38.485592Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32634,
+      "proj:shape": [
+       20646,
+       28803
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       175440.0,
+       0.0,
+       -10.0,
+       4647330.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 22499,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 73,
+      "start_datetime": "2020-07-16T16:40:13.486799Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/16/IW/DV/S1B_IW_GRDH_1SDV_20200716T164013_20200716T164038_022499_02AB41_DFFF/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/16/IW/DV/S1B_IW_GRDH_1SDV_20200716T164013_20200716T164038_022499_02AB41_DFFF/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         18.5875033,
+         41.7706019
+        ],
+        [
+         17.1405064,
+         41.571277
+        ],
+        [
+         16.7492075,
+         43.0723492
+        ],
+        [
+         19.8163571,
+         43.4627512
+        ],
+        [
+         20.1343916,
+         41.9625003
+        ],
+        [
+         18.5875033,
+         41.7706019
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1B_IW_GRDH_1SDV_20200716T164038_20200716T164103_022499_02AB41_26AE",
+     "props": {
+      "end_datetime": "2020-07-16T16:41:03.485880Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32634,
+      "proj:shape": [
+       20524,
+       28695
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       150730.0,
+       0.0,
+       -10.0,
+       4814200.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 22499,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 73,
+      "start_datetime": "2020-07-16T16:40:38.487087Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/16/IW/DV/S1B_IW_GRDH_1SDV_20200716T164038_20200716T164103_022499_02AB41_26AE/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/16/IW/DV/S1B_IW_GRDH_1SDV_20200716T164038_20200716T164103_022499_02AB41_26AE/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "cdse_product_id": "1e9ab90f-6792-5d79-87c5-83988ea9ba98",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          17.495016,
+          40.06506
+         ],
+         [
+          20.552263,
+          40.473766
+         ],
+         [
+          20.235384,
+          41.973919
+         ],
+         [
+          17.107693,
+          41.566227
+         ],
+         [
+          17.495016,
+          40.06506
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1B_IW_GRDH_1SDV_20200704T164012_20200704T164037_022324_02A5F5_1B1A",
+     "props": {
+      "end_datetime": "2020-07-04T16:40:37.801000Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32634,
+      "proj:shape": [
+       20645,
+       28803
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       175500.0,
+       0.0,
+       -10.0,
+       4647320.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 22324,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 73,
+      "start_datetime": "2020-07-04T16:40:12.802000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/4/IW/DV/S1B_IW_GRDH_1SDV_20200704T164012_20200704T164037_022324_02A5F5_1B1A/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/4/IW/DV/S1B_IW_GRDH_1SDV_20200704T164012_20200704T164037_022324_02A5F5_1B1A/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "cdse_product_id": "d8947256-8319-563e-b6f4-9c8fa5bfb6f7",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          17.107668,
+          41.566319
+         ],
+         [
+          20.236557,
+          41.974148
+         ],
+         [
+          19.918505,
+          43.473991
+         ],
+         [
+          16.713741,
+          43.066959
+         ],
+         [
+          17.107668,
+          41.566319
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1B_IW_GRDH_1SDV_20200704T164037_20200704T164102_022324_02A5F5_7136",
+     "props": {
+      "end_datetime": "2020-07-04T16:41:02.800000Z",
+      "platform": "SENTINEL-1B",
+      "proj:epsg": 32634,
+      "proj:shape": [
+       20522,
+       28697
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       150790.0,
+       0.0,
+       -10.0,
+       4814180.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 22324,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 73,
+      "start_datetime": "2020-07-04T16:40:37.802000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/4/IW/DV/S1B_IW_GRDH_1SDV_20200704T164037_20200704T164102_022324_02A5F5_7136/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/7/4/IW/DV/S1B_IW_GRDH_1SDV_20200704T164037_20200704T164102_022324_02A5F5_7136/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "e2bbd74535e7c15ep": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 2074399663,
+    "etag": "\"0x8D9C583E5F416B4\"",
+    "header_sha256": "26c34df477b360f9006d83c422ced5423cba767b69311761f13c7a48f96f4479",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200128T051343_20200128T051412_030996_038F5F_B1EB"
+   },
+   {
+    "band": "vh",
+    "bytes": 2068055317,
+    "etag": "\"0x8D9C5868B0ADBBA\"",
+    "header_sha256": "af87d0f25d1a92de19ec1fcf1602ea3fa315ca2cdb7716c986ea1a1ab5f65a17",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200128T051343_20200128T051412_030996_038F5F_B1EB"
+   },
+   {
+    "band": "vh",
+    "bytes": 2062679805,
+    "etag": "\"0x8D9C5E40459CEAF\"",
+    "header_sha256": "96a8583dc1747c891affa37b4438d06ac5078c1adeb57755b0f809a96aab1c2a",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200116T051343_20200116T051412_030821_038933_ABAD"
+   },
+   {
+    "band": "vh",
+    "bytes": 1824100568,
+    "etag": "\"0x8D9C5938D1A41FE\"",
+    "header_sha256": "1ba0913b7ab7db1a56bf840cd51ff23e3f5572741571e05b4cd8cfe18bd843b6",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200116T051412_20200116T051437_030821_038933_5CD5"
+   },
+   {
+    "band": "vh",
+    "bytes": 2069076390,
+    "etag": "\"0x8D9C57E7BC8929F\"",
+    "header_sha256": "c6b644b265bcf465ec6aeae60114b9f25613118a4e58a0131aeec62477c9e8f6",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200104T051343_20200104T051412_030646_038314_5EF6"
+   },
+   {
+    "band": "vh",
+    "bytes": 1823494500,
+    "etag": "\"0x8D9C57DE610765C\"",
+    "header_sha256": "1cf70bd51dc47b8f2708da0899dd09eadb859c5ba4a9b375cf7fd31fc8b24c08",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200104T051412_20200104T051437_030646_038314_1944"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.0639239,
+         4.6370057
+        ],
+        [
+         8.9555367,
+         4.1114797
+        ],
+        [
+         6.7367602,
+         4.5743086
+        ],
+        [
+         7.0684368,
+         6.2015165
+        ],
+        [
+         7.7558469,
+         6.0609502
+        ],
+        [
+         7.7686346,
+         6.1189529
+        ],
+        [
+         8.5477458,
+         5.9585219
+        ],
+        [
+         8.5622419,
+         6.0215847
+        ],
+        [
+         9.3169466,
+         5.8651689
+        ],
+        [
+         9.0639239,
+         4.6370057
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200128T051343_20200128T051412_030996_038F5F_B1EB",
+     "props": {
+      "end_datetime": "2020-01-28T05:14:12.037785Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       24514,
+       28700
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       248140.0,
+       0.0,
+       -10.0,
+       699570.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 30996,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-01-28T05:13:43.028949Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/28/IW/DV/S1A_IW_GRDH_1SDV_20200128T051343_20200128T051412_030996_038F5F_B1EB/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/28/IW/DV/S1A_IW_GRDH_1SDV_20200128T051343_20200128T051412_030996_038F5F_B1EB/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.0642845,
+         4.6371866
+        ],
+        [
+         8.9558971,
+         4.1114797
+        ],
+        [
+         6.7371203,
+         4.5744001
+        ],
+        [
+         7.0688872,
+         6.2018798
+        ],
+        [
+         7.7564785,
+         6.0613134
+        ],
+        [
+         7.7691763,
+         6.1191351
+        ],
+        [
+         8.5478359,
+         5.9587934
+        ],
+        [
+         8.5627839,
+         6.021766
+        ],
+        [
+         9.3173984,
+         5.8653496
+        ],
+        [
+         9.0642845,
+         4.6371866
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200116T051343_20200116T051412_030821_038933_ABAD",
+     "props": {
+      "end_datetime": "2020-01-16T05:14:12.384926Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       24518,
+       28700
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       248180.0,
+       0.0,
+       -10.0,
+       699600.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 30821,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-01-16T05:13:43.371623Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/16/IW/DV/S1A_IW_GRDH_1SDV_20200116T051343_20200116T051412_030821_038933_ABAD/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/16/IW/DV/S1A_IW_GRDH_1SDV_20200116T051343_20200116T051412_030821_038933_ABAD/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         8.6942548,
+         2.8550867
+        ],
+        [
+         8.6408394,
+         2.5994049
+        ],
+        [
+         6.427265,
+         3.0665699
+        ],
+        [
+         6.7386076,
+         4.5740884
+        ],
+        [
+         8.9561674,
+         4.1113892
+        ],
+        [
+         8.8261239,
+         3.6076875
+        ],
+        [
+         8.8207486,
+         3.4653784
+        ],
+        [
+         8.6942548,
+         2.8550867
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200116T051412_20200116T051437_030821_038933_5CD5",
+     "props": {
+      "end_datetime": "2020-01-16T05:14:37.385008Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21888,
+       28175
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       213440.0,
+       0.0,
+       -10.0,
+       506150.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 30821,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-01-16T05:14:12.386414Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/16/IW/DV/S1A_IW_GRDH_1SDV_20200116T051412_20200116T051437_030821_038933_5CD5/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/16/IW/DV/S1A_IW_GRDH_1SDV_20200116T051412_20200116T051437_030821_038933_5CD5/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "cdse_product_id": "13d9128d-d892-50d0-a72e-a2f0e9ddd5bf",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          8.957109,
+          4.111263
+         ],
+         [
+          9.318444,
+          5.866668
+         ],
+         [
+          7.085804,
+          6.326041
+         ],
+         [
+          6.731632,
+          4.575517
+         ],
+         [
+          8.957109,
+          4.111263
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200104T051343_20200104T051412_030646_038314_5EF6",
+     "props": {
+      "end_datetime": "2020-01-04T05:14:12.923000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       24518,
+       28700
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       248210.0,
+       0.0,
+       -10.0,
+       699600.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 30646,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-01-04T05:13:43.909000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/4/IW/DV/S1A_IW_GRDH_1SDV_20200104T051343_20200104T051412_030646_038314_5EF6/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/4/IW/DV/S1A_IW_GRDH_1SDV_20200104T051343_20200104T051412_030646_038314_5EF6/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "cdse_product_id": "53b991db-6c46-596f-ba67-1897499e6416",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          8.643469,
+          2.598944
+         ],
+         [
+          8.957091,
+          4.111173
+         ],
+         [
+          6.731349,
+          4.575481
+         ],
+         [
+          6.422267,
+          3.067544
+         ],
+         [
+          8.643469,
+          2.598944
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200104T051412_20200104T051437_030646_038314_1944",
+     "props": {
+      "end_datetime": "2020-01-04T05:14:37.923000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21888,
+       28175
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       213470.0,
+       0.0,
+       -10.0,
+       506140.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 30646,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 124,
+      "start_datetime": "2020-01-04T05:14:12.924000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/4/IW/DV/S1A_IW_GRDH_1SDV_20200104T051412_20200104T051437_030646_038314_1944/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/1/4/IW/DV/S1A_IW_GRDH_1SDV_20200104T051412_20200104T051437_030646_038314_1944/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "e3a1d9e56b75258ap": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1815373951,
+    "etag": "\"0x8D9C410D00FE8F2\"",
+    "header_sha256": "d2c5ae3734622f35bd97285d36bb4bf1a362fb0182f8fa1ead039d199015a97b",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200930T054910_20200930T054935_034584_0406B4_17E7"
+   },
+   {
+    "band": "vh",
+    "bytes": 1819148466,
+    "etag": "\"0x8D9C41192EC0D8A\"",
+    "header_sha256": "1f76c0d5d1bbfe81b79d285e242c7c206794fe26df4dcc87db6e0de137f6a30b",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200930T054910_20200930T054935_034584_0406B4_17E7"
+   },
+   {
+    "band": "vh",
+    "bytes": 1817658706,
+    "etag": "\"0x8D9C4217A592FE4\"",
+    "header_sha256": "5787a652767d492bb11a89f69282b30822c82be432ad52d93f40d98ccbfc9fb9",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200918T054844_20200918T054909_034409_04007D_3A62"
+   },
+   {
+    "band": "vh",
+    "bytes": 1819116058,
+    "etag": "\"0x8D9C5A2AEB078CA\"",
+    "header_sha256": "87063b48db4ae03503f5290288a0174b707f6dc5f161b667e58560506ed1b25c",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200918T054909_20200918T054934_034409_04007D_E664"
+   },
+   {
+    "band": "vh",
+    "bytes": 1809958309,
+    "etag": "\"0x8D9C4228BE18FBF\"",
+    "header_sha256": "96da125f06196bdbb117370ec29e14b519f39314c78086cfbe87e7084b958101",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200918T054934_20200918T054959_034409_04007D_306C"
+   },
+   {
+    "band": "vh",
+    "bytes": 1809967629,
+    "etag": "\"0x8D9C410CBB7ACD4\"",
+    "header_sha256": "ed98326badc1d054b2d11354015c9866f0bf3636d7f2fc43699127812cd9579c",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200906T054844_20200906T054909_034234_03FA57_4B3B"
+   },
+   {
+    "band": "vh",
+    "bytes": 1815849018,
+    "etag": "\"0x8D9C4111CBB8FB6\"",
+    "header_sha256": "14b926f93c5bda4ac35e800c3db3766d0f4b3f8b7ac247c8023f264552a35211",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200906T054909_20200906T054934_034234_03FA57_85DC"
+   },
+   {
+    "band": "vh",
+    "bytes": 1811245951,
+    "etag": "\"0x8D9C40DC9CEF8B2\"",
+    "header_sha256": "707c5955db56b4e18561182f05be3eeb46e05488f15098dee14cd3280a243d5e",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200906T054934_20200906T054959_034234_03FA57_8F71"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "cdse_product_id": "d5fcd9ed-1574-56a9-9e30-25309a7f46ba",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          8.977928,
+          55.181911
+         ],
+         [
+          9.548129,
+          56.669933
+         ],
+         [
+          5.271677,
+          57.094795
+         ],
+         [
+          4.862315,
+          55.602039
+         ],
+         [
+          8.977928,
+          55.181911
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200930T054910_20200930T054935_034584_0406B4_17E7",
+     "props": {
+      "end_datetime": "2020-09-30T05:49:35.141000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21909,
+       29417
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       239320.0,
+       0.0,
+       -10.0,
+       6334130.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34584,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-30T05:49:10.144000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054910_20200930T054935_034584_0406B4_17E7/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T054910_20200930T054935_034584_0406B4_17E7/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.5621292,
+         56.9868262
+        ],
+        [
+         9.441612,
+         56.6823982
+        ],
+        [
+         5.3786605,
+         57.0861946
+        ],
+        [
+         5.803954,
+         58.5785574
+        ],
+        [
+         10.0353028,
+         58.1695099
+        ],
+        [
+         9.5621292,
+         56.9868262
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200918T054844_20200918T054909_034409_04007D_3A62",
+     "props": {
+      "end_datetime": "2020-09-18T05:49:09.836268Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21801,
+       29376
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       273950.0,
+       0.0,
+       -10.0,
+       6498810.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34409,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-18T05:48:44.838624Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054844_20200918T054909_034409_04007D_3A62/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054844_20200918T054909_034409_04007D_3A62/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         8.9998417,
+         55.5108438
+        ],
+        [
+         8.8814811,
+         55.1932245
+        ],
+        [
+         4.972287,
+         55.5926241
+        ],
+        [
+         5.3790853,
+         57.0860721
+        ],
+        [
+         9.4414498,
+         56.6824886
+        ],
+        [
+         8.9998417,
+         55.5108438
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200918T054909_20200918T054934_034409_04007D_E664",
+     "props": {
+      "end_datetime": "2020-09-18T05:49:34.836912Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21909,
+       29416
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       239270.0,
+       0.0,
+       -10.0,
+       6334140.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34409,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-18T05:49:09.837768Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054909_20200918T054934_034409_04007D_E664/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054909_20200918T054934_034409_04007D_E664/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         8.4685301,
+         54.0328747
+        ],
+        [
+         8.3511407,
+         53.7023384
+        ],
+        [
+         4.5813074,
+         54.0984433
+        ],
+        [
+         4.9723707,
+         55.5925819
+        ],
+        [
+         8.8816382,
+         55.1932246
+        ],
+        [
+         8.4685301,
+         54.0328747
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200918T054934_20200918T054959_034409_04007D_306C",
+     "props": {
+      "end_datetime": "2020-09-18T05:49:59.836057Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       22014,
+       29460
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       203820.0,
+       0.0,
+       -10.0,
+       6169550.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34409,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-18T05:49:34.838412Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054934_20200918T054959_034409_04007D_306C/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/18/IW/DV/S1A_IW_GRDH_1SDV_20200918T054934_20200918T054959_034409_04007D_306C/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9.5626229,
+         56.986824
+        ],
+        [
+         9.441611,
+         56.6823083
+        ],
+        [
+         5.379172,
+         57.0860296
+        ],
+        [
+         5.8042974,
+         58.578566
+        ],
+        [
+         10.0356427,
+         58.1695071
+        ],
+        [
+         9.5626229,
+         56.986824
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200906T054844_20200906T054909_034234_03FA57_4B3B",
+     "props": {
+      "end_datetime": "2020-09-06T05:49:09.427102Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21802,
+       29375
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       273980.0,
+       0.0,
+       -10.0,
+       6498810.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34234,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-06T05:48:44.428029Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054844_20200906T054909_034234_03FA57_4B3B/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054844_20200906T054909_034234_03FA57_4B3B/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         9,
+         55.5102148
+        ],
+        [
+         8.8816385,
+         55.1931348
+        ],
+        [
+         4.9726127,
+         55.5925448
+        ],
+        [
+         5.3794234,
+         57.0859919
+        ],
+        [
+         9.4419374,
+         56.6823072
+        ],
+        [
+         9,
+         55.5102148
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200906T054909_20200906T054934_034234_03FA57_85DC",
+     "props": {
+      "end_datetime": "2020-09-06T05:49:34.427674Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       21909,
+       29415
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       239300.0,
+       0.0,
+       -10.0,
+       6334120.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34234,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-06T05:49:09.428602Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054909_20200906T054934_034234_03FA57_85DC/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054909_20200906T054934_034234_03FA57_85DC/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         8.4688355,
+         54.0328761
+        ],
+        [
+         8.3511421,
+         53.7022485
+        ],
+        [
+         4.5817743,
+         54.0983705
+        ],
+        [
+         4.9733388,
+         55.5924338
+        ],
+        [
+         8.8821097,
+         55.1931352
+        ],
+        [
+         8.4688355,
+         54.0328761
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200906T054934_20200906T054959_034234_03FA57_8F71",
+     "props": {
+      "end_datetime": "2020-09-06T05:49:59.426747Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32632,
+      "proj:shape": [
+       22014,
+       29460
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       203850.0,
+       0.0,
+       -10.0,
+       6169530.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34234,
+      "sat:orbit_state": "descending",
+      "sat:relative_orbit": 37,
+      "start_datetime": "2020-09-06T05:49:34.429174Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054934_20200906T054959_034234_03FA57_8F71/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/6/IW/DV/S1A_IW_GRDH_1SDV_20200906T054934_20200906T054959_034234_03FA57_8F71/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "ef2b8625068f4a2cp": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 2066665024,
+    "etag": "\"0x8D9C4D80FA26C4F\"",
+    "header_sha256": "0a4b681803f878353797340f95b9f0bed5de802477600c9bf0cbdd43f9ba384a",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200401T171834_20200401T171903_031937_03B005_A062"
+   },
+   {
+    "band": "vh",
+    "bytes": 2044627922,
+    "etag": "\"0x8D9C4DA21DD4467\"",
+    "header_sha256": "834ebaa9af04a82d0577b6b06cb4a47b24cf8a0604e8ce9d75e34aad83ae66ab",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20200401T171834_20200401T171903_031937_03B005_A062"
+   },
+   {
+    "band": "vh",
+    "bytes": 2040250690,
+    "etag": "\"0x8D9C5C7164F372A\"",
+    "header_sha256": "bf7f46b25c7552d51d017d5bced49929be24b538ece39bd62d617a47b5462e67",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20200320T171847_20200320T171916_031762_03A9DB_E634"
+   },
+   {
+    "band": "vh",
+    "bytes": 2041019568,
+    "etag": "\"0x8D9C5C355142AB4\"",
+    "header_sha256": "6d48ef8e21cf7d7b445224e583dcd9a01497f79ec6e3b289409281d732a1a037",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200308T171847_20200308T171916_031587_03A3BA_1851"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "cdse_product_id": "dcc0e7dc-d672-558c-9170-7b37de962c96",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          3.962789,
+          57.393944
+         ],
+         [
+          8.140395,
+          57.802937
+         ],
+         [
+          7.627292,
+          59.535164
+         ],
+         [
+          3.242005,
+          59.119026
+         ],
+         [
+          3.962789,
+          57.393944
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200401T171834_20200401T171903_031937_03B005_A062",
+     "props": {
+      "end_datetime": "2020-04-01T17:19:03.313000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32631,
+      "proj:shape": [
+       24736,
+       29146
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       513920.0,
+       0.0,
+       -10.0,
+       6609020.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31937,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 15,
+      "start_datetime": "2020-04-01T17:18:34.278000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/4/1/IW/DV/S1A_IW_GRDH_1SDV_20200401T171834_20200401T171903_031937_03B005_A062/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/4/1/IW/DV/S1A_IW_GRDH_1SDV_20200401T171834_20200401T171903_031937_03B005_A062/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         7.3367959,
+         58.7058705
+        ],
+        [
+         6.513889,
+         58.6349727
+        ],
+        [
+         6.5344811,
+         58.5777771
+        ],
+        [
+         5.0391036,
+         58.4344872
+        ],
+        [
+         5.0619837,
+         58.3716816
+        ],
+        [
+         3.6276427,
+         58.2164472
+        ],
+        [
+         2.8945961,
+         59.9390226
+        ],
+        [
+         7.3609886,
+         60.3565402
+        ],
+        [
+         7.828909,
+         58.7459451
+        ],
+        [
+         7.3367959,
+         58.7058705
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200320T171847_20200320T171916_031762_03A9DB_E634",
+     "props": {
+      "end_datetime": "2020-03-20T17:19:16.911996Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32631,
+      "proj:shape": [
+       24673,
+       29164
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       493400.0,
+       0.0,
+       -10.0,
+       6699490.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31762,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 15,
+      "start_datetime": "2020-03-20T17:18:47.889870Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1A_IW_GRDH_1SDV_20200320T171847_20200320T171916_031762_03A9DB_E634/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/20/IW/DV/S1A_IW_GRDH_1SDV_20200320T171847_20200320T171916_031762_03A9DB_E634/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         7.3380117,
+         58.7059194
+        ],
+        [
+         6.5149295,
+         58.6350341
+        ],
+        [
+         6.534996,
+         58.577763
+        ],
+        [
+         5.039617,
+         58.4344791
+        ],
+        [
+         5.0626408,
+         58.3712219
+        ],
+        [
+         3.6284857,
+         58.215994
+        ],
+        [
+         2.8953116,
+         59.939113
+        ],
+        [
+         7.3617354,
+         60.3566955
+        ],
+        [
+         7.8297575,
+         58.7458233
+        ],
+        [
+         7.3380117,
+         58.7059194
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20200308T171847_20200308T171916_031587_03A3BA_1851",
+     "props": {
+      "end_datetime": "2020-03-08T17:19:16.739517Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32631,
+      "proj:shape": [
+       24677,
+       29166
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       493440.0,
+       0.0,
+       -10.0,
+       6699500.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 31587,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 15,
+      "start_datetime": "2020-03-08T17:18:47.711325Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1A_IW_GRDH_1SDV_20200308T171847_20200308T171916_031587_03A3BA_1851/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/3/8/IW/DV/S1A_IW_GRDH_1SDV_20200308T171847_20200308T171916_031587_03A3BA_1851/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ },
+ "f72465088b4c4276p": {
+  "checks": [
+   {
+    "band": "vv",
+    "bytes": 1833445143,
+    "etag": "\"0x8D9C569B58D2017\"",
+    "header_sha256": "95538f425878d57730c87e6ea043d2484fb6a4a928b4fea55ee8e75b52190dbc",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20201024T165827_20201024T165852_034941_04131D_3A3F"
+   },
+   {
+    "band": "vh",
+    "bytes": 1817251984,
+    "etag": "\"0x8D9C56BA588B84D\"",
+    "header_sha256": "7647cb5a9ffcaee0f7a29f11fa4c2141b27b23a223c3ea3559d6eb759c5850a6",
+    "lag_days": 0,
+    "product": "S1A_IW_GRDH_1SDV_20201024T165827_20201024T165852_034941_04131D_3A3F"
+   },
+   {
+    "band": "vh",
+    "bytes": 1820225701,
+    "etag": "\"0x8D9C5756E7193BB\"",
+    "header_sha256": "becb6f75610724f9533d7b0a5adc9913ee6cbf6bb3d356aa0cbbac9d930a8b6b",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20201012T165802_20201012T165827_034766_040D08_D7DC"
+   },
+   {
+    "band": "vh",
+    "bytes": 1822157083,
+    "etag": "\"0x8D9C575146E384F\"",
+    "header_sha256": "238c8d3b4ee3b46894211a3c59618ffc807a32219ffa091540f3045fdc77a758",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20201012T165827_20201012T165852_034766_040D08_5C2E"
+   },
+   {
+    "band": "vh",
+    "bytes": 1843718940,
+    "etag": "\"0x8D9C5758192AB55\"",
+    "header_sha256": "609dd4bb2f2e15e2690f2eb7e1286d066bd8d5acb59d708a5082699c71d2060f",
+    "lag_days": 12,
+    "product": "S1A_IW_GRDH_1SDV_20201012T165852_20201012T165917_034766_040D08_F27A"
+   },
+   {
+    "band": "vh",
+    "bytes": 1823507941,
+    "etag": "\"0x8D9C59D0A5B740F\"",
+    "header_sha256": "4b3c11dcecba35973dd645ab4e0b5c1e0841456af5eadf0816066932b8b748fe",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200930T165802_20200930T165827_034591_0406F2_216F"
+   },
+   {
+    "band": "vh",
+    "bytes": 1823673369,
+    "etag": "\"0x8D9C59E5CB9296C\"",
+    "header_sha256": "41dd375d834288502a3c466cb465275b95ab7751b45e43b9b9580ac584f29575",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200930T165827_20200930T165852_034591_0406F2_76F6"
+   },
+   {
+    "band": "vh",
+    "bytes": 1842430902,
+    "etag": "\"0x8D9C59D6BE3A4CA\"",
+    "header_sha256": "9a60e471fb6e8ff04daa24e62f0493fd5fd3b4598d47313a906c94e2e2db368b",
+    "lag_days": 24,
+    "product": "S1A_IW_GRDH_1SDV_20200930T165852_20200930T165917_034591_0406F2_970B"
+   }
+  ],
+  "rows": {
+   "0": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         14.1546179,
+         43.9541704
+        ],
+        [
+         12.4626166,
+         43.7302317
+        ],
+        [
+         12.0477959,
+         45.2288611
+        ],
+        [
+         15.2183709,
+         45.6178264
+        ],
+        [
+         15.5477784,
+         44.1187217
+        ],
+        [
+         14.1546179,
+         43.9541704
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20201024T165827_20201024T165852_034941_04131D_3A3F",
+     "props": {
+      "end_datetime": "2020-10-24T16:58:52.705669Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20851,
+       28873
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       264660.0,
+       0.0,
+       -10.0,
+       5053020.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34941,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-10-24T16:58:27.706570Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/24/IW/DV/S1A_IW_GRDH_1SDV_20201024T165827_20201024T165852_034941_04131D_3A3F/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/24/IW/DV/S1A_IW_GRDH_1SDV_20201024T165827_20201024T165852_034941_04131D_3A3F/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "12": [
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         14.5626282,
+         42.4601422
+        ],
+        [
+         12.8622841,
+         42.2302185
+        ],
+        [
+         12.4622261,
+         43.7291876
+        ],
+        [
+         15.5475914,
+         44.1187677
+        ],
+        [
+         15.8669561,
+         42.6184952
+        ],
+        [
+         14.5626282,
+         42.4601422
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20201012T165802_20201012T165827_034766_040D08_D7DC",
+     "props": {
+      "end_datetime": "2020-10-12T16:58:27.803973Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20971,
+       28892
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       292400.0,
+       0.0,
+       -10.0,
+       4886750.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34766,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-10-12T16:58:02.804988Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T165802_20201012T165827_034766_040D08_D7DC/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T165802_20201012T165827_034766_040D08_D7DC/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         14.1497642,
+         43.9536842
+        ],
+        [
+         12.4631052,
+         43.7304226
+        ],
+        [
+         12.0479184,
+         45.2289543
+        ],
+        [
+         15.2183709,
+         45.6178264
+        ],
+        [
+         15.5476543,
+         44.1188124
+        ],
+        [
+         14.1497642,
+         43.9536842
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20201012T165827_20201012T165852_034766_040D08_5C2E",
+     "props": {
+      "end_datetime": "2020-10-12T16:58:52.802971Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20849,
+       28872
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       264660.0,
+       0.0,
+       -10.0,
+       5053020.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34766,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-10-12T16:58:27.805485Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T165827_20201012T165852_034766_040D08_5C2E/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T165827_20201012T165852_034766_040D08_5C2E/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         13.5944046,
+         45.4302643
+        ],
+        [
+         12.0484226,
+         45.2290574
+        ],
+        [
+         11.8783104,
+         45.9668634
+        ],
+        [
+         11.8423308,
+         46.0025973
+        ],
+        [
+         11.8546843,
+         46.1012265
+        ],
+        [
+         11.8068815,
+         46.1514737
+        ],
+        [
+         11.7815409,
+         46.4032272
+        ],
+        [
+         11.6408382,
+         46.7293969
+        ],
+        [
+         14.8982311,
+         47.1179354
+        ],
+        [
+         15.2203602,
+         45.6181376
+        ],
+        [
+         13.5944046,
+         45.4302643
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "product": "S1A_IW_GRDH_1SDV_20201012T165852_20201012T165917_034766_040D08_F27A",
+     "props": {
+      "end_datetime": "2020-10-12T16:59:17.803442Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20763,
+       28560
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       240600.0,
+       0.0,
+       -10.0,
+       5219690.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34766,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-10-12T16:58:52.804457Z"
+     },
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T165852_20201012T165917_034766_040D08_F27A/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/10/12/IW/DV/S1A_IW_GRDH_1SDV_20201012T165852_20201012T165917_034766_040D08_F27A/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ],
+   "24": [
+    {
+     "cdse_product_id": "e47b1070-88a1-5f7a-993f-16f611a3d4be",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          12.837409,
+          42.226471
+         ],
+         [
+          16.001663,
+          42.633801
+         ],
+         [
+          15.664368,
+          44.131435
+         ],
+         [
+          12.421555,
+          43.724247
+         ],
+         [
+          12.837409,
+          42.226471
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200930T165802_20200930T165827_034591_0406F2_216F",
+     "props": {
+      "end_datetime": "2020-09-30T16:58:27.446000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20971,
+       28890
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       292590.0,
+       0.0,
+       -10.0,
+       4886750.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34591,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-09-30T16:58:02.448000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T165802_20200930T165827_034591_0406F2_216F/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T165802_20200930T165827_034591_0406F2_216F/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "cdse_product_id": "e603a06e-9cb8-5fdd-a14f-a7d30501fc78",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          12.421529,
+          43.724339
+         ],
+         [
+          15.665706,
+          44.131676
+         ],
+         [
+          15.333003,
+          45.629948
+         ],
+         [
+          12.004012,
+          45.222672
+         ],
+         [
+          12.421529,
+          43.724339
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200930T165827_20200930T165852_034591_0406F2_76F6",
+     "props": {
+      "end_datetime": "2020-09-30T16:58:52.446000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20850,
+       28871
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       264850.0,
+       0.0,
+       -10.0,
+       5053030.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34591,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-09-30T16:58:27.447000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T165827_20200930T165852_034591_0406F2_76F6/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T165827_20200930T165852_034591_0406F2_76F6/measurement/iw-vv.rtc.tiff"
+     }
+    },
+    {
+     "cdse_product_id": "25c56ce2-1c64-5039-9298-9232f49d0970",
+     "geometry": {
+      "coordinates": [
+       [
+        [
+         [
+          12.003986,
+          45.222759
+         ],
+         [
+          15.334251,
+          45.630173
+         ],
+         [
+          15.034388,
+          47.131836
+         ],
+         [
+          11.612875,
+          46.725357
+         ],
+         [
+          12.003986,
+          45.222759
+         ]
+        ]
+       ]
+      ],
+      "type": "MultiPolygon"
+     },
+     "origin": "Copernicus GRD metadata and exact RTC object headers",
+     "product": "S1A_IW_GRDH_1SDV_20200930T165852_20200930T165917_034591_0406F2_970B",
+     "props": {
+      "end_datetime": "2020-09-30T16:59:17.446000Z",
+      "platform": "SENTINEL-1A",
+      "proj:epsg": 32633,
+      "proj:shape": [
+       20762,
+       28564
+      ],
+      "proj:transform": [
+       10.0,
+       0.0,
+       240720.0,
+       0.0,
+       -10.0,
+       5219700.0,
+       0,
+       0,
+       1
+      ],
+      "sar:instrument_mode": "IW",
+      "sar:polarizations": [
+       "VV",
+       "VH"
+      ],
+      "sat:absolute_orbit": 34591,
+      "sat:orbit_state": "ascending",
+      "sat:relative_orbit": 44,
+      "start_datetime": "2020-09-30T16:58:52.447000Z"
+     },
+     "timeliness": "Fast-24h",
+     "urls": {
+      "vh": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T165852_20200930T165917_034591_0406F2_970B/measurement/iw-vh.rtc.tiff",
+      "vv": "https://sentinel1euwestrtc.blob.core.windows.net/sentinel1-grd-rtc/GRD/2020/9/30/IW/DV/S1A_IW_GRDH_1SDV_20200930T165852_20200930T165917_034591_0406F2_970B/measurement/iw-vv.rtc.tiff"
+     }
+    }
+   ]
+  }
+ }
+}

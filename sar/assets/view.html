@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sentinel-1 | Radar candidate viewer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ecf2f4;color:#123044;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}header{background:#102b40;color:white;border-bottom:4px solid #37c0aa}
+main,header>div{max-width:1300px;margin:auto;padding:22px 28px}h1{margin:3px 0;font-size:clamp(24px,3.8vw,34px);letter-spacing:-.03em}
+small{color:#486273}header small{color:#8ee8da;font-weight:700;letter-spacing:.13em}header #meta{color:#c7dce5;font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 305px;gap:17px}section,aside{border:1px solid #cddde4;border-radius:12px;background:white;padding:18px;min-width:0}
+h2{font-size:18px;margin:0}.row{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin-bottom:12px}
+button,input{font:inherit;color:#15344c;border:1px solid #bfd2dd;border-radius:6px;background:#f3f8fb;padding:6px 11px}
+button{font-weight:600;cursor:pointer}button:hover{background:#dbeff6}input{min-width:0}input[type=search]{width:100%;background:white}
+canvas{width:100%;display:block;aspect-ratio:1.35;border-radius:8px;background:#101e2b;cursor:crosshair;touch-action:none}
+#filters{font-size:14px}input[type=checkbox]{accent-color:#0a8176}label{cursor:pointer;display:flex;align-items:center;gap:3px}i{width:10px;height:10px;border-radius:99px;box-shadow:0 0 0 1px #3553}
+#count{font-size:23px;font-weight:700;margin-right:auto;color:#146e67}#status,#notice{color:#4d697d;font-size:13px;margin-top:9px}
+#site{font:600 15px monospace;overflow-wrap:anywhere;color:#145d5c;background:#e5f6f2;border-radius:6px;padding:10px;margin:14px 0}
+dl{display:grid;grid-template-columns:1fr auto;font-size:14px}dt,dd{margin:0;padding:7px 0;border-bottom:1px solid #dfebf2}dd{font-weight:600;text-align:right}
+#notice{background:white;border-left:4px solid #299989;padding:14px;margin-top:16px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}main,header>div{padding:12px}section,aside{padding:13px}canvas{aspect-ratio:1.1}}
+</style>
+<header><div><small>SENTINEL-1 &nbsp; / &nbsp; SYNTHETIC APERTURE RADAR</small><h1>Vessel candidates</h1><div id="meta"></div></div></header>
+<main><div class="grid"><section>
+<div class="row"><span id="count"></span><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="fit">Fit</button></div>
+<div class="row" id="filters"><label><input type="checkbox" id="image" checked>VV image</label></div>
+<canvas id="map" tabindex="0" aria-label="VV radar image and selectable candidates. Use arrow keys to browse."></canvas>
+<div id="status"></div><small>Click a point to inspect it. Drag to pan and scroll to zoom. The backdrop is a downsampled VV image.</small>
+</section><aside><div class="row"><h2>Inspect a candidate</h2></div><input id="search" type="search" placeholder="Search site ID" aria-label="Search site ID"><div id="site"></div><dl id="detail"></dl>
+<div class="row"><button id="prev">Previous</button><button id="next">Next</button><button id="focus">Locate</button></div>
+<small id="note"></small></aside></div><div id="notice"></div></main>
+<script>
+const S=__PAYLOAD__, $=id=>document.getElementById(id),map=$("map"),ctx=map.getContext("2d"),pic=new Image(),fmt=n=>n.toLocaleString("en-US");
+const palette={V:["V2","#ffc456"],C:["CircleNet","#83b5ff"],pair:["Both","#42f5c5"]};
+$("meta").textContent=S.mode+"  ·  "+S.geo+"  ·  "+fmt(S.w)+" × "+fmt(S.h)+"  ·  EPSG "+S.epsg+"  ·  10 m grid";
+$("count").textContent=fmt(S.points.length)+" reports";
+$("notice").textContent="Candidate locations require review. A radar return can be clutter, and a ship can generate several returns. ";
+let shown=S.points,p=shown[0],zoom=1,a=S.w/2,b=S.h/2,unit,W,H,drag;
+const X=v=>(v.col+.5-a)*unit+W/2,Y=v=>(v.row+.5-b)*unit+H/2;
+function draw(){
+const box=map.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=box.width;H=box.height;map.width=Math.round(W*d);map.height=Math.round(H*d);ctx.setTransform(d,0,0,d,0,0);
+unit=Math.min(W/S.w,H/S.h)*zoom;ctx.fillStyle="#0f2231";ctx.fillRect(0,0,W,H);
+if(pic.naturalWidth&&$("image").checked){ctx.globalAlpha=.85;ctx.drawImage(pic,W/2-a*unit,H/2-b*unit,S.w*unit,S.h*unit);ctx.globalAlpha=1}
+let count=0;for(const q of shown){const x=X(q),y=Y(q);if(x<0||x>W||y<0||y>H)continue;count++;ctx.fillStyle=palette[q.route][1];ctx.beginPath();ctx.arc(x,y,Math.min(4,(shown.length>4000?1.5:2.3)+Math.log2(zoom)*.35),0,7);ctx.fill()}
+if(p){ctx.strokeStyle="#fff";ctx.lineWidth=2;ctx.beginPath();ctx.arc(X(p),Y(p),8,0,7);ctx.stroke()}
+const len=[1,2,5,10,20,50,100,200,500,1000,2000,5000,10000].filter(q=>q*unit<W*.22).pop();
+if(len){ctx.fillStyle="#10293bbf";ctx.fillRect(10,H-45,Math.max(87,len*unit+22),36);ctx.fillStyle="white";ctx.font="12px system-ui";ctx.fillText(len>=100?len/100+" km":10*len+" m",20,H-27);ctx.fillRect(20,H-21,len*unit,2)}
+$("status").textContent=fmt(count)+" visible  ·  "+fmt(shown.length)+" selected  ·  "+zoom.toFixed(1)+"×";
+$("site").textContent=p?p.site:(S.points.length?"No match":"No retained candidates");$("detail").replaceChildren();$("note").textContent="";
+if(!p)return;
+for(const [k,v] of [["Support",palette[p.route][0]],["Latitude",p.latitude.toFixed(6)+"°"],["Longitude",p.longitude.toFixed(6)+"°"],["Row",p.row.toFixed(2)],["Column",p.col.toFixed(2)],["V2 logit",p.v2_logit?.toFixed(3)??"—"],["V2 rank",p.v2_rank||"—"],["CircleNet rank",p.circle_rank||"—"],["Positive votes",p.votes==null?"—":p.votes+" / 10"]]){
+const t=document.createElement("dt"),x=document.createElement("dd");t.textContent=k;x.textContent=v;$("detail").append(t,x)}
+$("note").textContent=p.route==="pair"?"The detectors agreed and the pair passed selection.":"This site passed selection, classifier voting and contrast.";
+}
+function focus(){if(p){a=p.col+.5;b=p.row+.5}draw()}
+function update(){const term=$("search").value.trim().toLowerCase();shown=S.points.filter(q=>$("route"+q.route).checked&&q.site.toLowerCase().includes(term));if(!shown.includes(p))p=shown[0];if(zoom>1)focus();else draw()}
+for(const [key,[name,c]] of Object.entries(palette)){const n=S.points.filter(q=>q.route===key).length;if(!n)continue;const l=document.createElement("label"),i=document.createElement("input"),dot=document.createElement("i");i.type="checkbox";i.checked=true;i.id="route"+key;i.onchange=update;dot.style.background=c;l.append(i,dot,document.createTextNode(" "+name+" ("+fmt(n)+")"));$("filters").append(l)}
+function step(k){if(!shown.length)return;p=shown[(shown.indexOf(p)+k+shown.length)%shown.length];if(zoom>1)focus();else draw()}
+$("search").oninput=update;$("image").onchange=draw;$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);$("focus").onclick=()=>{if(p){zoom=Math.max(4,zoom);focus()}};
+function scale(k,x=0,y=0){let z=Math.min(128,Math.max(1,zoom*k));a+=x/unit*(1-zoom/z);b+=y/unit*(1-zoom/z);if(z===1){a=S.w/2;b=S.h/2}zoom=z;draw()}
+$("in").onclick=()=>scale(1.75);$("out").onclick=()=>scale(1/1.75);$("fit").onclick=()=>scale(0);
+map.onwheel=e=>{e.preventDefault();scale(e.deltaY<0?1.35:1/1.35,e.offsetX-W/2,e.offsetY-H/2)};
+map.onpointerdown=e=>{drag=[e.clientX,e.clientY,a,b];map.setPointerCapture(e.pointerId)};
+map.onpointermove=e=>{if(drag&&zoom>1){a=drag[2]-(e.clientX-drag[0])/unit;b=drag[3]-(e.clientY-drag[1])/unit;draw()}};
+map.onpointerup=e=>{if(!drag)return;if(Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<6){let dist=15;for(const q of shown){const d=Math.hypot(X(q)-e.offsetX,Y(q)-e.offsetY);if(d<dist){dist=d;p=q}}draw()}drag=null};
+map.onpointercancel=()=>drag=null;map.onkeydown=e=>{if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)};
+window.addEventListener("resize",draw);pic.onload=draw;pic.src="data:image/png;base64,"+S.preview;draw()
+</script></html>

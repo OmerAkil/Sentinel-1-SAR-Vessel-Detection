@@ -1,0 +1,6 @@
+{
+  "cell_m": 50,
+  "coast_buffer_m": 1000,
+  "river_buffer_m": 750,
+  "port_buffer_m": 3000
+}

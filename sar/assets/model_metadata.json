@@ -1,0 +1,89 @@
+{
+  "model_id": "xview3_v2_spatial_point_unet_v1",
+  "architecture": "3-channel 8/16/24 two-level point U-Net; no normalization layers",
+  "parameter_count": 23409,
+  "input_order": [
+    "VV_normalized",
+    "VH_normalized",
+    "common_valid"
+  ],
+  "output": "vessel-centre ranking logit, not calibrated probability",
+  "training_scene_ids": [
+    "94dca5e4de2edcf8v",
+    "2e80028071b89173v",
+    "fc2f57371370c521v",
+    "e40c9251a4fce150v",
+    "3808f5703f0920bfv"
+  ],
+  "normalization": {
+    "mean_db": [
+      -19.28626913638479,
+      -27.553364870890416
+    ],
+    "std_db": [
+      5.722570470552723,
+      5.248931365646735
+    ],
+    "clip_db": [
+      -50,
+      35
+    ]
+  },
+  "plan_sha256": "68797c60a225c6a711dbd8de6e402a17884d9935a01c47be432fdabed36f6c3e",
+  "split_sha256": "204a627a8533b4aa608ce7779222713c9c0cf6884caded8719258e5f48ec07cb",
+  "audit_sha256": "b22aceccd47e4becb70b50a60883bf76bfad467c0323307a915acdff0b745817",
+  "training_inputs": [
+    {
+      "scene_id": "94dca5e4de2edcf8v",
+      "archive_filename": "xview3_v2_chips_94dca5e4de2edcf8v_20261108T111241764619Z.zip",
+      "archive_sha256": "de6f6f8ba26fd4c27d157a6c0ec98d5191c00497e4420e84fc2289fa2ffd8f39",
+      "chips": 486
+    },
+    {
+      "scene_id": "2e80028071b89173v",
+      "archive_filename": "xview3_v2_chips_2e80028071b89173v_20261108T111241764619Z.zip",
+      "archive_sha256": "479705264867eac5c692e1983d2cb3b89853f3070c2c8122582eab2d07cc3a6a",
+      "chips": 650
+    },
+    {
+      "scene_id": "fc2f57371370c521v",
+      "archive_filename": "xview3_v2_chips_fc2f57371370c521v_20261108T111241764619Z.zip",
+      "archive_sha256": "2e4030542ba46bdf289acffb2b15cc654b5e28cbcdad52d47bc265c8d0346414",
+      "chips": 1130
+    },
+    {
+      "scene_id": "e40c9251a4fce150v",
+      "archive_filename": "xview3_v2_chips_e40c9251a4fce150v_20261108T111241764619Z.zip",
+      "archive_sha256": "ec3379f6dc926eaefef639a554cb5f6e10b180dcc1dfca101571705657b1d376",
+      "chips": 431
+    },
+    {
+      "scene_id": "3808f5703f0920bfv",
+      "archive_filename": "xview3_v2_chips_3808f5703f0920bfv_20261108T111241764619Z.zip",
+      "archive_sha256": "bd40c91357ccefec78e786058c63d7e1bc7b2aa0278b07699fb5238f8e0fe3e3",
+      "chips": 248
+    }
+  ],
+  "target_counts": {
+    "positive_point_occurrences": 1874,
+    "positive_points_outside_supervised_domain": 336,
+    "uncertain_context_occurrences": 117,
+    "nonvessel_context_occurrences": 5218
+  },
+  "training_epochs": 24,
+  "selected_checkpoint": "last epoch specified before fitting; no validation selection yet",
+  "validation_or_test_pixels_or_labels_used": false,
+  "weights_sha256": "58af3755e5d375de9d1a701cfc011904b4018cfba771bb2396b1b82023b79609",
+  "source_sha256": {
+    "spatial_model.py": "81858a5e570739e17f6e8fc5c4d7f9241fb1aab06f7507bbbe45d27035c2822b",
+    "train_spatial_model.py": "bd4c7afb4112f429de86de362e34e8e40556a41c4144e573639c9347ecbc9146"
+  },
+  "torch_version": "2.15.0+cpu",
+  "numpy_version": "2.3.5",
+  "device": "cpu",
+  "threads": 4,
+  "seed": 20261108,
+  "deterministic_algorithms": true,
+  "elapsed_seconds": 353.87,
+  "completed_utc": "2026-11-08T11:42:11.913105+00:00"
+}

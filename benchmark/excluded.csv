@@ -1,0 +1,14 @@
+scene_id,outcome
+4c01ad905c337972p,train_overlap
+66a20d213523e230p,train_overlap
+a82a5752dc3b9169p,RTC_gap
+f83a117333641141p,RTC_gap
+1575073aba923cf3p,validation_overlap
+5b44fe761873df4dp,RTC_gap
+bb5624cc1d16b8fap,validation_overlap
+0e815a40b2fbdc76p,metadata_hold
+3ac7284f93ea5eebp,metadata_hold
+73dfbbae75e2c4afp,metadata_hold
+b771e72b21c08775p,metadata_hold
+c3b1a84a0a12bb6ep,metadata_hold
+ef2b8625068f4a2cp,RTC_gap

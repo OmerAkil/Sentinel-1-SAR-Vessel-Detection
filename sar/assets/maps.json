@@ -1,0 +1,3038 @@
+[
+  {
+    "file": "extent_0E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_0N.tif",
+    "bytes": 11296318,
+    "sha256": "0c9b8ac750cc6b4ee19d1188daddbbb18c89012b4c6525bb7d66b69a24319ca9"
+  },
+  {
+    "file": "extent_0E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_10N.tif",
+    "bytes": 13523428,
+    "sha256": "9e61dc13d76a37aa64d85d8cd1a1ed412d9a3dfb071a7298025d01364e5b78a7"
+  },
+  {
+    "file": "extent_0E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_10S.tif",
+    "bytes": 10951194,
+    "sha256": "9c0376c5e4cc818ad30d0d0496bf5314d0d9278f7e46a044ef1e7b4415ff4e7a"
+  },
+  {
+    "file": "extent_0E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_20N.tif",
+    "bytes": 12130076,
+    "sha256": "d8ea5ecabda49365a35cf0097785f1e6bb67e9b61ba9094bdd4df156f01722bb"
+  },
+  {
+    "file": "extent_0E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_20S.tif",
+    "bytes": 10951194,
+    "sha256": "99400ba596e85c488632c10182a20854209046f20194f218f0bfafa0827dd6bd"
+  },
+  {
+    "file": "extent_0E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_30N.tif",
+    "bytes": 10919700,
+    "sha256": "1e099948cad96262c0971e7fb24f49fe3657d76e30b047cbae79ff9572490edb"
+  },
+  {
+    "file": "extent_0E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_30S.tif",
+    "bytes": 10951194,
+    "sha256": "3a9d6b005a2c47310671dd76bd41431da8ed0f428cf72ff5f5100d58eadd1f5a"
+  },
+  {
+    "file": "extent_0E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_40N.tif",
+    "bytes": 11851974,
+    "sha256": "c1d902b4b30daaa27c2784e85fa2584fad8319abf71d9783a8858f23c08dd62c"
+  },
+  {
+    "file": "extent_0E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "3fb808b79478f09cbcace3a79445b326a9a0c5a81f702eb52f8577a4ab3698dd"
+  },
+  {
+    "file": "extent_0E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_50N.tif",
+    "bytes": 14106050,
+    "sha256": "a020210eb9e41b26983d5775698827544aeb337ac7f3057504ab76a3669eb7f7"
+  },
+  {
+    "file": "extent_0E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_50S.tif",
+    "bytes": 11144588,
+    "sha256": "2e4a4a30277249b6c791a356882b317a1b2532320dbd1a1006c0a637d121dfd4"
+  },
+  {
+    "file": "extent_0E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_60N.tif",
+    "bytes": 14161032,
+    "sha256": "bfa74efde71b4aecf557769fd0f01322f870f6c5e7c8880a9087f26f463ba6bb"
+  },
+  {
+    "file": "extent_0E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_70N.tif",
+    "bytes": 13724050,
+    "sha256": "2e615c9c71c68331e13894e7cade777cd966bd83c4797c2f019b5315b3ef2ee1"
+  },
+  {
+    "file": "extent_0E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_0E_80N.tif",
+    "bytes": 10966892,
+    "sha256": "5918f30c5bfeb44df67b606011617042ad0105cfdc4d9d46ef3a001658826f16"
+  },
+  {
+    "file": "extent_100E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_0N.tif",
+    "bytes": 14511292,
+    "sha256": "9161eaf44fe9c0959fbed138675f6c9476d4dbda6d3aefdfaaa25b430b1aa1af"
+  },
+  {
+    "file": "extent_100E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_10N.tif",
+    "bytes": 15410324,
+    "sha256": "0c65947677db8691afd57866fd39863e1f51b8af327ed3efa84a51ca96478c53"
+  },
+  {
+    "file": "extent_100E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_10S.tif",
+    "bytes": 10986534,
+    "sha256": "89f46574dec85d0d8ba07903e74bf095fc42dba43a9842b25485bfcbd125b999"
+  },
+  {
+    "file": "extent_100E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_20N.tif",
+    "bytes": 23639398,
+    "sha256": "5de7ffea5d10efe12d1b1b073d8883c52cd75a358c411d6399ed9a499e1d31d2"
+  },
+  {
+    "file": "extent_100E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_20S.tif",
+    "bytes": 10951194,
+    "sha256": "9677aabdd24db047ce9e9d01aaa3e07f4fcf1c378cda6d385460c1479ec52c96"
+  },
+  {
+    "file": "extent_100E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_30N.tif",
+    "bytes": 17134760,
+    "sha256": "0fcf4f65b54eee9d69e2ecc82802638a57b0a74cea4720a3a1c7a5dd11055de0"
+  },
+  {
+    "file": "extent_100E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_30S.tif",
+    "bytes": 10951194,
+    "sha256": "3a524691950c349a2e664dfe4ec713ecee4ce2e06cc55d3b4090a6fdb03de8e0"
+  },
+  {
+    "file": "extent_100E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_40N.tif",
+    "bytes": 13960894,
+    "sha256": "3d91abd589dda68e9eddee82df76fcbfb3f05c736c589e9d0145e731e98872be"
+  },
+  {
+    "file": "extent_100E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "2419705f8ae19a4bfdba82740d467638a4753fcce4fcc10ff5b098c184948dfb"
+  },
+  {
+    "file": "extent_100E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_50N.tif",
+    "bytes": 13087904,
+    "sha256": "f117aae45e98efca92ca6e5b5f125a4dad29cae8195d4922bff18d34502d7ef1"
+  },
+  {
+    "file": "extent_100E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_50S.tif",
+    "bytes": 10955326,
+    "sha256": "aee00b4850920f4a835c764c09bc48fca7efef27565db7a09d0bde0de6893e41"
+  },
+  {
+    "file": "extent_100E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_60N.tif",
+    "bytes": 13507130,
+    "sha256": "96f1b35dbc26d07c3d29561f5f07e5f9e6882d4d219a60a94b824ab8d1bd6672"
+  },
+  {
+    "file": "extent_100E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_70N.tif",
+    "bytes": 13897046,
+    "sha256": "e90fec3a931696406bcd644e5c7ced4651f9e4e8ce47339c145f010d15187670"
+  },
+  {
+    "file": "extent_100E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100E_80N.tif",
+    "bytes": 19406124,
+    "sha256": "b9c57ad3513c091ab1c6129b95969940326a6b7cb02f4d882fc97c25ed164a97"
+  },
+  {
+    "file": "extent_100W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_0N.tif",
+    "bytes": 11072722,
+    "sha256": "7d3e8273ebf7538cc5994f9456f4586547d753b3f805b0146dd8cb6e7607e126"
+  },
+  {
+    "file": "extent_100W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_10N.tif",
+    "bytes": 11021240,
+    "sha256": "c292a97e719e3023bb4269b8c60dcbbfe1ab39e87b2f5ffa82c69293836bc414"
+  },
+  {
+    "file": "extent_100W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_10S.tif",
+    "bytes": 10951194,
+    "sha256": "c975925f7215b5a2c190ee7f7e0ffb92d87bbe54bc17d4f127d2abad413c2321"
+  },
+  {
+    "file": "extent_100W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_20N.tif",
+    "bytes": 13226406,
+    "sha256": "6c726e969d35a1f55edff708e6371482d38b23b9008e27ef86e9e0c7b4b8840a"
+  },
+  {
+    "file": "extent_100W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_20S.tif",
+    "bytes": 10951194,
+    "sha256": "d201fe0449497c6d86f18cb51d2ab5577959d8e874c795ea0e2001c90e00e81d"
+  },
+  {
+    "file": "extent_100W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_30N.tif",
+    "bytes": 15008112,
+    "sha256": "6ae2d2fffe4d53fce757b78564f30f86f584429c315392d0447b33b90f03c5a2"
+  },
+  {
+    "file": "extent_100W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "c1ab54faa064bf707e125c336cfa075c26d98a54784e0b8144c27bf3639cf7fc"
+  },
+  {
+    "file": "extent_100W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_40N.tif",
+    "bytes": 21649520,
+    "sha256": "e2deebb3a23e24132c33ee427079a8d9ed3ab0bdc1670e322f8afe11600a2577"
+  },
+  {
+    "file": "extent_100W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "d90f16b4a3fc25744864652e9968940f7edace9e6789a8a91058a7e62f56db21"
+  },
+  {
+    "file": "extent_100W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_50N.tif",
+    "bytes": 23235218,
+    "sha256": "6bca6a19a4b948733b79ead425d78be0bf27a9e853c13cc2cad2dff021d7178c"
+  },
+  {
+    "file": "extent_100W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_50S.tif",
+    "bytes": 10954252,
+    "sha256": "d2281a63b0950608a350a316fafeea9902490a3944aa5157c08b890f597f5fd6"
+  },
+  {
+    "file": "extent_100W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_60N.tif",
+    "bytes": 28381050,
+    "sha256": "a8a63c34cba6311c1fd3e829fc7c02421d0696f27b1e06fcc1aea42341b7027e"
+  },
+  {
+    "file": "extent_100W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_70N.tif",
+    "bytes": 36853948,
+    "sha256": "ad6d8da43e570394418378a1a4ca77b40171f7e515e7569623e70691dd0784dc"
+  },
+  {
+    "file": "extent_100W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_100W_80N.tif",
+    "bytes": 29008470,
+    "sha256": "378c90ec90e023ca10d60080ed3437835109be71feca112488663232403dc888"
+  },
+  {
+    "file": "extent_10E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_0N.tif",
+    "bytes": 12949272,
+    "sha256": "30f3fb32ed8d9d6aea405895027e48e5a408cd9cb1dd7e8e6e9b6b24c8ac4f91"
+  },
+  {
+    "file": "extent_10E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_10N.tif",
+    "bytes": 13015420,
+    "sha256": "ee5dde357e3e21941a540e0a3477739f35bec5529c06a6b4c55349053a650c98"
+  },
+  {
+    "file": "extent_10E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_10S.tif",
+    "bytes": 12598200,
+    "sha256": "2d9034885dcd6ba399fb4823b4d35c0811af5412287a21783324dde612da6492"
+  },
+  {
+    "file": "extent_10E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_20N.tif",
+    "bytes": 12750516,
+    "sha256": "318b94ad317d11820d597390eed2f901336d8c0bf567843c4816925241cef8d9"
+  },
+  {
+    "file": "extent_10E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_20S.tif",
+    "bytes": 11391752,
+    "sha256": "f7a2ca5a57c9a67eebaacbba36d737e6879def18cb0f7c45521b87a9e4f41dfc"
+  },
+  {
+    "file": "extent_10E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_30N.tif",
+    "bytes": 10869860,
+    "sha256": "ddd44bce222cf0cd1bef7b3e41035ca6ff3a68b94996b714e9735ad60f565762"
+  },
+  {
+    "file": "extent_10E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_30S.tif",
+    "bytes": 11259720,
+    "sha256": "db265df5cac1007a3e33b433dfc31fce4fdf2f475383308d411201861d2d25df"
+  },
+  {
+    "file": "extent_10E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_40N.tif",
+    "bytes": 11861258,
+    "sha256": "699648e71a9b4498f219f936973bf3beda9b5c9002de1191c12bcdd0d2cf603d"
+  },
+  {
+    "file": "extent_10E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "2b0390ddb8486b8f5a96a0d38bad94be8dd9a6bfae69dfe52752011f43e221f9"
+  },
+  {
+    "file": "extent_10E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_50N.tif",
+    "bytes": 14108470,
+    "sha256": "47dcee8ea0472d6b4edacd5517f8c6998696f57d654b080666ed308644a57afd"
+  },
+  {
+    "file": "extent_10E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_50S.tif",
+    "bytes": 10956088,
+    "sha256": "9ee67fada0797c99a900f173d5bc2c9586ce97408c300ff33c4c5dfbe34d0bd1"
+  },
+  {
+    "file": "extent_10E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_60N.tif",
+    "bytes": 16826658,
+    "sha256": "75efff17d395b6223fbac6829d5369ea648e4f318dd191cc592521f440fbb531"
+  },
+  {
+    "file": "extent_10E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_70N.tif",
+    "bytes": 19738894,
+    "sha256": "2a9ddcdae955df9fb11ee6d00f04699a1f09df6d9f1b65968eb4ef5d4356880b"
+  },
+  {
+    "file": "extent_10E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10E_80N.tif",
+    "bytes": 11026400,
+    "sha256": "6462b445f4aab94be80ec0d2a2a9a16a7aa5e0e7760f0cc9872dd92c8d273163"
+  },
+  {
+    "file": "extent_10W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_0N.tif",
+    "bytes": 10951194,
+    "sha256": "4c3de70e3a2be665b4b9c13df68f199e0862b52a41bc314c4efec41fca0d686f"
+  },
+  {
+    "file": "extent_10W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_10N.tif",
+    "bytes": 11940876,
+    "sha256": "cbf280e08cc40058484d11bbb8b26541d00409f1dccdaf08339b40d81ede81c4"
+  },
+  {
+    "file": "extent_10W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_10S.tif",
+    "bytes": 10964708,
+    "sha256": "2e3033904b6c70257597ff25c0d5171f7794414bb58bf115bb43cc6adf944429"
+  },
+  {
+    "file": "extent_10W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_20N.tif",
+    "bytes": 13516910,
+    "sha256": "c687fb7666a068a0afb9c523c99bc0308554c982191ecefe415832ff4c822437"
+  },
+  {
+    "file": "extent_10W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_20S.tif",
+    "bytes": 10951194,
+    "sha256": "69335b4b038d621f7c58f3ea9b714d06268fb6595b0928feb0cb43ce4c423520"
+  },
+  {
+    "file": "extent_10W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_30N.tif",
+    "bytes": 10979468,
+    "sha256": "53086eb03dac16ad4d63287bf1c0071afa9838c218472b5c1847dc156f35d31a"
+  },
+  {
+    "file": "extent_10W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "4ff348917e3f57cad7e25484fb68334e24504cf7ae07db439a37c6a4a33838e9"
+  },
+  {
+    "file": "extent_10W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_40N.tif",
+    "bytes": 12747344,
+    "sha256": "6d342a5a6032b820c2f66b8d31bc7c08c88d33bed3cc3d5f05ac7c063212c373"
+  },
+  {
+    "file": "extent_10W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_40S.tif",
+    "bytes": 11021952,
+    "sha256": "b7e85fb623a9c798f6a62147e8769228ff3527a9a4a5f9c799fb2201350f7400"
+  },
+  {
+    "file": "extent_10W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_50N.tif",
+    "bytes": 12413160,
+    "sha256": "a459637a677b2d7ec3fd3223440593f76714c11f51518576e7f09e145d93326b"
+  },
+  {
+    "file": "extent_10W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_50S.tif",
+    "bytes": 10945822,
+    "sha256": "13fe5230f297b0b7ed1744c42309980cd50ecd0a1fea0cf1f55d664f60912072"
+  },
+  {
+    "file": "extent_10W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_60N.tif",
+    "bytes": 13747006,
+    "sha256": "54ca442c21e082f119fe45ace9f1cb86b4f37014c9ea01adf2c91e47bd4c7b33"
+  },
+  {
+    "file": "extent_10W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_70N.tif",
+    "bytes": 11071174,
+    "sha256": "ea863b987a5d78347ac57bf71aa11b5bee1370a3af5b5a7cfc901c4e905b16b2"
+  },
+  {
+    "file": "extent_10W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_10W_80N.tif",
+    "bytes": 10968814,
+    "sha256": "424d14b125c13d568983862a29eb8655299a3b771a8dae43c3a52a3f2ac9cfb6"
+  },
+  {
+    "file": "extent_110E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_0N.tif",
+    "bytes": 14876748,
+    "sha256": "bbba5a004a3309db791108446b781e75fa84eff137216d6913b05fd951b8b410"
+  },
+  {
+    "file": "extent_110E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_10N.tif",
+    "bytes": 13448786,
+    "sha256": "c44dab04846fe3becf33f8c331f7f815d4874d225a04a8190b2e1f8bb9df34c5"
+  },
+  {
+    "file": "extent_110E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_10S.tif",
+    "bytes": 11061380,
+    "sha256": "d2bcb3db4373c7b1451b993be975272609734209bafd58b24407f8f50dc7115f"
+  },
+  {
+    "file": "extent_110E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_20N.tif",
+    "bytes": 11915400,
+    "sha256": "4b40d87d77edd3156896974a464036832686f142ab3da8364522675ed90ce439"
+  },
+  {
+    "file": "extent_110E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_20S.tif",
+    "bytes": 13209720,
+    "sha256": "ff2feeba9fcf6af6b234ba4c778f3c676afa5e8a7222a4142784678e3b065849"
+  },
+  {
+    "file": "extent_110E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_30N.tif",
+    "bytes": 20485328,
+    "sha256": "635893a517c528983fd5f0d74591178421ef567d4e38a19344c1e1a3b36895a7"
+  },
+  {
+    "file": "extent_110E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_30S.tif",
+    "bytes": 12106902,
+    "sha256": "ef45a52d92528a85a5632ed27aceafaff8c1e468b382badcb134895134a442dd"
+  },
+  {
+    "file": "extent_110E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_40N.tif",
+    "bytes": 24473098,
+    "sha256": "5f3c11bbe565f2497783cc5c3e37b7a3204533e15e8f26986f80f82c5ac7b36b"
+  },
+  {
+    "file": "extent_110E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "e3e063d6bd3a94f36d52d35ba229c5442e5a46cb8f66f2e7564299c775a28183"
+  },
+  {
+    "file": "extent_110E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_50N.tif",
+    "bytes": 13419200,
+    "sha256": "9e76e827d3caa43549cb509615a24e7632e046e5c86b62aeb82c06db13c3c258"
+  },
+  {
+    "file": "extent_110E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_50S.tif",
+    "bytes": 10952758,
+    "sha256": "ba8d42f181e5bdaf66f1827615d4b8697a14eb4850c7790cb090cfffa445fa55"
+  },
+  {
+    "file": "extent_110E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_60N.tif",
+    "bytes": 14097486,
+    "sha256": "8ad857a58b712f6201ecf903a9e3c884ca0c4b6cd624727d3d1f01898e171f7e"
+  },
+  {
+    "file": "extent_110E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_70N.tif",
+    "bytes": 13683762,
+    "sha256": "5f9f5e730175f77e8531d730f7bc5025f18e72180afae333f6dcdbdbfdf1939c"
+  },
+  {
+    "file": "extent_110E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110E_80N.tif",
+    "bytes": 14478940,
+    "sha256": "7b6f6ea83559f4585fd0218704e5b6409d58a1c2d12a61c9ee14bd40448c0017"
+  },
+  {
+    "file": "extent_110W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_0N.tif",
+    "bytes": 10951194,
+    "sha256": "3d7320fce4a6caaeea33c2cc0b9a8233893f8f9fdfc4daf8bad46dd91b9e1326"
+  },
+  {
+    "file": "extent_110W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_10N.tif",
+    "bytes": 10951194,
+    "sha256": "34017b1d521bce658114f3133077c8b76065c11758610dc072fdf02255b8ca16"
+  },
+  {
+    "file": "extent_110W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_10S.tif",
+    "bytes": 10951194,
+    "sha256": "a861f8a23425df8321cc2df6f1aec76f78c9173b8863f04620d1d79c65b15ada"
+  },
+  {
+    "file": "extent_110W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_20N.tif",
+    "bytes": 11307668,
+    "sha256": "8d14c13fc5784f5ac305ac66c99f90d2e86b6043418e300850a118e46d8957bb"
+  },
+  {
+    "file": "extent_110W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_20S.tif",
+    "bytes": 10970048,
+    "sha256": "02eb1ad31962e918faa8b2830defaf174efd90fa6d148c229188e02caed750c1"
+  },
+  {
+    "file": "extent_110W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_30N.tif",
+    "bytes": 13386420,
+    "sha256": "f925b8d36718886ca2e639fab2470060ae1d176a419d6104e828bbbe54ca6b59"
+  },
+  {
+    "file": "extent_110W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "29c684fd5aeb6cda9113f15a48262b52c9a3c8a11bdae91ab7455c9ac95baa95"
+  },
+  {
+    "file": "extent_110W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_40N.tif",
+    "bytes": 12674472,
+    "sha256": "eb3c0b07306ad8d4261c1bfc00ab2e74c966bddaed68c96be1a7171f3b71975d"
+  },
+  {
+    "file": "extent_110W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "91eb403c638935d60245ec0f8e69f69107d2401bd69da98b750efdc0482573cf"
+  },
+  {
+    "file": "extent_110W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_50N.tif",
+    "bytes": 16645874,
+    "sha256": "c21f15e073711267e07a254ff98a8b736dc5b001ca2b6770b460a7c3c66de842"
+  },
+  {
+    "file": "extent_110W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_50S.tif",
+    "bytes": 10950018,
+    "sha256": "5ba93888a84b7a6e4436d2cbd8901ac42dd5df605ec4af0121d6b491e1a5d371"
+  },
+  {
+    "file": "extent_110W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_60N.tif",
+    "bytes": 30405786,
+    "sha256": "5bbf786a0ea1bfb3da8941069ffe784e9b90ef9c6e595ad0669c25628521ca80"
+  },
+  {
+    "file": "extent_110W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_70N.tif",
+    "bytes": 38953126,
+    "sha256": "ac9ebb1f0d1c79e22820c5ffa8a0e7e232b7824e3aecd074a96b4c7b95f6755f"
+  },
+  {
+    "file": "extent_110W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_110W_80N.tif",
+    "bytes": 35301956,
+    "sha256": "b8ac1e40bbbfbb627ab25269207a7c1ba08b96f4964c8dd83e3a103ef9072ef2"
+  },
+  {
+    "file": "extent_120E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_0N.tif",
+    "bytes": 13556462,
+    "sha256": "98ae924f88ceb7a17c20ffe3b528b7861d1a943837e8cdb8c1862a750c96142f"
+  },
+  {
+    "file": "extent_120E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_10N.tif",
+    "bytes": 12905566,
+    "sha256": "50513c361f4edee7bb8bb7e35dd195df0c01f42829dda9c0e300e8c3f6598907"
+  },
+  {
+    "file": "extent_120E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_10S.tif",
+    "bytes": 13730848,
+    "sha256": "b349155890a6237163afd350dcc97e162a521aafdac1082cb683a8bfa5b0224a"
+  },
+  {
+    "file": "extent_120E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_20N.tif",
+    "bytes": 13342400,
+    "sha256": "0e6904ea2e45da6a3f8808bad6961a773483617fbf2fbf8fa12fe47d785f0628"
+  },
+  {
+    "file": "extent_120E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_20S.tif",
+    "bytes": 13604080,
+    "sha256": "874d46215f7a23fb87b875b88e0868856115df57f4e74d02b802c76dd16763bd"
+  },
+  {
+    "file": "extent_120E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_30N.tif",
+    "bytes": 12675428,
+    "sha256": "8aca1b1c79d84a3c6c076c942ec4bb5b67fa9dec2a876b28b12d66be77a53c53"
+  },
+  {
+    "file": "extent_120E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_30S.tif",
+    "bytes": 12146842,
+    "sha256": "3761925286d4e9c451d3baebc18e12f6adb968923e4c82d31bdd1d5c2bf8f1ec"
+  },
+  {
+    "file": "extent_120E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_40N.tif",
+    "bytes": 16308860,
+    "sha256": "2f6cbeae3bc7ddcf9ab5bfcccae225a2ceb664a4ba29b3006d9484aed2217a32"
+  },
+  {
+    "file": "extent_120E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "b74f2bc63cdd6c08cf1cde2a3a1d528e1d253716ed0bc17dcb6c4d994c25b627"
+  },
+  {
+    "file": "extent_120E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_50N.tif",
+    "bytes": 17891960,
+    "sha256": "abf255530c2e98acc104c8f664a4a837ec0818ab1bfbf0928ac3556e8bd0bab8"
+  },
+  {
+    "file": "extent_120E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_50S.tif",
+    "bytes": 10950314,
+    "sha256": "b68321360d07efe926dadaefba955057db2019825774f2fee911b23ce92d982f"
+  },
+  {
+    "file": "extent_120E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_60N.tif",
+    "bytes": 13624350,
+    "sha256": "4c69aa4b1a8a330ceb3ed18252b62c52fc1feb6a65182637d40ca70826ac50a1"
+  },
+  {
+    "file": "extent_120E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_70N.tif",
+    "bytes": 17317496,
+    "sha256": "a145b8749037666195925c613028ff8703e8c35a0a515cbac75c77bfa36f67f2"
+  },
+  {
+    "file": "extent_120E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120E_80N.tif",
+    "bytes": 15074814,
+    "sha256": "50da64e37d979f63248373d1a9b42513db547c71b541161a80be40094356a328"
+  },
+  {
+    "file": "extent_120W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_0N.tif",
+    "bytes": 10951194,
+    "sha256": "5a953682f40d71754a03fad9640270b5878043c2eb2c63c21a8b999502f46eae"
+  },
+  {
+    "file": "extent_120W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_10N.tif",
+    "bytes": 10951194,
+    "sha256": "73806b00e8bd5ff45e97b70912689892211b8ba88b4d66d3def0393e56a9a18a"
+  },
+  {
+    "file": "extent_120W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_10S.tif",
+    "bytes": 10951194,
+    "sha256": "a027fb5b80b519bc4824a4471a134cd7600455d63376678fad966d748124b4f0"
+  },
+  {
+    "file": "extent_120W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_20N.tif",
+    "bytes": 10991662,
+    "sha256": "0a0aa2a83bce875756481af7b7d6402259655d065dea198e055766758be1724e"
+  },
+  {
+    "file": "extent_120W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_20S.tif",
+    "bytes": 10951194,
+    "sha256": "fd992da4bf957e91a99a4c5f875b2a5358ced44a5fd46e6ffd80913374724d67"
+  },
+  {
+    "file": "extent_120W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_30N.tif",
+    "bytes": 11876734,
+    "sha256": "a45d10780a6d9be0887a7bbb82be80c8e4504e6fb56e881c2d3388024d084a44"
+  },
+  {
+    "file": "extent_120W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "67b88d89ad82ec1bba660fef84d48cb53f62491287591ce0feb4f7c3135a5dc1"
+  },
+  {
+    "file": "extent_120W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_40N.tif",
+    "bytes": 12726924,
+    "sha256": "b305cb11536d20d3699cf83dafaeae3bbb43e34f14e3f886e85e59d4ec1ae7bf"
+  },
+  {
+    "file": "extent_120W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "414bf7d177709f6be25f6035314bcbb845ab676363ad66f16ef2df90a3e9fa73"
+  },
+  {
+    "file": "extent_120W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_50N.tif",
+    "bytes": 14117722,
+    "sha256": "70b502a16eae0faa439aa98a5a3187551ada17218f1c3ac687eb600d5fdacbef"
+  },
+  {
+    "file": "extent_120W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_50S.tif",
+    "bytes": 10951632,
+    "sha256": "1b334fb83db421903850c4e55e6084eeae11264da1b4994e99912d8181ecc3b2"
+  },
+  {
+    "file": "extent_120W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_60N.tif",
+    "bytes": 18573792,
+    "sha256": "8973924b2ab1693304dab060c9e3551ab4a84376647e44b2d81450a4a02ba36a"
+  },
+  {
+    "file": "extent_120W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_70N.tif",
+    "bytes": 32825528,
+    "sha256": "1585ea771ca715ce53bdad3411dcfcfd9c3ed177ca8021bbcca61489bbaeeccc"
+  },
+  {
+    "file": "extent_120W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_120W_80N.tif",
+    "bytes": 29416434,
+    "sha256": "2e0720d9a6354417c36da1085a2562e925de44aa8643211036a8f0a382a107af"
+  },
+  {
+    "file": "extent_130E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_0N.tif",
+    "bytes": 14824636,
+    "sha256": "7eea63fbbfe3a5679acfe5fe0f3ad388fcfef0054255e778c5a0b2fc32ff90fd"
+  },
+  {
+    "file": "extent_130E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_10N.tif",
+    "bytes": 11204066,
+    "sha256": "90b0218217038ced8fc875c5f63098d16513dc55c426b26a4e4eec4299728164"
+  },
+  {
+    "file": "extent_130E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_10S.tif",
+    "bytes": 14500250,
+    "sha256": "988a8a62ec2063b3fb97772f56771f0f38d02b7235752b73f6e21c9a49588734"
+  },
+  {
+    "file": "extent_130E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_20N.tif",
+    "bytes": 10958210,
+    "sha256": "693426804621cf137d430185706539cf2d32635bfd218dc1fd69106d46ccd3b0"
+  },
+  {
+    "file": "extent_130E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_20S.tif",
+    "bytes": 15885428,
+    "sha256": "331097ee57eef4c7cda0b3c4714f93b87ab25d2cf3354faf58f235e4d7abac1a"
+  },
+  {
+    "file": "extent_130E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_30N.tif",
+    "bytes": 10977726,
+    "sha256": "d2d4b97a889fb3fc5d75ec446324e525b4f3e4d89f11665a1881b6008e7299dc"
+  },
+  {
+    "file": "extent_130E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_30S.tif",
+    "bytes": 12972370,
+    "sha256": "7f2a049c2bf4e5a4c081b449cef7873ca4ca47e6a09976df660595addc351217"
+  },
+  {
+    "file": "extent_130E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_40N.tif",
+    "bytes": 13230346,
+    "sha256": "3af04a9fa73f330ced6c93d9999d9d035544a222c4a06590aeafecdfddd42c07"
+  },
+  {
+    "file": "extent_130E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "97bb7dc3147e276c150cac332cf20437fb988d0c4f3186394d0ecb7af722f47a"
+  },
+  {
+    "file": "extent_130E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_50N.tif",
+    "bytes": 14522218,
+    "sha256": "bc5115f70603fbff82377b5fce584301b62fd7fbfc0b16825a78fb071b70bd17"
+  },
+  {
+    "file": "extent_130E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_50S.tif",
+    "bytes": 10946510,
+    "sha256": "06fb5edb8b060e14cac5bf8c7fb4c88021aa26faf3b935491bca932e55f61a30"
+  },
+  {
+    "file": "extent_130E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_60N.tif",
+    "bytes": 14076166,
+    "sha256": "1004790d958fd833e85b385269a78e72913a461da9f6f3d407eebee357c8e72f"
+  },
+  {
+    "file": "extent_130E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_70N.tif",
+    "bytes": 15075966,
+    "sha256": "c7fe93eff2654271844c106ef8b5553b6eaeb5eba5d5f61214fa8e2cdb704a6d"
+  },
+  {
+    "file": "extent_130E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130E_80N.tif",
+    "bytes": 17586542,
+    "sha256": "6e0ccad30619c6271d20ef3e6c6774720370cbfed28279543165459c4c4c0ff1"
+  },
+  {
+    "file": "extent_130W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_0N.tif",
+    "bytes": 10951194,
+    "sha256": "0873dd7060b7ff918091e71534dfd332e8bd5b825d4a19dc735ef3d51ee9028e"
+  },
+  {
+    "file": "extent_130W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_10N.tif",
+    "bytes": 10951194,
+    "sha256": "f0468e78a6e06b835c307616b6070212e28ebf85d9b8d3d6c4718230b41e16e0"
+  },
+  {
+    "file": "extent_130W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_10S.tif",
+    "bytes": 10951194,
+    "sha256": "32f29db8c7737c75f19df20ef7fd5547df7e7d43657126b3b74f5c3bcc5cff32"
+  },
+  {
+    "file": "extent_130W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_20N.tif",
+    "bytes": 10951194,
+    "sha256": "77732e48fc11d30eba78faf0f1cf4ffe98bd42306b59bca2b4505510d503d3b1"
+  },
+  {
+    "file": "extent_130W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_20S.tif",
+    "bytes": 10998430,
+    "sha256": "76f003d36b0a358ba82d7a65bd67848f94cade61277f9967dc7d27a8a713cbf0"
+  },
+  {
+    "file": "extent_130W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_30N.tif",
+    "bytes": 10951194,
+    "sha256": "93512c5c5df0c054d2d07249fbf8d3562729cb0ffc34edc39f32669f2da4c269"
+  },
+  {
+    "file": "extent_130W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "1b6b46c7d9ec9aa6683c8d9dc37f63678903c66cfb289174ad012fab2603ccb1"
+  },
+  {
+    "file": "extent_130W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_40N.tif",
+    "bytes": 12214910,
+    "sha256": "b9b23fd88f5a69da18b6beffbfa8969784159def44f66e3f0b9b3465786a5a47"
+  },
+  {
+    "file": "extent_130W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "0be05a9883b6244c870fb4140901c87a9825894ca5880cf63dab0e42951a5ed6"
+  },
+  {
+    "file": "extent_130W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_50N.tif",
+    "bytes": 13299330,
+    "sha256": "c342d8769b24412a432578968d6feeb2d2dcc065d6c2c23d599fd63017fb5d39"
+  },
+  {
+    "file": "extent_130W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_50S.tif",
+    "bytes": 10952848,
+    "sha256": "66047746ec74a7ee1b2303896621bb3a8409321a3e08f47fa943c703e3edaa9a"
+  },
+  {
+    "file": "extent_130W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_60N.tif",
+    "bytes": 19530098,
+    "sha256": "5bdb731de1c1bcafb60e4df5a9b7ceb0493e26ae00cec3add7232d8c8702cd75"
+  },
+  {
+    "file": "extent_130W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_70N.tif",
+    "bytes": 21452484,
+    "sha256": "60190d24d30ddda917abfdae09fcd5f7a478d15110b1edb4408fc76682bc72e6"
+  },
+  {
+    "file": "extent_130W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_130W_80N.tif",
+    "bytes": 15745976,
+    "sha256": "c12022915c096639d00212e4c03fe985515fc8a75a22442180e5e21559514c84"
+  },
+  {
+    "file": "extent_140E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_0N.tif",
+    "bytes": 14554572,
+    "sha256": "c10e3435d2c14db24424a233f5b141abc51140f436fc719feb1b39b3c2664277"
+  },
+  {
+    "file": "extent_140E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_10N.tif",
+    "bytes": 11324800,
+    "sha256": "57b61b678ed197c811324f6319a86650a568b1476014b1996a039df8b6a9c7ed"
+  },
+  {
+    "file": "extent_140E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_10S.tif",
+    "bytes": 13590204,
+    "sha256": "ff91aab48b9f80c0affc8c48f91a38676652f527469b4aca815eae1fd8f846e9"
+  },
+  {
+    "file": "extent_140E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_20N.tif",
+    "bytes": 11106920,
+    "sha256": "2197f369d75bff94b7766b090b82927ea78be36c3d776020d904258c8bd45d30"
+  },
+  {
+    "file": "extent_140E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_20S.tif",
+    "bytes": 17141392,
+    "sha256": "d294cd9a5bda8f8fcebaad837ae9225b71e46b1ac978382cff1bbddf29b49e44"
+  },
+  {
+    "file": "extent_140E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_30N.tif",
+    "bytes": 11022008,
+    "sha256": "a5086fe139f5737ef5f9ce51a6649eebdf36606634bf3df87a58978eed90a367"
+  },
+  {
+    "file": "extent_140E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_30S.tif",
+    "bytes": 15182726,
+    "sha256": "9a62df8bcc8bf2132659f9b5d2d0d5ad3de8e59f05cdfcc5537a59a37c374e65"
+  },
+  {
+    "file": "extent_140E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_40N.tif",
+    "bytes": 11356810,
+    "sha256": "2d90df879da1d35ea3dd33235f54eabb23b0e59628a074ce165819b54e689a15"
+  },
+  {
+    "file": "extent_140E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_40S.tif",
+    "bytes": 11851408,
+    "sha256": "506909a8b0ac5d8ddd8a15fdefc2f5bf01c08a3920711b91abee0d7f3d1023a1"
+  },
+  {
+    "file": "extent_140E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_50N.tif",
+    "bytes": 12243796,
+    "sha256": "7de3c74ee75beaf684a9d905180b7136ea284be388ad8247292897289c1ab7e5"
+  },
+  {
+    "file": "extent_140E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_50S.tif",
+    "bytes": 10940406,
+    "sha256": "1a1e43b5c84a3c7e3dd337100f06f2cbc936e807056893fc09b1f870985a11ff"
+  },
+  {
+    "file": "extent_140E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_60N.tif",
+    "bytes": 12173690,
+    "sha256": "976f36a96db717381c1317be2a4a47961d90405f8bd914cc6b27fd415cee9d14"
+  },
+  {
+    "file": "extent_140E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_70N.tif",
+    "bytes": 16972598,
+    "sha256": "2161db6956f337724e68918c457996b6b0ec033490668a6e37880d6bdf5f08b8"
+  },
+  {
+    "file": "extent_140E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140E_80N.tif",
+    "bytes": 21407478,
+    "sha256": "252f42eff1ca2dd7e8ff01d6c9bc107404e4bac33f38839eb3d91c5a65e3d27c"
+  },
+  {
+    "file": "extent_140W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_0N.tif",
+    "bytes": 11005218,
+    "sha256": "67cb82d49e1f561f8137cc641956cfecaaa47320dec6b3ef7188d9b573ded6fc"
+  },
+  {
+    "file": "extent_140W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_10N.tif",
+    "bytes": 10951194,
+    "sha256": "bd06f94d9c2cfe2151a0587e1fed1717dabdecbd495cfd5916d100328ec567eb"
+  },
+  {
+    "file": "extent_140W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_10S.tif",
+    "bytes": 11050776,
+    "sha256": "aa008c4db3b0403ffbdc3a4076dd293155737e0366e06424e9e51e3d8a125f5e"
+  },
+  {
+    "file": "extent_140W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_20N.tif",
+    "bytes": 10951194,
+    "sha256": "5c3664550e6b504dd52b6436087fb202b9762ebf8172d9b655935fbb8d31f0e9"
+  },
+  {
+    "file": "extent_140W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_20S.tif",
+    "bytes": 11117668,
+    "sha256": "48fccff9961e7d16b1ce367edce7c63ea2ed6fe850b946067b25a1792c688539"
+  },
+  {
+    "file": "extent_140W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_30N.tif",
+    "bytes": 10951194,
+    "sha256": "dcec720361790d19a8e57a9e7866ee59a608c62b3668a75a376a3fbbe7973ac8"
+  },
+  {
+    "file": "extent_140W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "a31d16d490792526ef77b08653b8d29ded73cefd54e5c12cbb5b7b87dca61695"
+  },
+  {
+    "file": "extent_140W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_40N.tif",
+    "bytes": 10951194,
+    "sha256": "46426d9f51caeb5663ad7368697daa7a9004047c2ddb2b89ceacefcd5a01e1ae"
+  },
+  {
+    "file": "extent_140W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "2cd167b2c9ecff6d91f2874d32ee276aef32438187f1c41748a462a253139b9c"
+  },
+  {
+    "file": "extent_140W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_50N.tif",
+    "bytes": 10951194,
+    "sha256": "14c5f4277ffcbf9096b091e35eb89f138c414ca105eae2ef7866b4161353db53"
+  },
+  {
+    "file": "extent_140W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_50S.tif",
+    "bytes": 10951876,
+    "sha256": "18e97a53a258c86301506a2057d342e7eb428b3e4db1be0a744395f365a061c7"
+  },
+  {
+    "file": "extent_140W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_60N.tif",
+    "bytes": 18205490,
+    "sha256": "746045a7a44e9db63f5b8e583b1829abbbdf28d3a6c0c5e9052e88a02e5c5912"
+  },
+  {
+    "file": "extent_140W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_70N.tif",
+    "bytes": 19880176,
+    "sha256": "7e7309d9463b0aadf9bcca1d7ce2dacf7b663769d3eab33175d09a2747596a4a"
+  },
+  {
+    "file": "extent_140W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_140W_80N.tif",
+    "bytes": 11488760,
+    "sha256": "2adfc313ad978c4276d21ae4c6587c3a8fd8b2370e10ee9582759732770ad87c"
+  },
+  {
+    "file": "extent_150E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_0N.tif",
+    "bytes": 12231416,
+    "sha256": "e8b90dc23a2d832465b42b7fba91822f09e29a61483a031b662a6cf36341ec58"
+  },
+  {
+    "file": "extent_150E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_10N.tif",
+    "bytes": 11331728,
+    "sha256": "ddfce8a2e6197219f247cc6971072e07dc4a6e10a6c5bbff6a0ec2f2431dec98"
+  },
+  {
+    "file": "extent_150E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_10S.tif",
+    "bytes": 11416686,
+    "sha256": "e13e1c052e25c6aa5d079839b03157413cdbf2f7bb7ec93b40fbd10cd3771eae"
+  },
+  {
+    "file": "extent_150E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_20N.tif",
+    "bytes": 10951194,
+    "sha256": "a65241a68575f628d3c7e588f042e005cef6ce947022e57245191134e136e081"
+  },
+  {
+    "file": "extent_150E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_20S.tif",
+    "bytes": 12453328,
+    "sha256": "f2cf47d011203cb8da134bc7b7bdbd69e0d5e37ff23266e8653715d5a2d42f80"
+  },
+  {
+    "file": "extent_150E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_30N.tif",
+    "bytes": 10951194,
+    "sha256": "8d03787ffa8355a0f9a726ce1998aac66417e6959900ef70e948ccf9939eb13c"
+  },
+  {
+    "file": "extent_150E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_30S.tif",
+    "bytes": 11544364,
+    "sha256": "e16198105640d2cd8a7c87116d0f9568fab4725986bc978b10aa62f7c444c727"
+  },
+  {
+    "file": "extent_150E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_40N.tif",
+    "bytes": 10951194,
+    "sha256": "09812bfd5f109c23846d6f77a143e9142cc4cf2047a5483b095e79fcd3c6db10"
+  },
+  {
+    "file": "extent_150E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "bf503a04920a1b0a5670557ff882fcf8c470fd6615f379c9acf461d552f20156"
+  },
+  {
+    "file": "extent_150E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_50N.tif",
+    "bytes": 11134890,
+    "sha256": "413a51ee6906717e57228fa2424c8e7a3f4b8790bacd83fe3fc2b1d59fb2ef42"
+  },
+  {
+    "file": "extent_150E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_50S.tif",
+    "bytes": 11288794,
+    "sha256": "e937ddd3c3484854f10fbb8d1c8306e88781c4047e698e9566c96b08f3929a1b"
+  },
+  {
+    "file": "extent_150E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_60N.tif",
+    "bytes": 12230014,
+    "sha256": "d1947787d0a359c144a1dcb79b24b2ade163aa38e86089300cee3d0589f6a344"
+  },
+  {
+    "file": "extent_150E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_70N.tif",
+    "bytes": 18696946,
+    "sha256": "004429a5abd84e90df40044e8daa150d61c2e85769a8b66a1bc15285d3918313"
+  },
+  {
+    "file": "extent_150E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150E_80N.tif",
+    "bytes": 14167032,
+    "sha256": "d76aadaa0e17c61ec12a0701063f9529b952126295fb302eda10c8cb5575792b"
+  },
+  {
+    "file": "extent_150W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_0N.tif",
+    "bytes": 11001166,
+    "sha256": "1d193792296b1e088d510f1369b96002a3485b8f7fb24bbcc7d953f35f5334bb"
+  },
+  {
+    "file": "extent_150W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_10N.tif",
+    "bytes": 10951194,
+    "sha256": "56349d04a987c6e39ac0629984e7c66a7add7c165854cbaa8bcbfd16cafa0a78"
+  },
+  {
+    "file": "extent_150W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_10S.tif",
+    "bytes": 11624886,
+    "sha256": "31c41e3eb20c8d5bbc98d7cb72f5793eee2d407334466ea846ffcc51e1241f46"
+  },
+  {
+    "file": "extent_150W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_20N.tif",
+    "bytes": 10951194,
+    "sha256": "01cfb3f2398e6ac3e256e6ba91dddce175e6fed93dd975a5c37e5d582940e67e"
+  },
+  {
+    "file": "extent_150W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_20S.tif",
+    "bytes": 11275750,
+    "sha256": "e054c9096de34cea9a96761404f2be2a991ad585fc1f58c177937f4f72673f51"
+  },
+  {
+    "file": "extent_150W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_30N.tif",
+    "bytes": 10951194,
+    "sha256": "7600aa88accf395c4e68981a6483d0a95179cba07da6c2b1f9c615046aacda2d"
+  },
+  {
+    "file": "extent_150W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "6f5c4f1b6f5e13a8e3e272c8eac9b007abe4ebe3305a01bd554eed1e589aa81f"
+  },
+  {
+    "file": "extent_150W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_40N.tif",
+    "bytes": 10951194,
+    "sha256": "bb86271eed3ad4497d21f151b84e286850b8de5f0336ee79d9561a2bf2ac28d8"
+  },
+  {
+    "file": "extent_150W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "8098e351e1a3fd91c49964891f0a996221992eee8f587a541e730ed525cf64fb"
+  },
+  {
+    "file": "extent_150W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_50N.tif",
+    "bytes": 10951194,
+    "sha256": "c9d102a614a48de4790c3e33af074e79917590e0f228dbb1877fac26b22b9503"
+  },
+  {
+    "file": "extent_150W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_50S.tif",
+    "bytes": 10951400,
+    "sha256": "e39b3b4b661904c4cf6cd8bc99f8e57392108157ab779de465838735b41057a4"
+  },
+  {
+    "file": "extent_150W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_60N.tif",
+    "bytes": 11262726,
+    "sha256": "54cbfb1aadaea8b1f533a68f7360a2a681596031d213da940e2e949a85d733e9"
+  },
+  {
+    "file": "extent_150W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_70N.tif",
+    "bytes": 22602928,
+    "sha256": "147861da942ebeb79768295f66217522981d3fea562e5f32dfaef625edcbbfc0"
+  },
+  {
+    "file": "extent_150W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_150W_80N.tif",
+    "bytes": 11663598,
+    "sha256": "5585c29fa202b69e177b8fd51ca2a57bfa0b1aacc4397a3d612b04c77d883880"
+  },
+  {
+    "file": "extent_160E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_0N.tif",
+    "bytes": 11153690,
+    "sha256": "6f6a770eb30d340a7cce4695936ad2e5d42449990a6fe668b3431dbdaebe859f"
+  },
+  {
+    "file": "extent_160E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_10N.tif",
+    "bytes": 11220808,
+    "sha256": "45baef8d560a2dbb47176b13cdc3d1209048ee67c547fecd1575da9e9d11a8c5"
+  },
+  {
+    "file": "extent_160E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_10S.tif",
+    "bytes": 11700874,
+    "sha256": "0f351e942870d1d97333177e04b79d6d4c65d2ab619599a31971f3a20882c42b"
+  },
+  {
+    "file": "extent_160E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_20N.tif",
+    "bytes": 11527452,
+    "sha256": "f1dc430b34e1423b84bcdc8807c2c619fb82ff8f41c59f0d2b934c8583f20326"
+  },
+  {
+    "file": "extent_160E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_20S.tif",
+    "bytes": 11501602,
+    "sha256": "a11b62491e06af87068e639a158f42272c3cb1140067451156e874151f492f7d"
+  },
+  {
+    "file": "extent_160E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_30N.tif",
+    "bytes": 10951194,
+    "sha256": "978d5bc6895ad6f9f4d8459ebb3e05b6c675661bb0b36078fbce03de5fbe4af4"
+  },
+  {
+    "file": "extent_160E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_30S.tif",
+    "bytes": 10951194,
+    "sha256": "db1de7be2f3e7f464a49b41a71432b778937fc406ebab3e97baa238a2da469d4"
+  },
+  {
+    "file": "extent_160E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_40N.tif",
+    "bytes": 10951194,
+    "sha256": "400b111501d9a8fc2ae3b14e4d41bb4319e25ccc4871e35b6401b3712a41a887"
+  },
+  {
+    "file": "extent_160E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_40S.tif",
+    "bytes": 11745824,
+    "sha256": "dcf36aceab1eadd60370f5e2e519ef204ceab53b266673517c377429ef004a01"
+  },
+  {
+    "file": "extent_160E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_50N.tif",
+    "bytes": 10951194,
+    "sha256": "ca81fc5da5ffb85bb713d3a1f41e1b986cee56c88a46bd113b26fc3eb5a1bce7"
+  },
+  {
+    "file": "extent_160E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_50S.tif",
+    "bytes": 11545740,
+    "sha256": "97deb08e4c4e292b797e2da98cf9a95f0e2d7ee00af0f439e58cf663feb411f8"
+  },
+  {
+    "file": "extent_160E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_60N.tif",
+    "bytes": 12430058,
+    "sha256": "977399d83e97e87c0bc6fd36376d4d5ec03bf8289c8f77ac7fec0eb2565a5f84"
+  },
+  {
+    "file": "extent_160E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_70N.tif",
+    "bytes": 16175516,
+    "sha256": "5320aec0ad6209892f764a1ed5e3572a882633262e6c000b0f4482956317150d"
+  },
+  {
+    "file": "extent_160E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160E_80N.tif",
+    "bytes": 11099164,
+    "sha256": "a182b6122ab925adc41bb912fc21b321b2fdab9e4802e028c89db26196a35303"
+  },
+  {
+    "file": "extent_160W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_0N.tif",
+    "bytes": 11163816,
+    "sha256": "c03d0b49f9286be10af3cc422b5f84fb254337b2b714a9c907b0b644357ec9d6"
+  },
+  {
+    "file": "extent_160W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_10N.tif",
+    "bytes": 11021934,
+    "sha256": "85ab5c58419f5f13f8e44bd6a4ab28c22b8d65af654116553acadc98cce19213"
+  },
+  {
+    "file": "extent_160W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_10S.tif",
+    "bytes": 11142272,
+    "sha256": "fb4bbef27aa4baf6ee1d35456d50bd57064cd53f9bafd7a6e23663144de64ee1"
+  },
+  {
+    "file": "extent_160W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_20N.tif",
+    "bytes": 11015224,
+    "sha256": "e998091125208a2e11703ee391b60f80144f5ad366a8ad47073524b52d4a79ce"
+  },
+  {
+    "file": "extent_160W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_20S.tif",
+    "bytes": 11093744,
+    "sha256": "625b662e492ba40a19868ca3db81bf66bc14c096f8dc649387fb5d1b00a346b7"
+  },
+  {
+    "file": "extent_160W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_30N.tif",
+    "bytes": 11114574,
+    "sha256": "995e10419e7a4b3d8112734e79cf50221b26e1e6c8d58caac1e95a37c33d9ae4"
+  },
+  {
+    "file": "extent_160W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "a7a246a08e1a18a8c49e321cc6929df0b3b6ca03fa008c887e57b7606317297e"
+  },
+  {
+    "file": "extent_160W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_40N.tif",
+    "bytes": 10951194,
+    "sha256": "a9f8563bd6d34823538c95f4900b8cb37d4936fa2f00e63c1d5e79a5f17007c2"
+  },
+  {
+    "file": "extent_160W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "5ded0de9b1b92e2f2f40ed4663ae8e2dbb4040eff2d973de648fd69d1b7793b3"
+  },
+  {
+    "file": "extent_160W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_50N.tif",
+    "bytes": 10951194,
+    "sha256": "35955ac4e5d8b5aa8919f901522f136d508e9638e465c6cdf5fd194a0506aa7d"
+  },
+  {
+    "file": "extent_160W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_50S.tif",
+    "bytes": 10952492,
+    "sha256": "7b8b9b4d1d82e7b2addde49ca2f10e675f413ce420a10df29f980e39c264b51d"
+  },
+  {
+    "file": "extent_160W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_60N.tif",
+    "bytes": 14505880,
+    "sha256": "d344f3eda6d2658d14d90ef24f63b2a28f1cb97da4f7f46ef3c7cb31ece1da34"
+  },
+  {
+    "file": "extent_160W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_70N.tif",
+    "bytes": 19599346,
+    "sha256": "c070dcd87cdc35ed175bad8e6dab59e15cca56e747d9cf8c42021d1bda77c687"
+  },
+  {
+    "file": "extent_160W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_160W_80N.tif",
+    "bytes": 14523918,
+    "sha256": "9693472035609732827ee4530ef1ef8d342b3261cc9bcbe06c56a5dbe0b29b31"
+  },
+  {
+    "file": "extent_170E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_0N.tif",
+    "bytes": 11390688,
+    "sha256": "86c352b5fb937ed40042675ca3584b9ca738130e67e40c83ce930ab2baabda6a"
+  },
+  {
+    "file": "extent_170E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_10N.tif",
+    "bytes": 11183278,
+    "sha256": "7f055b459bdf2473d41a842c6734d969cefe9ffc5261a33898725e3bf346d902"
+  },
+  {
+    "file": "extent_170E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_10S.tif",
+    "bytes": 11332108,
+    "sha256": "f7a0fa1fde239b60599a538409331ad2981dc0afefeac72b2ce4e1ec42721653"
+  },
+  {
+    "file": "extent_170E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_20N.tif",
+    "bytes": 10976628,
+    "sha256": "3592dffa3832a89d9f58303a80f22b84322d3ac58eb6140f459f329235b03643"
+  },
+  {
+    "file": "extent_170E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_20S.tif",
+    "bytes": 10955390,
+    "sha256": "4213dce0682dec645e9a638b4e24ef556fa27161a6047ad01b6d908a6f38b17b"
+  },
+  {
+    "file": "extent_170E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_30N.tif",
+    "bytes": 10949658,
+    "sha256": "46e80d6fd6fc6ba3e2378d020936d6bda7122d7448a624ff25b3a51eede9a3c5"
+  },
+  {
+    "file": "extent_170E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_30S.tif",
+    "bytes": 11797996,
+    "sha256": "75422075bb3e0abe15921ac1e87beee5fbd744593787fc041e04bfcfcacedaa7"
+  },
+  {
+    "file": "extent_170E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_40N.tif",
+    "bytes": 10949778,
+    "sha256": "834c3a5187f6901a6cb391bf9cff2ad14f12977af36c5cc982173dcf2e654507"
+  },
+  {
+    "file": "extent_170E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_40S.tif",
+    "bytes": 12294750,
+    "sha256": "54dbe28558ae0519759a9425d7784c344e807c4a32ecd511fbdf174b23d3d950"
+  },
+  {
+    "file": "extent_170E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_50N.tif",
+    "bytes": 10949788,
+    "sha256": "2b56bd3784576080f201f7993dd2ca9d1f6459871f560caca3c31cce8a3f69c1"
+  },
+  {
+    "file": "extent_170E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_50S.tif",
+    "bytes": 10951974,
+    "sha256": "50c82f34a994ea8f46d1b37216a3315f2e8e01b8259f121bcb81cf446dd64e12"
+  },
+  {
+    "file": "extent_170E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_60N.tif",
+    "bytes": 11178732,
+    "sha256": "98329b71ba15fe91db5c5b5b48d6069c62fac462a8060b96386bf650cdf04c65"
+  },
+  {
+    "file": "extent_170E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_70N.tif",
+    "bytes": 17961450,
+    "sha256": "abf90db93b834771a200290968a04831c173454ad0a2dc91ff3d03337b40693b"
+  },
+  {
+    "file": "extent_170E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170E_80N.tif",
+    "bytes": 11126284,
+    "sha256": "65d505feab08b24cac189f4bc9ef0ef9ee273dd35857ad8e4806d46a2fbbc155"
+  },
+  {
+    "file": "extent_170W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_0N.tif",
+    "bytes": 10958210,
+    "sha256": "19493111eca2bac52c97e91d65e5630496e47715c72a612f0e41075220401460"
+  },
+  {
+    "file": "extent_170W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_10N.tif",
+    "bytes": 11032850,
+    "sha256": "18fcd68d55d5189cc9fd35e5043c71fba6c354f041c3fddbee7c152c6d04bb95"
+  },
+  {
+    "file": "extent_170W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_10S.tif",
+    "bytes": 11459924,
+    "sha256": "f78f0d0e6bba22bd0437d57260f149a25ef088ff71f5e06028de47ca5bcf56a3"
+  },
+  {
+    "file": "extent_170W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_20N.tif",
+    "bytes": 11033206,
+    "sha256": "d2eee087cb26a081836a062927293b3e2d4c2c78602c8edc301a6a3b9e032b27"
+  },
+  {
+    "file": "extent_170W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_20S.tif",
+    "bytes": 10953718,
+    "sha256": "18a6a0f8e9c1d3962a61bced8cec8dc28a15099ea93ee5cf74f16f797e332ce1"
+  },
+  {
+    "file": "extent_170W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_30N.tif",
+    "bytes": 11006198,
+    "sha256": "7994c9ac25b6e0da50f37a5e18b92c2bd86e7ce62935ef715e50067f360605b9"
+  },
+  {
+    "file": "extent_170W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "3d9ac43ffb2b2f556b6c53415fe1db596ffb2a651ce283c8b01a4b36e5b0c26d"
+  },
+  {
+    "file": "extent_170W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_40N.tif",
+    "bytes": 10951194,
+    "sha256": "48ebdc0f10157b05e700002d52109c2c2bcca290e80bfea302407461b28ea5db"
+  },
+  {
+    "file": "extent_170W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "c3734adef90fbc0a10dd7168f29398fff3803fa0d890013e2895400ed60ff688"
+  },
+  {
+    "file": "extent_170W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_50N.tif",
+    "bytes": 10951194,
+    "sha256": "f9a5ce8d555d49d06c94be7f7ff7b0bfd06d2922ba55740d9770c3e8f59dc193"
+  },
+  {
+    "file": "extent_170W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_50S.tif",
+    "bytes": 10953692,
+    "sha256": "087e8bc92179dd8405900490a780abd867b6d0c4c725e71eb56fa2d88fa8c037"
+  },
+  {
+    "file": "extent_170W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_60N.tif",
+    "bytes": 12846424,
+    "sha256": "629edda2aa1916b228d7684fb9fcc72862f63a38ca9173c6f12d4b92cab08ff3"
+  },
+  {
+    "file": "extent_170W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_70N.tif",
+    "bytes": 19323962,
+    "sha256": "03a58216325a4a2cabb7035617a4a010d13feca810cc3679e28a6b6a6aa80560"
+  },
+  {
+    "file": "extent_170W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_170W_80N.tif",
+    "bytes": 11143758,
+    "sha256": "75300a1bdace314c2de7954cb70ffcb85a542a347b3e028b0d44b9192df7772f"
+  },
+  {
+    "file": "extent_180W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_0N.tif",
+    "bytes": 11201184,
+    "sha256": "638bfdae9fcc0f0ffc9579feaa754898084bf199a547994c89588ff81686326f"
+  },
+  {
+    "file": "extent_180W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_10N.tif",
+    "bytes": 11127992,
+    "sha256": "70f27a438d2363f2136cca90c78ae2dac4e9fc098964f3f8991d732555d09c72"
+  },
+  {
+    "file": "extent_180W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_10S.tif",
+    "bytes": 11730084,
+    "sha256": "13d8f6c63a605906cc3009d0b4f4661bd2fba543195702575aba28fe5f684a16"
+  },
+  {
+    "file": "extent_180W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_20N.tif",
+    "bytes": 11025102,
+    "sha256": "df6c3adacc5816cd81ded97e1b38f88d914b7f99c08ebec8c09b36269165a576"
+  },
+  {
+    "file": "extent_180W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_20S.tif",
+    "bytes": 11150124,
+    "sha256": "00a69d00123f7dc32216ccdcc78d0b3996d32d4ef8105997125fee437bce4d5e"
+  },
+  {
+    "file": "extent_180W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_30N.tif",
+    "bytes": 11178984,
+    "sha256": "6d8bffbbc2a6148b2539b9f063c9d4e20f6557bd4230e0e33d03682e6e5b6711"
+  },
+  {
+    "file": "extent_180W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_30S.tif",
+    "bytes": 11133516,
+    "sha256": "41eaff6accc0f01a988f2a1caab1c6e88445383cfef4649133e7bf66f53d9b0f"
+  },
+  {
+    "file": "extent_180W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_40N.tif",
+    "bytes": 11025570,
+    "sha256": "23defec03c698832a0c7628b1e56ea40056078399b6b71b66be419eece13aa0e"
+  },
+  {
+    "file": "extent_180W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_40S.tif",
+    "bytes": 11090664,
+    "sha256": "62590a5cd63b05c0d0a3d565a5568b127902ed89f062a5b1c2dca9161cd92581"
+  },
+  {
+    "file": "extent_180W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_50N.tif",
+    "bytes": 11025822,
+    "sha256": "a278822a3bf50c7c3e197d79c235d1a183c682afd6e133bf38f4bc92e43bae03"
+  },
+  {
+    "file": "extent_180W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_50S.tif",
+    "bytes": 11016198,
+    "sha256": "cb8665292395c788a317d88df091f2133adc5707bab7c9e122b3e6dc60f5a11d"
+  },
+  {
+    "file": "extent_180W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_60N.tif",
+    "bytes": 11594328,
+    "sha256": "4a56a8f0b7a4b6a1209e314691b58552b7e7194ee19b1a00f8346fe48fae9264"
+  },
+  {
+    "file": "extent_180W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_70N.tif",
+    "bytes": 14214460,
+    "sha256": "926d15cdc4d96f746a54c31506a681fb51bdda6499c2b174ee8d7d7d8fa08be1"
+  },
+  {
+    "file": "extent_180W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_180W_80N.tif",
+    "bytes": 11286302,
+    "sha256": "4c2584dff41636b6743533e47cda36b6a646889b418d59f60085546db81094e8"
+  },
+  {
+    "file": "extent_20E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_0N.tif",
+    "bytes": 13236146,
+    "sha256": "13a965f307289a5beca5cb72b2570b417c68349e660c9d8eb0886271fcc3e5aa"
+  },
+  {
+    "file": "extent_20E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_10N.tif",
+    "bytes": 12449648,
+    "sha256": "ed35d7d2d81c5f7676be124028b5a69af66214feba4d69a93ba39d50bc8aca6e"
+  },
+  {
+    "file": "extent_20E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_10S.tif",
+    "bytes": 15126738,
+    "sha256": "952067528279e2a6e2a1cb116a9514dc77a1e6cf9d89aceb7ee80a42a2997843"
+  },
+  {
+    "file": "extent_20E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_20N.tif",
+    "bytes": 11053476,
+    "sha256": "e3765929bb848273549fbf0e62e55806c71b7cb54e0db51630377320ca32c039"
+  },
+  {
+    "file": "extent_20E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_20S.tif",
+    "bytes": 12526788,
+    "sha256": "a4684c2d60f1163dd5b0b6709a7643c73c0bc5ab26311415bab60f48fdbfccdb"
+  },
+  {
+    "file": "extent_20E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_30N.tif",
+    "bytes": 10893188,
+    "sha256": "56da50b415b0d302c9e8cb42f1423d74fff1d9cd0abd239773a125826dd28fbb"
+  },
+  {
+    "file": "extent_20E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_30S.tif",
+    "bytes": 11926650,
+    "sha256": "72869538d75f9d24928420090c8cc5b6fff857db9662eaf485f5773436ca1758"
+  },
+  {
+    "file": "extent_20E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_40N.tif",
+    "bytes": 12699534,
+    "sha256": "c0c4f867c93ca8d5c49ebc4fc1d4e867a025c1d2c5e3b94eaa04a20d0df672f2"
+  },
+  {
+    "file": "extent_20E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "5cbc3b81a5960b9afce8c340d91c374370475e9b3fe4ae8e20b2f1e15a7533aa"
+  },
+  {
+    "file": "extent_20E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_50N.tif",
+    "bytes": 14722400,
+    "sha256": "10a87e1cdc3b6a5f1b8b230735bb3a4c21ae267bf851cf441e986aa8c047a1c7"
+  },
+  {
+    "file": "extent_20E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_50S.tif",
+    "bytes": 10952812,
+    "sha256": "e8d5ca35f1bef27ba2b5169bc929a46b6d066a1b1310d8269ab7935a22985143"
+  },
+  {
+    "file": "extent_20E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_60N.tif",
+    "bytes": 14671192,
+    "sha256": "59b694246c5f9986296ecf59704b5f9035468ef2dd0862ebbfcce0b415ce8af7"
+  },
+  {
+    "file": "extent_20E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_70N.tif",
+    "bytes": 20901774,
+    "sha256": "7095413692104a89819a5342c35f646a40c939da9a46009ba290d8700a8c0746"
+  },
+  {
+    "file": "extent_20E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20E_80N.tif",
+    "bytes": 11916324,
+    "sha256": "1578039178d769412708001cfe8609cb9335cf94e13824f5af83449ef4ff6017"
+  },
+  {
+    "file": "extent_20W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_0N.tif",
+    "bytes": 10951194,
+    "sha256": "23c2eea10881211b5b027f3c50ba5399b5d6f7e75ba97f47260585304675e2d3"
+  },
+  {
+    "file": "extent_20W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_10N.tif",
+    "bytes": 11550578,
+    "sha256": "4ae5360d7379410a5aa58a4e54bb153a9aca13d48e43f100ef3db75a02879ce4"
+  },
+  {
+    "file": "extent_20W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_10S.tif",
+    "bytes": 10951194,
+    "sha256": "f35f2e458a851902029a99e2a44db2aa75d07063c08aa7e1ad99da9c1c7f09f4"
+  },
+  {
+    "file": "extent_20W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_20N.tif",
+    "bytes": 13387620,
+    "sha256": "c00932ed83f126f6e4b52b39b685f32ca8fd14e8d3e08750450097f51e80cc34"
+  },
+  {
+    "file": "extent_20W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_20S.tif",
+    "bytes": 10951194,
+    "sha256": "51dbd80db6468ee7e6b9637483d5aea7e11eaa074aebc7f56e64a926678c71d4"
+  },
+  {
+    "file": "extent_20W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_30N.tif",
+    "bytes": 11517966,
+    "sha256": "dfc1271299848bdc4906d36b37a4e2ea36822654ec9fd969ec6958b2064023f5"
+  },
+  {
+    "file": "extent_20W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_30S.tif",
+    "bytes": 11014744,
+    "sha256": "32c70ebbf92946fa7a4dce33e5976c8b0508720db84a9dab904669d1cf5b1fe4"
+  },
+  {
+    "file": "extent_20W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_40N.tif",
+    "bytes": 11010320,
+    "sha256": "ab4a728a94b3998e2d98725765868c198ec3ae63dc68ae9130fccdb8b76e7a26"
+  },
+  {
+    "file": "extent_20W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_40S.tif",
+    "bytes": 10965696,
+    "sha256": "eafefe3284e5e7b83552038eeb9854d938eb7a0d61988caf41fdb9d299fb3da2"
+  },
+  {
+    "file": "extent_20W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_50N.tif",
+    "bytes": 10951194,
+    "sha256": "a05d9dc2eb0b57f433e599a97cdb32f0d6da22d1174787e8cac0fdd043101f8d"
+  },
+  {
+    "file": "extent_20W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_50S.tif",
+    "bytes": 10949772,
+    "sha256": "c74876e5cfbbeb3d60cb6f2003a762f8c8649ad6c1a0a26f32b77d1c50fa9fff"
+  },
+  {
+    "file": "extent_20W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_60N.tif",
+    "bytes": 11045208,
+    "sha256": "e027f72524ac91fae0ba12e69d31973412d18beca5e8ffea58455d5689cab924"
+  },
+  {
+    "file": "extent_20W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_70N.tif",
+    "bytes": 13737042,
+    "sha256": "9d2c18c4975a9227590ae57de18546d8ebdb37a2b8ffa67f03d43895f37af555"
+  },
+  {
+    "file": "extent_20W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_20W_80N.tif",
+    "bytes": 15723548,
+    "sha256": "ca5845818447dae9b73eea55c8825c4440d9f8b4eeff1b782d7f9cda4a295958"
+  },
+  {
+    "file": "extent_30E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_0N.tif",
+    "bytes": 13395666,
+    "sha256": "8ec77260a02bf62d4f02e34efcabb80aba2b94b92521cbdd3b4fc8a0e73a9e63"
+  },
+  {
+    "file": "extent_30E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_10N.tif",
+    "bytes": 13122602,
+    "sha256": "3343033517dd9c358bedad9592e718b348f38d10cc9a2335ce6de691050174ae"
+  },
+  {
+    "file": "extent_30E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_10S.tif",
+    "bytes": 13718186,
+    "sha256": "bd7e131d93a74a46a20c57bec5368c9cece0955b16caa32ec4bab5658d715670"
+  },
+  {
+    "file": "extent_30E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_20N.tif",
+    "bytes": 12666330,
+    "sha256": "5e75a02c59d0948744ba9d2e2fb2076c89ab028a931d3f727fe2255309d850e0"
+  },
+  {
+    "file": "extent_30E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_20S.tif",
+    "bytes": 12623514,
+    "sha256": "8ae3672701447af3c6bc897bd8cccf83c25a694597b8e142ade868e6715154c6"
+  },
+  {
+    "file": "extent_30E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_30N.tif",
+    "bytes": 12144506,
+    "sha256": "3400f8a83cbe9f241c80de508ee7fc8619d89edf011b7cb93682a5bb91bbdcdb"
+  },
+  {
+    "file": "extent_30E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_30S.tif",
+    "bytes": 11010930,
+    "sha256": "4d65c5edd93e8ff0ce13a8203d57c5cc6c275a27f331d671e87c47a1ffdab3c1"
+  },
+  {
+    "file": "extent_30E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_40N.tif",
+    "bytes": 13346016,
+    "sha256": "1b55e6fd66cae35c8e2d1b5049def63aa6b6c65095b4299ee4bca2b9a14637a9"
+  },
+  {
+    "file": "extent_30E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "e207f3b5f5454f6e35f6f1641e84ad65144beb6ac5a86c224db6d2ac58dcf3e7"
+  },
+  {
+    "file": "extent_30E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_50N.tif",
+    "bytes": 14277126,
+    "sha256": "e1171ee3de106f41dc7c4529960d762da888a0484f6c0a9b13b51dc9d9a66c29"
+  },
+  {
+    "file": "extent_30E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_50S.tif",
+    "bytes": 10952110,
+    "sha256": "db6ef8cf7df551d2126ae50670cc3ebbe61a017173874ef98219a42531ebf693"
+  },
+  {
+    "file": "extent_30E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_60N.tif",
+    "bytes": 15238380,
+    "sha256": "8b01ad513366965ef29d8c75f77a9df9147a339ace1003adda3ba2a40f8e6ed7"
+  },
+  {
+    "file": "extent_30E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_70N.tif",
+    "bytes": 18722996,
+    "sha256": "438e1260b1489fd36c47f5f0ed66b32aea13a9a12ff55c79e0dfd87cbddde3be"
+  },
+  {
+    "file": "extent_30E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30E_80N.tif",
+    "bytes": 11026110,
+    "sha256": "338fcd19a67c009b59829f5cda8ca20b80d9875782ec71409974a77fcc446038"
+  },
+  {
+    "file": "extent_30W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_0N.tif",
+    "bytes": 10951194,
+    "sha256": "5f0a59afe97cb32cf26d5ce0320e443c96b7fe10b2c1ed6396ec47e221b16e2b"
+  },
+  {
+    "file": "extent_30W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_10N.tif",
+    "bytes": 10951194,
+    "sha256": "c7fcd4f85d7d876b71c0992af8411da64075d9411be6bb884f65353e68eb7f76"
+  },
+  {
+    "file": "extent_30W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_10S.tif",
+    "bytes": 10951194,
+    "sha256": "e0b698bf58c2b5836535fcee6e619bfa2f6ec0fb6be24ab58980d09e9acc6645"
+  },
+  {
+    "file": "extent_30W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_20N.tif",
+    "bytes": 11173146,
+    "sha256": "ca2dfc34ac3467ad517b6f5d0abb28385cabf1c33a7facb681258d0f039ea879"
+  },
+  {
+    "file": "extent_30W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_20S.tif",
+    "bytes": 10951194,
+    "sha256": "78141b4a5aef57fe796c3e435ff9d09fd1ea1af3ba2c78d02d3a5816f08fbca0"
+  },
+  {
+    "file": "extent_30W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_30N.tif",
+    "bytes": 10951194,
+    "sha256": "7f076486dc74ab87f3d6af70bd663ca1532b460bd58b07db5cb9d4cb38cbbc79"
+  },
+  {
+    "file": "extent_30W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "126f095ba834212b0f5bf93df9b6ced36c86b6d951b225d572bfa547b920dabc"
+  },
+  {
+    "file": "extent_30W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_40N.tif",
+    "bytes": 11069684,
+    "sha256": "12bfced6ea1805082ac66546a8f344c5723c913732e0ccd6b60a7c264633110e"
+  },
+  {
+    "file": "extent_30W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "ee04cc3bb2805c5477dd2a1defcf925b18f66db091c5bebf55bef356de5af6e8"
+  },
+  {
+    "file": "extent_30W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_50N.tif",
+    "bytes": 10951194,
+    "sha256": "83f596c3e0576854638109b6dfa76ad924ec2c9c18bf7c808e8e7f5e94da2355"
+  },
+  {
+    "file": "extent_30W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_50S.tif",
+    "bytes": 10953330,
+    "sha256": "2dcf6764a71ee4a915a4af4f67ab0df5d171f4722030da1b42631eea8ad15356"
+  },
+  {
+    "file": "extent_30W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_60N.tif",
+    "bytes": 10951194,
+    "sha256": "8701a358832238b76ed64c729eaddf957708625dfda86844b38dd3f198359a26"
+  },
+  {
+    "file": "extent_30W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_70N.tif",
+    "bytes": 12938098,
+    "sha256": "3831bd26e7a022b113902c5f25fe5e5bd3c39cc6f347937eee4f8c11daeab05a"
+  },
+  {
+    "file": "extent_30W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_30W_80N.tif",
+    "bytes": 15321390,
+    "sha256": "e95576f3555a249b79419bcd5d59b79a873a43e5dd3eb6eea23ce65431db85cb"
+  },
+  {
+    "file": "extent_40E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_0N.tif",
+    "bytes": 11399616,
+    "sha256": "abb5307484c15f6174ca51088a1db1ce007667d006b4d18ebc0b52c054665272"
+  },
+  {
+    "file": "extent_40E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_10N.tif",
+    "bytes": 11728108,
+    "sha256": "c9bddfb3eb3cb3e17ae9d15f2c84e0ca2ef12dbde05653dd9146c4e5ff5acb23"
+  },
+  {
+    "file": "extent_40E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_10S.tif",
+    "bytes": 14192448,
+    "sha256": "d21cc02cf15dc74a54caa6f9aaf10524272d518bca6c36e170fb141c31f61385"
+  },
+  {
+    "file": "extent_40E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_20N.tif",
+    "bytes": 12065936,
+    "sha256": "f2277a6602349add85a99c8e28c017148886903185c897430b388663d05459e9"
+  },
+  {
+    "file": "extent_40E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_20S.tif",
+    "bytes": 12068378,
+    "sha256": "19961bee5efebf5863d9cbb79bbc83dadd668cff5f05a06c3518843232d17deb"
+  },
+  {
+    "file": "extent_40E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_30N.tif",
+    "bytes": 11451188,
+    "sha256": "7e3391e22a0a4d82cdf960f9a846aea8f78766e886518e6212c3f5137e64557b"
+  },
+  {
+    "file": "extent_40E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_30S.tif",
+    "bytes": 10951194,
+    "sha256": "84d8fee99b1d704d2cb12eda364e1ae47138018148ebac12568d471bd40b651b"
+  },
+  {
+    "file": "extent_40E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_40N.tif",
+    "bytes": 15927624,
+    "sha256": "f2a81ae3ab05aaf701edb244498fcca5b7b7e120a7f8268e5a92932a19b670dd"
+  },
+  {
+    "file": "extent_40E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "5f27998024d75c4ad10bb277f452e0cf2fdbfb3127d1b911cd48dbc18bf4cd2c"
+  },
+  {
+    "file": "extent_40E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_50N.tif",
+    "bytes": 17075022,
+    "sha256": "4c4dcecc1c5060f37227d2caaa7541a81200e4fdd814af5272ef3ba6f65f8d0d"
+  },
+  {
+    "file": "extent_40E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_50S.tif",
+    "bytes": 10947660,
+    "sha256": "da6f417f3d28239605e30af06a9b4355dc9108538fd52fb2dc311f7b72808ea9"
+  },
+  {
+    "file": "extent_40E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_60N.tif",
+    "bytes": 15932410,
+    "sha256": "80b1e01c368d3bec02ba7e446137485eb721a9fc2a5d4d80921c6f99071eb13b"
+  },
+  {
+    "file": "extent_40E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_70N.tif",
+    "bytes": 14752516,
+    "sha256": "ebc223bf9e1a23e793b090fce780ede0750f5d6c1ae486374db4b07c42ac007a"
+  },
+  {
+    "file": "extent_40E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40E_80N.tif",
+    "bytes": 11065972,
+    "sha256": "b22e8df96ccc6163faf7f9084822f7c259c73477eb738c4fbf0a7388b87bc493"
+  },
+  {
+    "file": "extent_40W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_0N.tif",
+    "bytes": 13576398,
+    "sha256": "bc2894abd42e8e08bf34c088bfce0c51efa8841a26cb4239a236aabe30064581"
+  },
+  {
+    "file": "extent_40W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_10N.tif",
+    "bytes": 10951194,
+    "sha256": "4c68797d8be4a99ca89f9e515fa2c751725135568bcc3aeac35a2a33859a91a4"
+  },
+  {
+    "file": "extent_40W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_10S.tif",
+    "bytes": 12024016,
+    "sha256": "eef4ba63a851664576eb13b1fef5e27b08200bcc06ce990a36c582b5c19fd089"
+  },
+  {
+    "file": "extent_40W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_20N.tif",
+    "bytes": 10951194,
+    "sha256": "fdc945ce2a6c791740cae62fec97436dd37b9b1af4a4835ebc074a0d666345e4"
+  },
+  {
+    "file": "extent_40W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_20S.tif",
+    "bytes": 10953950,
+    "sha256": "e5ba8b7ea5f4c9616e9bd7a0dabde1183ada08b9931099431302b5bd07151402"
+  },
+  {
+    "file": "extent_40W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_30N.tif",
+    "bytes": 10951194,
+    "sha256": "5c823a09cd6c47461eeb78be36b56d5a4abb87d6e71d7a864d7b023b9710938f"
+  },
+  {
+    "file": "extent_40W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_30S.tif",
+    "bytes": 10951194,
+    "sha256": "089f35302713f5d70d18ddbfa89080a574c9f55f4300b024abe8488066dca054"
+  },
+  {
+    "file": "extent_40W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_40N.tif",
+    "bytes": 10975736,
+    "sha256": "2523801c8158be20645d631b70256200a9c2c4a82f0b86e8432a2d26373bdb09"
+  },
+  {
+    "file": "extent_40W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "0dfa05eb1d02f0168fd3a4c578de58c4986eb8febd26687481aaf696b1440041"
+  },
+  {
+    "file": "extent_40W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_50N.tif",
+    "bytes": 10951194,
+    "sha256": "fe506c246b59af267921ae575452699bc50c158fd9e256ee3ab631dd08bd2245"
+  },
+  {
+    "file": "extent_40W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_50S.tif",
+    "bytes": 11464090,
+    "sha256": "f97da9c21ad9e488ecc2a52a7469d64408db090ff73e499310359ae5894bc213"
+  },
+  {
+    "file": "extent_40W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_60N.tif",
+    "bytes": 10951194,
+    "sha256": "0d6040b1fd0484ba4a66efcdd4828b9d4c1f75e786681791477dd79ea99e0e79"
+  },
+  {
+    "file": "extent_40W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_70N.tif",
+    "bytes": 12571882,
+    "sha256": "c69e8871c930589714a35f71a95df344d814535c7000621edb994f4fe59d94a6"
+  },
+  {
+    "file": "extent_40W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_40W_80N.tif",
+    "bytes": 10974362,
+    "sha256": "f8e4c24d4713c1e51e1da6e2e07bd7937f5d1c145650677df36dd023d8e92767"
+  },
+  {
+    "file": "extent_50E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_0N.tif",
+    "bytes": 11545238,
+    "sha256": "f79776402a1594b76e2fd85d6fe3096adc173cee3573b8d7b6717ae423ed75bf"
+  },
+  {
+    "file": "extent_50E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_10N.tif",
+    "bytes": 10995816,
+    "sha256": "b3e5602ff4be250dabba9e33b85690d06a69c03a7390dc1f60969c3bc92dc45a"
+  },
+  {
+    "file": "extent_50E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_10S.tif",
+    "bytes": 11087358,
+    "sha256": "0ee07c10d984940e4fc0f464dd3c834c9a795079a028b6c83a73946f7a2d00ac"
+  },
+  {
+    "file": "extent_50E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_20N.tif",
+    "bytes": 11302152,
+    "sha256": "bf827250b3a098fd0d114b35b2c22abdc49bc9a0551f5bc9defc9379e8bb1d8a"
+  },
+  {
+    "file": "extent_50E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_20S.tif",
+    "bytes": 11028628,
+    "sha256": "9f2c973cf6ba3fb9956c9aea4609b009b7953a5a19c0c7381b6f0b58166c6b4a"
+  },
+  {
+    "file": "extent_50E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_30N.tif",
+    "bytes": 12747172,
+    "sha256": "d0193793fd6de63de66a9ad7932c680e5b1f9343953a7408a4346b73ca23e5d5"
+  },
+  {
+    "file": "extent_50E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_30S.tif",
+    "bytes": 10951194,
+    "sha256": "52fd78928b36dd449ebeefcfb921a52f87d359f7b31becb994434cb6f06766d8"
+  },
+  {
+    "file": "extent_50E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_40N.tif",
+    "bytes": 13079956,
+    "sha256": "e0f160ef708191291f2621ee9429cf7210c09950623810ba7836010fc4d515b7"
+  },
+  {
+    "file": "extent_50E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_40S.tif",
+    "bytes": 11398384,
+    "sha256": "2015a691742b7bab3adf275d64892382bd228f586244578f9e3c9072a372f28f"
+  },
+  {
+    "file": "extent_50E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_50N.tif",
+    "bytes": 18783580,
+    "sha256": "683529273cb6a0bdbd215be2f48185177755220c5b1af6ad9999f63ada9f01f1"
+  },
+  {
+    "file": "extent_50E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_50S.tif",
+    "bytes": 10948042,
+    "sha256": "a44951abf859eab0566855a8143f6b753dc1753923de5fce0ef942786950f407"
+  },
+  {
+    "file": "extent_50E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_60N.tif",
+    "bytes": 15335600,
+    "sha256": "9e57b5e0257b46c364caa8de20d6bc1f382ecb498a7a3b046a3857a4e542a9af"
+  },
+  {
+    "file": "extent_50E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_70N.tif",
+    "bytes": 16726504,
+    "sha256": "1aa78f7e8f12e951f3a3a7a0ed82d792246a45a2ecf0144db54f073b75a4d760"
+  },
+  {
+    "file": "extent_50E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50E_80N.tif",
+    "bytes": 15896916,
+    "sha256": "dd4766bf6ff5f023f6bef88e823adfffb1abe0bac011333696d9dc397750c80e"
+  },
+  {
+    "file": "extent_50W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_0N.tif",
+    "bytes": 15093770,
+    "sha256": "33a5d59dc1e251ef507f400e2ab8584d99347aa3bd61b1ec403b685cbd9bc6bc"
+  },
+  {
+    "file": "extent_50W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_10N.tif",
+    "bytes": 11033876,
+    "sha256": "b1ba20a2bb1b7c8a096fd49aa0abbdf18f37957ce9a1aed1b96751a63595f6f5"
+  },
+  {
+    "file": "extent_50W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_10S.tif",
+    "bytes": 14467594,
+    "sha256": "b153005ebd2c60e62de0e1689ba19ccf771ddbef0aa24bd9fb97ab7272bebde5"
+  },
+  {
+    "file": "extent_50W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_20N.tif",
+    "bytes": 10951194,
+    "sha256": "9b87188b04e9cf481d6c79706d2c5d13c8fcb61c55da0c6211568b8a18df5a43"
+  },
+  {
+    "file": "extent_50W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_20S.tif",
+    "bytes": 13813288,
+    "sha256": "d0803ff2996577c62b39035cb0f4dfabfae3ccd9d92de1f46bd2dc264d3338f8"
+  },
+  {
+    "file": "extent_50W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_30N.tif",
+    "bytes": 10951194,
+    "sha256": "2431baa19efd64fe562ef34a44240de1823e6ccc1c25ed549c5ea7dcb332f1d9"
+  },
+  {
+    "file": "extent_50W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_30S.tif",
+    "bytes": 10953938,
+    "sha256": "f67a2ee67df98fee049811a0a0171228636ced675ef7786959acce6f277ff88b"
+  },
+  {
+    "file": "extent_50W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_40N.tif",
+    "bytes": 10951194,
+    "sha256": "c7beb010acfba9cd5d90e4117ad17f879aec126873743c7ab7bdb937519788a8"
+  },
+  {
+    "file": "extent_50W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "931a8845a938f72f4de3dbe6a077db5f921abd182a87343f6e00a53a08b21d0d"
+  },
+  {
+    "file": "extent_50W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_50N.tif",
+    "bytes": 10951194,
+    "sha256": "74d16d09fa591c4f381e8509e1ea16cffa7858ea0fd5f64530fff10cd0abaffa"
+  },
+  {
+    "file": "extent_50W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_50S.tif",
+    "bytes": 10947670,
+    "sha256": "cd4f8b7f818b7fad89f97054a307e85250b18ed1cd64530f8dbca1910dd7ffa0"
+  },
+  {
+    "file": "extent_50W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_60N.tif",
+    "bytes": 11060606,
+    "sha256": "9a30a0e16ccbc4717d31f93fa785e1db95eae4d83fcb8dc31015d828adc605e8"
+  },
+  {
+    "file": "extent_50W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_70N.tif",
+    "bytes": 14459820,
+    "sha256": "38c42870497edb15971d6a175657225a0e30666dbb7fe4b5ecbcc7d42df5548e"
+  },
+  {
+    "file": "extent_50W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_50W_80N.tif",
+    "bytes": 11009774,
+    "sha256": "4ead2f19ba4ca27193d021406fda3c7f1b74ce7f17a6af0aff895c4266243cdf"
+  },
+  {
+    "file": "extent_60E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_0N.tif",
+    "bytes": 10951194,
+    "sha256": "8ec75a70e9cafda70b8e86b47a8a5a39a41ae824baa914abf2eef8a0a74166b8"
+  },
+  {
+    "file": "extent_60E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_10N.tif",
+    "bytes": 10951194,
+    "sha256": "6736f8f4263555c147a74a19506a2e9b46b7e87309df8a0968cb454e2158c74b"
+  },
+  {
+    "file": "extent_60E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_10S.tif",
+    "bytes": 10967894,
+    "sha256": "c5170eee7cabfa793ad8384521b769d4d27ee8e7adadff13c0562275389f3adf"
+  },
+  {
+    "file": "extent_60E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_20N.tif",
+    "bytes": 10951194,
+    "sha256": "a02166ea2d184493a2b266aa96fe164a571d4f952e5f4822ca2dbec7924d8d0b"
+  },
+  {
+    "file": "extent_60E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_20S.tif",
+    "bytes": 10951194,
+    "sha256": "a9dd61785ce660f08dacbd439fec5f809783db2909cad982418872e582cb22d6"
+  },
+  {
+    "file": "extent_60E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_30N.tif",
+    "bytes": 16173782,
+    "sha256": "c1bfb770472bdd7a71073a26953bacc73ea557e07f0bc65878043b1a557056ed"
+  },
+  {
+    "file": "extent_60E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_30S.tif",
+    "bytes": 10951194,
+    "sha256": "22b50d853d53f455b8b2208bbe9b415db9d803b9fadb12770da3e698bc6b17c0"
+  },
+  {
+    "file": "extent_60E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_40N.tif",
+    "bytes": 14037712,
+    "sha256": "c83e6d52ae013b4299a8b6b6c9bf05547df4d72af4b833dde46b8d5c6c3b6a5c"
+  },
+  {
+    "file": "extent_60E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_40S.tif",
+    "bytes": 11425488,
+    "sha256": "24541c040a67a992c459f3e5d9b70e480377bac68e46ccb6ec2439d6275c94ef"
+  },
+  {
+    "file": "extent_60E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_50N.tif",
+    "bytes": 17667590,
+    "sha256": "6281f64d5b7efefa9131d425d2e7ed7d4c6da364a7481dd5a947acf4552dbe80"
+  },
+  {
+    "file": "extent_60E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_50S.tif",
+    "bytes": 10962004,
+    "sha256": "1362d938bc626c695a3003f4914806ea84a05a46c00cdd70a710034bb8e1aee8"
+  },
+  {
+    "file": "extent_60E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_60N.tif",
+    "bytes": 19328064,
+    "sha256": "a2e4899663e467f8168e7b9e715da1c6f86ef952ebaccf6e263536aab3e1a416"
+  },
+  {
+    "file": "extent_60E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_70N.tif",
+    "bytes": 22349714,
+    "sha256": "451ad8f92c2fd68025e28000a25b49de2fb45f10ca25eac64b1a359dc6672c55"
+  },
+  {
+    "file": "extent_60E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60E_80N.tif",
+    "bytes": 17038260,
+    "sha256": "8c4da90bac3899f0ca69457a539cf2470677fccaed97c08d94aa85f6ce493953"
+  },
+  {
+    "file": "extent_60W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_0N.tif",
+    "bytes": 16470484,
+    "sha256": "6fcf74722aea92202deb62e9521ffa0bed6cb99efe0d18744ae9c482a2b3ea85"
+  },
+  {
+    "file": "extent_60W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_10N.tif",
+    "bytes": 13858650,
+    "sha256": "cd89b5f38e1d362ac91d8ad57ef8decbd733c6ed4edaa671105e866b3820ecf3"
+  },
+  {
+    "file": "extent_60W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_10S.tif",
+    "bytes": 17723946,
+    "sha256": "86d948b032f02b4ee629d96f6e9a5e20c2c1e4eb9737b8d6db06ab0248784b92"
+  },
+  {
+    "file": "extent_60W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_20N.tif",
+    "bytes": 10976976,
+    "sha256": "ae6c4acde50ab90bb7326a3117d3023eb4d42146bb0a7807cb9e22c7e7548dcd"
+  },
+  {
+    "file": "extent_60W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_20S.tif",
+    "bytes": 19776408,
+    "sha256": "1e560d42ba489284dc437e6299108ebdd300d82f50fdced2a94c72a48f70c86f"
+  },
+  {
+    "file": "extent_60W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_30N.tif",
+    "bytes": 10951194,
+    "sha256": "09eb26f292a17f82737ef57f342c022510121b67104688f489570df2aac28803"
+  },
+  {
+    "file": "extent_60W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_30S.tif",
+    "bytes": 17618544,
+    "sha256": "2ef7e8bace758de517e6b2e714920eba41d275c7c2fe2ae014e07b0290d5ef9f"
+  },
+  {
+    "file": "extent_60W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_40N.tif",
+    "bytes": 10951194,
+    "sha256": "be215163eabca84968f9bb13ff5a4ffd9235c90e3f067546c9785fbaf469cc57"
+  },
+  {
+    "file": "extent_60W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "c6cfae3b566174d1ddc2f399519e189057f957dc219b16a7dec34a6a90d39136"
+  },
+  {
+    "file": "extent_60W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_50N.tif",
+    "bytes": 14174866,
+    "sha256": "0d91450d109ec2246fcae84108fe8cd7eb3c4534b84bfde03a57ebf12db31076"
+  },
+  {
+    "file": "extent_60W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_50S.tif",
+    "bytes": 11250106,
+    "sha256": "c4a0444800867be94b7794015f99f97d4e6f846507b4957c0c2fd0684e8cb378"
+  },
+  {
+    "file": "extent_60W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_60N.tif",
+    "bytes": 14401928,
+    "sha256": "70b0ada06f386748aa0f1099524822e1d20b6ab829f55672a657b848cb52b1dd"
+  },
+  {
+    "file": "extent_60W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_70N.tif",
+    "bytes": 14368832,
+    "sha256": "ee6380ed18d1643b8f99d5fd7702f340969e896b68a411a6f65caaeb7a6752e9"
+  },
+  {
+    "file": "extent_60W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_60W_80N.tif",
+    "bytes": 13509284,
+    "sha256": "4d34e3332c341912283eda0387a7b632a545f75654df68661eeb9ab13713dce9"
+  },
+  {
+    "file": "extent_70E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_0N.tif",
+    "bytes": 11044782,
+    "sha256": "ac73c046214d039b091a2aaf7a82115bae0d5517acb5ff325c118c7ee654066f"
+  },
+  {
+    "file": "extent_70E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_10N.tif",
+    "bytes": 12082526,
+    "sha256": "a710ffe7e477399714329626ed3bbae4a4cab47c801c58a017fa12645c4d5edd"
+  },
+  {
+    "file": "extent_70E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_10S.tif",
+    "bytes": 10951194,
+    "sha256": "bf918ff5300bbb57e044d05572f2628003aec9f2a8d13aa563960427201e0a78"
+  },
+  {
+    "file": "extent_70E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_20N.tif",
+    "bytes": 16419766,
+    "sha256": "f45008b0095de3aed72a491e34e1910bb81add49b1104ff887af45f0fb06954b"
+  },
+  {
+    "file": "extent_70E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_20S.tif",
+    "bytes": 10951194,
+    "sha256": "d03f739ec6dcf6e59d05ac7cedd0c7b42dcd87eb331f72ea29c3050941ce5796"
+  },
+  {
+    "file": "extent_70E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_30N.tif",
+    "bytes": 17729382,
+    "sha256": "24c61588b9db01c31052e00bdc2c83ecf46072d16f3ac71a9953645f933ec2c1"
+  },
+  {
+    "file": "extent_70E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_30S.tif",
+    "bytes": 10951194,
+    "sha256": "3169dd5cab9c6f61451e88ad6a6e747f3abf253ee5109594205f34df7df90be6"
+  },
+  {
+    "file": "extent_70E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_40N.tif",
+    "bytes": 25470416,
+    "sha256": "43441362e8250ffa7759ca84b506f1e1b150b3b292985555ede72fd0028c035f"
+  },
+  {
+    "file": "extent_70E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_40S.tif",
+    "bytes": 11067026,
+    "sha256": "00f4f561d66fcfbea307491d25009576538bca15b5bf17ced92e4c484e2794c1"
+  },
+  {
+    "file": "extent_70E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_50N.tif",
+    "bytes": 17089750,
+    "sha256": "7cfddae5f267de369614282bfac93a6b496fec0d404d5c8c9a99069b18187d75"
+  },
+  {
+    "file": "extent_70E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_50S.tif",
+    "bytes": 10952658,
+    "sha256": "27f966ad0d9b199ff24134a62e87c2baa222dadfd8200d929a1abf54be60f5e6"
+  },
+  {
+    "file": "extent_70E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_60N.tif",
+    "bytes": 17232356,
+    "sha256": "f558fd5c457f5988018824ea7eadd0f989c21151b206ae7391a4a6d9626d8d38"
+  },
+  {
+    "file": "extent_70E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_70N.tif",
+    "bytes": 33081004,
+    "sha256": "8aaf50d1edc1e818d17aa5d194f766051a3d9ceeb7dcf2dbda664a5362aacf37"
+  },
+  {
+    "file": "extent_70E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70E_80N.tif",
+    "bytes": 15951222,
+    "sha256": "88ff3f189e20416f14012cb6ea5247131da35233ec9092adc258c5ffb2be20e6"
+  },
+  {
+    "file": "extent_70W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_0N.tif",
+    "bytes": 17273604,
+    "sha256": "0eb7562bf80802a4dd0098e675bc496c4a8e520ce2267ef4560f11b3ab5e31e6"
+  },
+  {
+    "file": "extent_70W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_10N.tif",
+    "bytes": 18905618,
+    "sha256": "65ee807a83aa4dd68199f6ad32ff53dfda1632354794562105f476163fe593a6"
+  },
+  {
+    "file": "extent_70W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_10S.tif",
+    "bytes": 16813564,
+    "sha256": "81add968d3f42ef22527134b126784f93db8cbda32a93a918a0b8a2bbf166336"
+  },
+  {
+    "file": "extent_70W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_20N.tif",
+    "bytes": 12261754,
+    "sha256": "edbea267977420f7a268b2cf905cac4480f2b4a04050cc98f4f3db36b873e803"
+  },
+  {
+    "file": "extent_70W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_20S.tif",
+    "bytes": 14314502,
+    "sha256": "fdc8dc85cadee50c5a931a87646ab65641ef5318eba72c30962acc21fe486bd7"
+  },
+  {
+    "file": "extent_70W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_30N.tif",
+    "bytes": 10951194,
+    "sha256": "2be985342d4161819e31a2751d96274dbf868badf18f4ee2fc3c2e4c88c82174"
+  },
+  {
+    "file": "extent_70W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_30S.tif",
+    "bytes": 19478664,
+    "sha256": "7efd9d53d8a97409e1a5fbf56658c4c14a49ab224823ea9a0b36e76e31fa77d3"
+  },
+  {
+    "file": "extent_70W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_40N.tif",
+    "bytes": 10973468,
+    "sha256": "10722d079f1dd90a2a18fe1cc8d76d8f787e8f935bce667df3516400f7d678ce"
+  },
+  {
+    "file": "extent_70W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_40S.tif",
+    "bytes": 12881008,
+    "sha256": "36fab0066d4a4b2f341ea8e8d0d11bc53fb88d0714bf830594b201d5f42790be"
+  },
+  {
+    "file": "extent_70W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_50N.tif",
+    "bytes": 14933936,
+    "sha256": "e6d2c0fd5c8010ac8608749696b37435db93ffdb0f32be1fb135ab0420bb5861"
+  },
+  {
+    "file": "extent_70W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_50S.tif",
+    "bytes": 13847554,
+    "sha256": "ee8fbe50ff77607ced57c82ea7c17c32d4e342d5d18a24e99cf9d02801f975bc"
+  },
+  {
+    "file": "extent_70W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_60N.tif",
+    "bytes": 33205904,
+    "sha256": "aac6e3f640e7f74c58f52e5cdc0c2b7fec9b75eb1c01c0dbd19145b70511901b"
+  },
+  {
+    "file": "extent_70W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_70N.tif",
+    "bytes": 22257184,
+    "sha256": "35bc87773ba1ce8a331ccfa0dcdfd6c3a7198be1548f60e8a3836b3017ac6161"
+  },
+  {
+    "file": "extent_70W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_70W_80N.tif",
+    "bytes": 13437042,
+    "sha256": "ca2cb159995d392da7fc528cb4a455603cbf45055070f35d5ef39e74f4c74fbe"
+  },
+  {
+    "file": "extent_80E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_0N.tif",
+    "bytes": 10951194,
+    "sha256": "dce2bb73e8d8cde9a4e8d0d41256900db94978831cf033b36bb83d910841a312"
+  },
+  {
+    "file": "extent_80E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_10N.tif",
+    "bytes": 11596520,
+    "sha256": "95e90d21613ed474d8b70a7c5e78ac308f716036970dade1eada25fe1dd27f6c"
+  },
+  {
+    "file": "extent_80E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_10S.tif",
+    "bytes": 10951194,
+    "sha256": "810af7b25c02cb46a6f3ed93d428792676bb1e1f236fbe69d6c0068ec048d1c8"
+  },
+  {
+    "file": "extent_80E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_20N.tif",
+    "bytes": 13144758,
+    "sha256": "b780cc404152158b0c90e3e0a80c75ea56341102fd7897fa557474e640f3c1be"
+  },
+  {
+    "file": "extent_80E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_20S.tif",
+    "bytes": 10951194,
+    "sha256": "bbe8538d1074db9f0ca68a5535b68e3967bc83f6778aebb5b7f5bc66e40ce779"
+  },
+  {
+    "file": "extent_80E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_30N.tif",
+    "bytes": 26412918,
+    "sha256": "a355af7c0ac7e60de664d94d2e3df10fb159e003de56b4386ac69f2790f8c73c"
+  },
+  {
+    "file": "extent_80E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_30S.tif",
+    "bytes": 10951194,
+    "sha256": "ee9e3dacde96dc010714ffebea2bc6464bc052b6128f9aeb787c080d4a7c2d76"
+  },
+  {
+    "file": "extent_80E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_40N.tif",
+    "bytes": 18260744,
+    "sha256": "63fe7cb90b97803f6388a8b824e1b3deefeba6cb95d61eac4cf752b706026a19"
+  },
+  {
+    "file": "extent_80E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "b0a90ba6f25e29ade1746474ad7678ee5b0aa47b4b17d177abb3729fd8e5c6ff"
+  },
+  {
+    "file": "extent_80E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_50N.tif",
+    "bytes": 17299754,
+    "sha256": "4746f95923b3ddadc7e64450446b5e22f2191adb1b24b244cb621bae5ab0be24"
+  },
+  {
+    "file": "extent_80E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_50S.tif",
+    "bytes": 10952178,
+    "sha256": "5d3de5b93547766af6a98aae16cc34ea4ed5a906a2d985582fa22b4a9529257b"
+  },
+  {
+    "file": "extent_80E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_60N.tif",
+    "bytes": 16368768,
+    "sha256": "f637792b28ebc91682b995be8e592ccb95b93b76c567547e10e59d4a319d62b8"
+  },
+  {
+    "file": "extent_80E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_70N.tif",
+    "bytes": 23412648,
+    "sha256": "06ce4cb6f47b7b1049705dbf146a0099d9c64d5cbfcb2f58897dc4e8118c6851"
+  },
+  {
+    "file": "extent_80E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80E_80N.tif",
+    "bytes": 17966834,
+    "sha256": "b76e308023d644324752770502f3fefedca1913eb960319a18fc120568f75a7a"
+  },
+  {
+    "file": "extent_80W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_0N.tif",
+    "bytes": 15231746,
+    "sha256": "5fa1ab297b583d15ca0601a0ce28aecee056f7758be19b2270f25322b4e500b6"
+  },
+  {
+    "file": "extent_80W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_10N.tif",
+    "bytes": 16523246,
+    "sha256": "5a8248f8dd8cfb1141a64ae3abfb873fe9c4d37ee78892d481f1c0f8bad20805"
+  },
+  {
+    "file": "extent_80W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_10S.tif",
+    "bytes": 12754280,
+    "sha256": "fbd9830416b826822bf9c462887a75b6ca04f6b787ce9e2badfb9c95518d00e5"
+  },
+  {
+    "file": "extent_80W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_20N.tif",
+    "bytes": 12171052,
+    "sha256": "acb88789bab5e7b8df524a30a96af064237ab775922e5c86e4c0f4e710a5d4bb"
+  },
+  {
+    "file": "extent_80W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_20S.tif",
+    "bytes": 11129504,
+    "sha256": "268aeb8dc9a4de20ffe3b5bc09a051572550cd3b32f21621bc8c0e0c9e177065"
+  },
+  {
+    "file": "extent_80W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_30N.tif",
+    "bytes": 13087698,
+    "sha256": "8d3fa2d069641a432b4cff8e8561812b3d384343cd7026eb86a8570c4c650922"
+  },
+  {
+    "file": "extent_80W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_30S.tif",
+    "bytes": 12199048,
+    "sha256": "9bb318f85d1015465e7537c8e877fa416862c3bd758c4726a28a12023dbda0c2"
+  },
+  {
+    "file": "extent_80W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_40N.tif",
+    "bytes": 13788144,
+    "sha256": "d86180ec475e059571ab35c4a66f573d47e36a1c2a1685ace92cd90db8d53a7a"
+  },
+  {
+    "file": "extent_80W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_40S.tif",
+    "bytes": 17809088,
+    "sha256": "7b4a31fcbcd5412b52b006365ec49a413b904d04766ed1fa70cd04a0264fc7cd"
+  },
+  {
+    "file": "extent_80W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_50N.tif",
+    "bytes": 22934594,
+    "sha256": "5f3152346fc150b1a0a449370831671efe5e46f12eb4bd366a79467ba0b9f683"
+  },
+  {
+    "file": "extent_80W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_50S.tif",
+    "bytes": 18535562,
+    "sha256": "ac847ee1f7c399dc80907a34e905941b6a322bdee07c77f38d64babf42c05c5b"
+  },
+  {
+    "file": "extent_80W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_60N.tif",
+    "bytes": 37828020,
+    "sha256": "0d58abfbd9b716de2f6a0db7132e53143fb734fa133b34a217f1218588e09cbd"
+  },
+  {
+    "file": "extent_80W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_70N.tif",
+    "bytes": 28118464,
+    "sha256": "8f011930ad2121378e3e1be61498a1e6d567a9e4983a24ad8231bdcf9af6a750"
+  },
+  {
+    "file": "extent_80W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_80W_80N.tif",
+    "bytes": 18550450,
+    "sha256": "2f1720c5bcd44b17f823521f9a0b29aa12a5efba78a6a4ea9f2d3e93ca25aee3"
+  },
+  {
+    "file": "extent_90E_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_0N.tif",
+    "bytes": 11108366,
+    "sha256": "62794752677ee5b055b67eaf5a26b63634e31df61c22de0f29c5d92c15f10958"
+  },
+  {
+    "file": "extent_90E_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_10N.tif",
+    "bytes": 12697004,
+    "sha256": "e373c3bfc932ebec79f260f43ce3e0600330e636ea3dac84daabcadf3eb9a3ef"
+  },
+  {
+    "file": "extent_90E_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_10S.tif",
+    "bytes": 11098158,
+    "sha256": "a89b35a053a1940a6d256700c32f6d98bd5fccbe901a62764de4cf5d7bf6672e"
+  },
+  {
+    "file": "extent_90E_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_20N.tif",
+    "bytes": 15989908,
+    "sha256": "eea15da303cadb703711b851b687c8256e144522a7799dff390308ae98d94168"
+  },
+  {
+    "file": "extent_90E_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_20S.tif",
+    "bytes": 10951194,
+    "sha256": "294e79832f403f7f20ab99af73e6fccc093f891e2ffc9ad0304a51f73b3006f9"
+  },
+  {
+    "file": "extent_90E_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_30N.tif",
+    "bytes": 20822938,
+    "sha256": "5e009fda8f168b44972bf94520312adc7f0bfffb7236f79625791f8d904fedfb"
+  },
+  {
+    "file": "extent_90E_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_30S.tif",
+    "bytes": 10951194,
+    "sha256": "92aafda2ef7cab3919b0b9984aac24e71d543dd737f78445620849529cf1c3a4"
+  },
+  {
+    "file": "extent_90E_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_40N.tif",
+    "bytes": 18251836,
+    "sha256": "8d3a33daf48a276f10a950981169e9a223dd54faa6b89c144fb036c981b67929"
+  },
+  {
+    "file": "extent_90E_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_40S.tif",
+    "bytes": 10951194,
+    "sha256": "464dafd07085fd9235d2c1c7deb258205f93e570a00bc703b7191d5fba5e07d2"
+  },
+  {
+    "file": "extent_90E_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_50N.tif",
+    "bytes": 12368184,
+    "sha256": "4ce7977644f795efb597be83c0565ae27e4820ef2399f2bdad2d2d10aeaae5b3"
+  },
+  {
+    "file": "extent_90E_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_50S.tif",
+    "bytes": 10947484,
+    "sha256": "d3d4b9134c5ef96145ead1f8c31900d6bc4962c2abd6eed1b01921fedfd6f93c"
+  },
+  {
+    "file": "extent_90E_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_60N.tif",
+    "bytes": 13751808,
+    "sha256": "adbaeb0ad0e68147a2659ce1dd6c3ff74229a47d110cf3ca60293660841f5238"
+  },
+  {
+    "file": "extent_90E_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_70N.tif",
+    "bytes": 13835196,
+    "sha256": "a68f851cfc082f4adf0e934de1adcc5243ed533bc79d65c6d631fdce02369e8b"
+  },
+  {
+    "file": "extent_90E_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90E_80N.tif",
+    "bytes": 21300344,
+    "sha256": "f3957762c2c646e0b9b9a17275184be5a0507ded2ae767c0746aa9e8b5000521"
+  },
+  {
+    "file": "extent_90W_0N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_0N.tif",
+    "bytes": 11851780,
+    "sha256": "51a1acb5528953379c766d65afd6dd87f1da00a3b0db5ea29ab5110719751690"
+  },
+  {
+    "file": "extent_90W_10N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_10N.tif",
+    "bytes": 11639736,
+    "sha256": "d5368bbcf6d7e414e1fb6cd57b6dd45df14a38226886bccc80bf77dcadd48667"
+  },
+  {
+    "file": "extent_90W_10S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_10S.tif",
+    "bytes": 10951194,
+    "sha256": "f257c8f0b63c13694b138352bebae1dbb3d6a36ebe25212ba88f64c27ce87eb7"
+  },
+  {
+    "file": "extent_90W_20N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_20N.tif",
+    "bytes": 13571324,
+    "sha256": "b199ca6b31242112b52620185765802a93a57077d86229c46fbcddfac94b9d47"
+  },
+  {
+    "file": "extent_90W_20S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_20S.tif",
+    "bytes": 10951194,
+    "sha256": "1c2b194e44349fd28d0df4ae6c865307404e0c8f6648c7b5e9678873dd3acbf8"
+  },
+  {
+    "file": "extent_90W_30N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_30N.tif",
+    "bytes": 14922320,
+    "sha256": "fd8d9d0aff4a7831400fa0fd1a496aa496ae713eca47b84f9b5bc5b7695537d1"
+  },
+  {
+    "file": "extent_90W_30S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_30S.tif",
+    "bytes": 10979292,
+    "sha256": "febc66a72fe2d866be0b4a2bd79ca9385efe989f3ad0d7eb1a5208945727794a"
+  },
+  {
+    "file": "extent_90W_40N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_40N.tif",
+    "bytes": 19863608,
+    "sha256": "22f378e646bae6c74e0c2b0cfdf25ccd4ab103ecf1fc81f701956d03760a9916"
+  },
+  {
+    "file": "extent_90W_40S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_40S.tif",
+    "bytes": 10951194,
+    "sha256": "a7f6e863b7a002c15e35e6028607025c8672d45297835b03137e2ea057848650"
+  },
+  {
+    "file": "extent_90W_50N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_50N.tif",
+    "bytes": 20083534,
+    "sha256": "c2a3f4d64c7c6c7c0a78a4f5c025731d2b9afe1901648fa334b1cf8b8ab0fb2d"
+  },
+  {
+    "file": "extent_90W_50S.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_50S.tif",
+    "bytes": 10952584,
+    "sha256": "f9d924284c06ef16c3763e2c2922df28514e8a0044420b5a4294a2e6e8a57096"
+  },
+  {
+    "file": "extent_90W_60N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_60N.tif",
+    "bytes": 20340334,
+    "sha256": "b5af0ad9cafa07e4febdb34cf8532aeb9920b7937c9e25c4fef3391249409223"
+  },
+  {
+    "file": "extent_90W_70N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_70N.tif",
+    "bytes": 26568016,
+    "sha256": "1b1c7434482f732947b15994e699daac16da18c5b9cc9c964c8c409e897d78ee"
+  },
+  {
+    "file": "extent_90W_80N.tif",
+    "url": "https://storage.googleapis.com/global-surface-water/downloads/extent/extent_90W_80N.tif",
+    "bytes": 24837140,
+    "sha256": "532541d77b571bc712f2876125e12e3bfc33009719886021c3b0a7ed0306eadf"
+  },
+  {
+    "file": "gshhg.zip",
+    "url": "https://github.com/GenericMappingTools/gshhg-gmt/releases/download/2.3.7/gshhg-shp-2.3.7.zip",
+    "bytes": 149157845,
+    "sha256": "8dbbe7e071e77e9e75f2d639239099ebca8d5c16d6a07df8169729d49f15cf41"
+  },
+  {
+    "file": "ports.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v4.1.0/geojson/ne_10m_ports.geojson",
+    "bytes": 258438,
+    "sha256": "b54943e680e607f492926edbabcebc63ae2690e20a7d5119b5240347feee0684"
+  }
+]

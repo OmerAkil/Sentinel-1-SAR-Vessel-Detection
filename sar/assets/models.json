@@ -1,0 +1,67 @@
+[
+  {
+    "group": "CircleNet",
+    "file": "sar/assets/circlenet-b4.npz",
+    "state_sha256": "8bc07b3c92512926f0466387b38f0973a98f23713413daae7e2b5acc969aff9f"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "8f92ec1e09741507865f5f0163268a3cf5159a5f2b70b62671643fc1d85666a3",
+    "file": "P89_tumen/res101_merge_new_0_ves_0.9357_fis_0.9144_len_0.7580.pkl"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "f852b735417b17950fc32cd7d3491724b62b2e9bc97e72d19f64a0525fb266f6",
+    "file": "P89_tumen/res101_merge_new_1_ves_0.8931_fis_0.9184_len_0.7330.pkl"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "d9c11ee15508b58a7baaad4703c4e7780ef5057a7af18cee044a9f9dfe4b569e",
+    "file": "P89_tumen/res101_merge_new_2_ves_0.9262_fis_0.9002_len_0.7528.pkl"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "d0b77186b8d4f082aa84cdd2da171c0229e4624102e7007119317b76df38cdc0",
+    "file": "P89_tumen/res101_merge_new_3_ves_0.9249_fis_0.9207_len_0.7475.pkl"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "08399e9e3c8bb9055f2f30117d502b5783808eaf115547ea1cb86d5460aa8853",
+    "file": "P89_tumen/res101_merge_new_4_ves_0.8982_fis_0.9047_len_0.7450.pkl"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "044dac4b377261a3e1d5e90335a30b00365ebb2cc4bbe27f185eedae8476373e",
+    "file": "P89_tumen/res101_merge_new_5_ves_0.9545_fis_0.8967_len_0.7514.pkl"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "2832d6f6f8a9fb64d23c551cabcd7a7447b66b182ecca613ae4a3d81e599bba9",
+    "file": "P89_tumen/res101_merge_new_6_ves_0.8833_fis_0.8967_len_0.7437.pkl"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "19e55b514fc13a99b7a65206b10ff43820c666265dc8160489e0930b432fe71a",
+    "file": "P89_tumen/res101_merge_new_7_ves_0.9274_fis_0.8968_len_0.7517.pkl"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "f4d6da84f46debeabe0f1cb8196da75bfaa895bfdf5a3cd9c819236c7c4f5131",
+    "file": "P89_tumen/res101_merge_new_8_ves_0.9288_fis_0.9170_len_0.7192.pkl"
+  },
+  {
+    "group": "Classifier",
+    "bytes": 170653617,
+    "sha256": "34b8c23ef0137eedd77c89f6e631717398081e806d974e727bdb569c283731fc",
+    "file": "P89_tumen/res101_merge_new_9_ves_0.9064_fis_0.9044_len_0.7505.pkl"
+  }
+]

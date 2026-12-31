@@ -1,0 +1,44 @@
+<graph id="Calibrated VV and VH">
+  <version>1.0</version>
+  <node id="read">
+    <operator>Read</operator><sources/>
+    <parameters><file>${source}</file></parameters>
+  </node>
+  <node id="orbit">
+    <operator>Apply-Orbit-File</operator><sources><sourceProduct refid="read"/></sources>
+    <parameters><orbitType>Sentinel Precise (Auto Download)</orbitType><continueOnFail>false</continueOnFail></parameters>
+  </node>
+  <node id="noise">
+    <operator>ThermalNoiseRemoval</operator><sources><sourceProduct refid="orbit"/></sources>
+    <parameters><selectedPolarisations>VV,VH</selectedPolarisations><removeThermalNoise>true</removeThermalNoise></parameters>
+  </node>
+  <node id="calibrate">
+    <operator>Calibration</operator><sources><sourceProduct refid="noise"/></sources>
+    <parameters><selectedPolarisations>VV,VH</selectedPolarisations><outputSigmaBand>true</outputSigmaBand><outputImageScaleInDb>false</outputImageScaleInDb></parameters>
+  </node>
+  <node id="terrain">
+    <operator>Terrain-Correction</operator><sources><sourceProduct refid="calibrate"/></sources>
+    <parameters>
+      <sourceBands>Sigma0_VV,Sigma0_VH</sourceBands><pixelSpacingInMeter>10.0</pixelSpacingInMeter>
+      <demName>Copernicus 30m Global DEM</demName><mapProjection>AUTO:42001</mapProjection>
+      <nodataValueAtSea>false</nodataValueAtSea><saveSelectedSourceBand>true</saveSelectedSourceBand>
+      <applyRadiometricNormalization>false</applyRadiometricNormalization>
+    </parameters>
+  </node>
+  <node id="selectVV">
+    <operator>BandSelect</operator><sources><sourceProduct refid="terrain"/></sources>
+    <parameters><sourceBands>Sigma0_VV</sourceBands></parameters>
+  </node>
+  <node id="writeVV">
+    <operator>Write</operator><sources><sourceProduct refid="selectVV"/></sources>
+    <parameters><file>${dest}/Sigma0_VV.tif</file><formatName>GeoTIFF-BigTIFF</formatName></parameters>
+  </node>
+  <node id="selectVH">
+    <operator>BandSelect</operator><sources><sourceProduct refid="terrain"/></sources>
+    <parameters><sourceBands>Sigma0_VH</sourceBands></parameters>
+  </node>
+  <node id="writeVH">
+    <operator>Write</operator><sources><sourceProduct refid="selectVH"/></sources>
+    <parameters><file>${dest}/Sigma0_VH.tif</file><formatName>GeoTIFF-BigTIFF</formatName></parameters>
+  </node>
+</graph>

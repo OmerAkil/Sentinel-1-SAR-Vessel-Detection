@@ -1,0 +1,20 @@
+{
+  "scene_id": "028df92a2e68b7bap",
+  "archive_sha256": "69022663aff3319b38f12e6184e91977c9744b97481855169c825edf5290a202",
+  "domain_sha256": "23e56e207a92ad9adfc3a56666086830b7214885444a500f7fd09a11af01d429",
+  "eligible_centres": 421561769,
+  "v2_positions_sha256": "cc227d9e102a7194c9a063b8db6d689c99a7f7e83aa4cbefc0da362ed7ae69b6",
+  "circle_positions_sha256": "0c44b0b28dbd9b2a6877292ffe21d8df6cf27e10d1f72da44f0d2215f6aa0238",
+  "reports": 1591,
+  "proposals": 4645,
+  "classified": 1208,
+  "broad": 1882,
+  "after_type": 1841,
+  "ordered_sites": "8c93dcf50e18e8dae265f95ad1332580ab904cf2ef6eaacc0ab6283f2115e3b1",
+  "ordered_pixels": "e3efa532f6101a7ce5fe2c8cd3cc362e41d60e063ee77fe74db553f9c693154f",
+  "detector_ranks": "694cb0e1d1c15946120169cfc8fe084f1ea43b461c1d63ed5b732f15c84fee52",
+  "selection": "e1bce5cf6262468eed8bdeb22a5d87fe1e8866c77403502a91fada01306e626f",
+  "classifier_inputs": "bc20f18e8ae699d84674010872ea2306b5ddc7fd006efedde012689b508c1f9d",
+  "classifier_votes": "25dc3f116c1f57844cdc15e4dff7ca4127591ca4e84534c629e3e4685b7ba10f",
+  "decisions": "e968e2061cee956616176ab9fcef2128c5147ea94bb25ead6b04207b5a6d3be8"
+}

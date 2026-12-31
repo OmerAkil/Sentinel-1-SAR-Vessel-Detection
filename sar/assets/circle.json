@@ -1,0 +1,29 @@
+{
+  "epoch": 10,
+  "checkpoint": "6e6a0da4fbc64a87bc2ba94c9b0e375bb0e8144f694a633243e91a5e7e09c5db",
+  "required_gpu_runtime": {
+    "versions": {
+      "torch": "1.10.0+cu113",
+      "torchvision": "0.11.1+cu113",
+      "timm": "0.4.12",
+      "numpy": "1.24.4",
+      "torch-optimizer": "0.1.0",
+      "setuptools": "69.5.1"
+    },
+    "scipy": "1.10.1",
+    "python_major_minor": [
+      3,
+      9
+    ],
+    "cuda": "11.3",
+    "cudnn": 8200,
+    "gpu": "NVIDIA GeForce RTX 3060"
+  },
+  "arithmetic": {
+    "autocast_enabled": false,
+    "cudnn_allow_tf32": true,
+    "matmul_allow_tf32": true
+  },
+  "batch": 2,
+  "state": "8bc07b3c92512926f0466387b38f0973a98f23713413daae7e2b5acc969aff9f"
+}
